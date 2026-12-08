@@ -2009,7 +2009,7 @@ HOOKS = [
        '<<goto "lilsistalk2">>\n'
        '<</if>><</link>>\n'
        '<<link "Keep talking (deeper)">><<goto "lilsistalk2">><</link>>\n',
-       'lilsistalkmenu-extra')]),
+       'lilsistalkmenu-extra-before')]),
 
     ("bigsistalkmenu",
      [('[[Leave->hallway]]',
@@ -2017,7 +2017,7 @@ HOOKS = [
        '<<link "Kneel for her">><<goto "subxKneelBigsis">><</link>>\n'
        '<</if>>\n'
        '<<link "Keep talking (deeper)">><<goto "bigsistalk2">><</link>>\n',
-       'bigsistalkmenu-extra')]),
+       'bigsistalkmenu-extra-before')]),
 
     ("momtalkmenu",
      [('[[Leave->hallway]]',
@@ -2028,33 +2028,33 @@ HOOKS = [
        '<<link "Talk about the two of you">><<goto "subxTouchStart">><</link>>\n'
        '<</if>>\n'
        '<<link "Keep talking (deeper)">><<goto "momtalk2">><</link>>\n',
-       'momtalkmenu-extra')]),
+       'momtalkmenu-extra-before')]),
 
     ("gftalkmenu",
      [('[[Leave->gnhallway]]',
        '<<link "Keep talking (deeper)">><<goto "gftalk2">><</link>>\n',
-       'gftalkmenu-extra')]),
+       'gftalkmenu-extra-before')]),
 
     ("nicoletalkmenu",
      [('[[Leave->hallway]]',
        '[[Keep talking->nicolecasualtalk2]]\n',
-       'nicoletalkmenu-extra')]),
+       'nicoletalkmenu-extra-before')]),
 
     ("claratalkmenu",
      [('[[Leave->hallway]]',
        '[[Keep talking->claracasualtalk2]]\n',
-       'claratalkmenu-extra')]),
+       'claratalkmenu-extra-before')]),
 
     ("cassandratalkmenu",
      [('[[Leave->hallway]]',
        '[[Keep talking->cassandracasualtalk2]]\n'
        '[[Why does she keep you close?->cassandrasubtalk2]]\n',
-       'cassandratalkmenu-extra')]),
+       'cassandratalkmenu-extra-before')]),
 
     ("ashleyTalk",
      [('[[Okay->Bar]]',
        '[[Keep talking->ashleytalk2]]\n',
-       'ashleyTalk-extra')]),
+       'ashleyTalk-extra-before')]),
 
     # --- submission hooks ------------------------------------------------
     ("hallway",
@@ -2125,7 +2125,10 @@ def apply_hooks(src_by_name):
             if new.count(anchor) != 1:
                 print("  !! anchor not unique in %s: %r (%d)" % (name, anchor, new.count(anchor)))
                 continue
-            new = new.replace(anchor, anchor + "\n" + insert, 1)
+            if mid.endswith("-before"):
+                new = new.replace(anchor, insert + anchor, 1)
+            else:
+                new = new.replace(anchor, anchor + "\n" + insert, 1)
         if new != text:
             new = new + "\n" + MARK          # marker at the very end
             out[name] = new

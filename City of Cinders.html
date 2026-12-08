@@ -16154,14 +16154,13 @@ You are too tired (need at least 10 energy).
 [[Give chocolate->lilsischocolate]]
 <</if>>
 
-[[Leave->hallway]]
 <<link "Talk about what she really thinks">><<if $lilsisCorruption >= 20>>
 <<goto "subxTouchStart">>
 <<else>>
 <<goto "lilsistalk2">>
 <</if>><</link>>
 <<link "Keep talking (deeper)">><<goto "lilsistalk2">><</link>>
-
+[[Leave->hallway]]
 <!-- SUBX --></tw-passagedata><tw-passagedata pid="576" name="lilsistalk1" tags="" position="375,300" size="100,100">&lt;&lt;set _talk to random(1,3)&gt;&gt;
 		&lt;&lt;if _talk is 1&gt;&gt;
 &lt;&lt;player&gt;&gt;Hey Lily, how has your day been?&lt;&lt;/player&gt;&gt;
@@ -16251,12 +16250,11 @@ You are too tired (need at least 10 energy).
 <<if $chocolate >=1>>\
 [[Give chocolate->bigsischocolate]]
 <</if>>\
-[[Leave->hallway]]
 <<if $bigsisCorruption >= 55>>
 <<link "Kneel for her">><<goto "subxKneelBigsis">><</link>>
 <</if>>
 <<link "Keep talking (deeper)">><<goto "bigsistalk2">><</link>>
-
+[[Leave->hallway]]
 <!-- SUBX --></tw-passagedata><tw-passagedata pid="578" name="momtalkmenu" tags="action" position="1675,1075" size="100,100"><<if $momGangcorr < 40>>\
    <img src="img/ava/talk.jpg" style="max-width:50%;">
 <<elseif $momGangcorr >= 40 and $momGangcorr < 70>>
@@ -16304,7 +16302,6 @@ You are too tired (need at least 10 energy).
 [[Give chocolate->momchocolate]]
 <</if>>\
 
-[[Leave->hallway]]
 <<if $momGangcorr >= 55>>
 <<link "Let her put you in your place">><<goto "subxMomPunish">><</link>>
 <</if>>
@@ -16312,7 +16309,7 @@ You are too tired (need at least 10 energy).
 <<link "Talk about the two of you">><<goto "subxTouchStart">><</link>>
 <</if>>
 <<link "Keep talking (deeper)">><<goto "momtalk2">><</link>>
-
+[[Leave->hallway]]
 <!-- SUBX --></tw-passagedata><tw-passagedata pid="579" name="lilsisanal" tags="" position="225,800" size="100,100">&lt;&lt;if $energy &gt;= 25&gt;&gt;
 &lt;&lt;set _anal to random(1,3)&gt;&gt;
 
@@ -16647,9 +16644,8 @@ You are too tired (need at least 10 energy).
        <</linkreplace>>\
 <</if>>
 
-[[Leave->gnhallway]]
 <<link "Keep talking (deeper)">><<goto "gftalk2">><</link>>
-
+[[Leave->gnhallway]]
 <!-- SUBX --></tw-passagedata><tw-passagedata pid="589" name="gfchocolate" tags="" position="2600,3175" size="100,100">You pull out the small box of chocolate and offer it to Aria.
 &lt;&lt;player&gt;&gt;I thought you might like this.&lt;&lt;/player&gt;&gt;
 &lt;&lt;gf&gt;&gt;Wait... is that actually chocolate?&lt;&lt;/gf&gt;&gt;
@@ -23805,28 +23801,25 @@ He swallows what&#39;s left and wipes his mouth.
 [[Talk about tray->cassandratraytalk]]
 
 
-[[Leave->hallway]]
 [[Keep talking->cassandracasualtalk2]]
 [[Why does she keep you close?->cassandrasubtalk2]]
-
+[[Leave->hallway]]
 <!-- SUBX --></tw-passagedata><tw-passagedata pid="927" name="nicoletalkmenu" tags="" position="4150,150" size="100,100"><img src="img/portrait/nicole.jpeg" style="max-width:50%;">
 
 [[Causal talk->nicolecasualtalk]]
 [[Talk about tray->nicoletraytalk]]
 
 
-[[Leave->hallway]]
 [[Keep talking->nicolecasualtalk2]]
-
+[[Leave->hallway]]
 <!-- SUBX --></tw-passagedata><tw-passagedata pid="928" name="claratalkmenu" tags="" position="4125,525" size="100,100"><img src="img/others/clara/portrait.jpg" style="max-width:50%;">
 
 [[Causal talk->claracasualtalk]]
 
 
 
-[[Leave->hallway]]
 [[Keep talking->claracasualtalk2]]
-
+[[Leave->hallway]]
 <!-- SUBX --></tw-passagedata><tw-passagedata pid="929" name="cassandraBathroomStrip" tags="" position="4625,225" size="100,100">You tell her to take the rest off.
 
 &lt;video src=&quot;img/others/cassandra/clean2.webm&quot; autoplay muted loop style=&quot;max-width:80%;&quot;&gt;&lt;/video&gt;
@@ -25021,9 +25014,8 @@ She glances toward the back room, then at the glasses still sitting on the count
 
 She gives you a small, tired smile before turning back to work.
 
-[[Okay->Bar]]
 [[Keep talking->ashleytalk2]]
-
+[[Okay->Bar]]
 <!-- SUBX --></tw-passagedata><tw-passagedata pid="979" name="ashleyFirstMeet1" tags="" position="9100,650" size="100,100">You ask where she&#39;s been all these years.
 $nameashley starts to answer, but then the bar owner steps out.
 
