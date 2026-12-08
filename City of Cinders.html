@@ -942,54 +942,42 @@ margin-top: 10px;
 }());
 </script><tw-tag name="startup" color="yellow"></tw-tag><tw-tag name="notes" color="blue"></tw-tag><tw-tag name="Widget" color="blue"></tw-tag><tw-tag name="Startup" color="purple"></tw-tag><tw-tag name="widget" color="green"></tw-tag><tw-tag name="wigdet" color="green"></tw-tag><tw-tag name="Location" color="yellow"></tw-tag><tw-tag name="action" color="red"></tw-tag><tw-tag name="passageinit" color="purple"></tw-tag><tw-tag name="PassageInit" color="purple"></tw-tag><tw-tag name="Passageinit" color="yellow"></tw-tag><tw-tag name="passagefooter" color="purple"></tw-tag><tw-tag name="passageheader" color="purple"></tw-tag><tw-tag name="ticketLocations" color="green"></tw-tag><tw-tag name="breakfastWidgety" color="blue"></tw-tag><tw-tag name="fightcalc" color="blue"></tw-tag><tw-tag name="placeholder" color="orange"></tw-tag><tw-tag name="quest" color="blue"></tw-tag><tw-tag name="statsDecayWidget" color="blue"></tw-tag><tw-tag name="Event" color="purple"></tw-tag><tw-tag name="outsideholder" color="purple"></tw-tag><tw-tag name="holders" color="orange"></tw-tag><tw-passagedata pid="1" name="Start" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/ai/introfront.png&quot; style=&quot;max-width:80%;&quot;&gt;
 
-Hey and welcome to City of Cinders! This game is heavily inspired by Condemned Town Expanded by Voluntas. I recommend to check out that game if you enjoy the idea of this one!
+Привет и добро пожаловать в City of Cinders! Эта игра во многом вдохновлена Condemned Town Expanded от Voluntas. Рекомендую попробовать её, если вам понравится идея этой игры!
 
-Please keep in mind that this is my first game. Before this game, I had no experience with game development at all, so the balancing may be rough for now. Feel free to use the debug menu (you can find it in PC). If you find any bugs, please let me know (preferably on F95zone), and I’ll make sure to fix them. If you want to support the game, you can find my Patreon in the sidebar.
+Имейте в виду, что это моя первая игра. До неё у меня не было вообще никакого опыта в разработке игр, поэтому баланс пока может быть сыроватым. Не стесняйтесь пользоваться меню отладки (его можно найти в ПК). Если найдёте баги, пожалуйста, сообщите мне о них (лучше всего на F95zone), и я обязательно их исправлю. Если хотите поддержать игру, мой Patreon можно найти в боковой панели.
 
-I don&#39;t own any of the videos/images used in this game. If you own any of the content used in this game, contact me and I will remove it asap!
+Я не владею видео и изображениями, использованными в этой игре. Если какие-то материалы принадлежат вам, свяжитесь со мной, и я уберу их как можно скорее!
 
-This game is intended for players aged 18+. By proceeding, you confirm that you are legally old enough to play. Every character in this game is above 18 years old.
+Эта игра предназначена для игроков старше 18 лет. Продолжая, вы подтверждаете, что вам законно разрешено в неё играть. Все персонажи этой игры старше 18 лет.
 
-Your name: $player
+Ваше имя: $player
 &lt;&lt;textbox &quot;$player&quot; &quot;Joe&quot;&gt;&gt;
 
-[[Start-&gt;intro1]]
-[[Skip intro]] 
+[[Начать-&gt;intro1]]
+[[Пропустить вступление-&gt;Skip intro]] 
 
-Forced feminization status:&lt;&lt;if $forcedfem&gt;&gt;&lt;b&gt; ENABLED&lt;/b&gt; &lt;&lt;else&gt;&gt; &lt;b&gt;DISABLED &lt;/b&gt; &lt;&lt;/if&gt;&gt;
-&lt;&lt;link &quot;Toggle forced feminization&quot;&gt;&gt;
+Статус принудительной феминизации:&lt;&lt;if $forcedfem&gt;&gt;&lt;b&gt; ВКЛЮЧЕНО&lt;/b&gt; &lt;&lt;else&gt;&gt; &lt;b&gt;ВЫКЛЮЧЕНО &lt;/b&gt; &lt;&lt;/if&gt;&gt;
+&lt;&lt;link &quot;Переключить принудительную феминизацию&quot;&gt;&gt;
 	&lt;&lt;set $forcedfem = !$forcedfem&gt;&gt;
     &lt;&lt;goto &quot;Start&quot;&gt;&gt;
 &lt;&lt;/link&gt;&gt;
 
-[[Changelog (spoilers!)]]
-&lt;&lt;updateLocationDisplay&gt;&gt;
+[[Список изменений (спойлеры!)-&gt;Changelog (spoilers!)]]
+&lt;&lt;updateLocationDisplay&gt;&gt;</tw-passagedata><tw-passagedata pid="2" name="Skip intro" tags="" position="1125,100" size="100,100">
+&lt;&lt;mom&gt;&gt; Имя матери: &lt;&lt;textbox &quot;$namemom&quot; &quot;Ava&quot;&gt;&gt;&lt;&lt;/mom&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Имя старшей сестры: &lt;&lt;textbox &quot;$namebigsis&quot; &quot;Kendra&quot;&gt;&gt;&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;Имя младшей сестры: &lt;&lt;textbox &quot;$namelilsis&quot; &quot;Lily&quot;&gt;&gt; &lt;&lt;/lilsis&gt;&gt;
 
 
-
-
-
-
-
-
-
-</tw-passagedata><tw-passagedata pid="2" name="Skip intro" tags="" position="1125,100" size="100,100">
-&lt;&lt;mom&gt;&gt; Mother  name: &lt;&lt;textbox &quot;$namemom&quot; &quot;Ava&quot;&gt;&gt;&lt;&lt;/mom&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; Older sis name: &lt;&lt;textbox &quot;$namebigsis&quot; &quot;Kendra&quot;&gt;&gt;&lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;lilsis&gt;&gt;Younger sis name: &lt;&lt;textbox &quot;$namelilsis&quot; &quot;Lily&quot;&gt;&gt; &lt;&lt;/lilsis&gt;&gt;
-
-
-Start story 
-[[skip intro -&gt;Your room]]
+Начать историю 
+[[Пропустить вступление-&gt;Your room]]
 &lt;&lt;silently&gt;&gt;
 &lt;&lt;updatePeriod&gt;&gt;
 &lt;&lt;updateLocations&gt;&gt;
-&lt;&lt;/silently&gt;&gt;
-
-</tw-passagedata><tw-passagedata pid="3" name="StoryCaption" tags="" position="700,0" size="100,100">&lt;&lt;periodImage&gt;&gt;
-Time: $hour
-$period
-Day: $day
+&lt;&lt;/silently&gt;&gt;</tw-passagedata><tw-passagedata pid="3" name="StoryCaption" tags="" position="700,0" size="100,100">&lt;&lt;periodImage&gt;&gt;
+Время: $hour
+&lt;&lt;if $period is &quot;Morning&quot;&gt;&gt;Утро&lt;&lt;elseif $period is &quot;Afternoon&quot;&gt;&gt;День&lt;&lt;elseif $period is &quot;Evening&quot;&gt;&gt;Вечер&lt;&lt;elseif $period is &quot;Night&quot;&gt;&gt;Ночь&lt;&lt;else&gt;&gt;$period&lt;&lt;/if&gt;&gt;
+День: $day
 
 &lt;&lt;if $debugMode&gt;&gt;\
 &lt;&lt;button &quot;debug&quot;&gt;&gt;
@@ -1000,17 +988,17 @@ Day: $day
 	&lt;&lt;/script&gt;&gt;
 &lt;&lt;/button&gt;&gt;&lt;&lt;/if&gt;&gt;\
 
-&lt;h3&gt;Status&lt;/h3&gt;\
-&lt;b&gt;Name:&lt;/b&gt; &lt;&lt;if $ts&gt;&gt; &lt;span style=&quot;color:#ff1493;&quot;&gt;$player&lt;/span&gt; &lt;&lt;else&gt;&gt; $player &lt;&lt;/if&gt;&gt;\
+&lt;h3&gt;Статус&lt;/h3&gt;\
+&lt;b&gt;Имя:&lt;/b&gt; &lt;&lt;if $ts&gt;&gt; &lt;span style=&quot;color:#ff1493;&quot;&gt;$player&lt;/span&gt; &lt;&lt;else&gt;&gt; $player &lt;&lt;/if&gt;&gt;\
 
-&lt;b&gt;Money:&lt;/b&gt; $money
-&lt;b&gt;Energy:&lt;/b&gt; $energy / $maxEnergy
+&lt;b&gt;Деньги:&lt;/b&gt; $money
+&lt;b&gt;Энергия:&lt;/b&gt; $energy / $maxEnergy
 &lt;&lt;if $ts&gt;&gt;\
-&lt;b&gt;Player strength:&lt;/b&gt; $playerStrength / 60 &lt;&lt;brass&gt;&gt;
+&lt;b&gt;Сила игрока:&lt;/b&gt; $playerStrength / 60 &lt;&lt;brass&gt;&gt;
 &lt;&lt;else&gt;&gt;\
-&lt;b&gt;Player strength:&lt;/b&gt; $playerStrength / 100 &lt;&lt;brass&gt;&gt;
+&lt;b&gt;Сила игрока:&lt;/b&gt; $playerStrength / 100 &lt;&lt;brass&gt;&gt;
 &lt;&lt;/if&gt;&gt;\
-&lt;&lt;if $playerCorruption &gt;= 40&gt;&gt; &lt;b&gt;Corruption:&lt;/b&gt; $playerCorruption / 100&lt;&lt;/if&gt;&gt;\
+&lt;&lt;if $playerCorruption &gt;= 40&gt;&gt; &lt;b&gt;Порча:&lt;/b&gt; $playerCorruption / 100&lt;&lt;/if&gt;&gt;\
 
 &lt;&lt;if $security &lt;= 30&gt;&gt;\
 	&lt;img src=&quot;img/ai/icon0.png&quot; style=&quot;max-width:30%;&quot;&gt;
@@ -1019,7 +1007,7 @@ Day: $day
 &lt;&lt;else&gt;&gt;\
 	&lt;img src=&quot;img/ai/icon100.png&quot; style=&quot;max-width:30%;&quot;&gt;
 &lt;&lt;/if&gt;&gt;\
-&lt;b&gt;House security:&lt;/b&gt;\
+&lt;b&gt;Защита дома:&lt;/b&gt;\
 &lt;&lt;if $security &lt;= 30&gt;&gt;\
 	&lt;span style=&quot;color:#c0392b;&quot;&gt;$security&lt;/span&gt;\
 &lt;&lt;elseif $security &lt;= 60&gt;&gt;\
@@ -1028,22 +1016,22 @@ Day: $day
 	&lt;span style=&quot;color:#2ecc71;&quot;&gt;$security&lt;/span&gt;\
 &lt;&lt;/if&gt;&gt;\
 &lt;&lt;if $talkedtoboss&gt;&gt; 
-&lt;b&gt;Gang dom:&lt;/b&gt; $gangdom
-&lt;b&gt;Chaos:&lt;/b&gt; $chaos &lt;&lt;/if&gt;&gt;
+&lt;b&gt;Влияние банды:&lt;/b&gt; $gangdom
+&lt;b&gt;Хаос:&lt;/b&gt; $chaos &lt;&lt;/if&gt;&gt;
 
-$namebigsis is in &lt;&lt;= $locationDisplay[$bigsisLocation]&gt;&gt;
-$namelilsis is in &lt;&lt;= $locationDisplay[$lilsisLocation]&gt;&gt;
-$namemom is in &lt;&lt;= $locationDisplay[$momLocation]&gt;&gt;
+$namebigsis сейчас: &lt;&lt;= $locationDisplay[$bigsisLocation]&gt;&gt;
+$namelilsis сейчас: &lt;&lt;= $locationDisplay[$lilsisLocation]&gt;&gt;
+$namemom сейчас: &lt;&lt;= $locationDisplay[$momLocation]&gt;&gt;
 </tw-passagedata><tw-passagedata pid="4" name="Your room" tags="Location" position="1050,325" size="100,100">&lt;img src=&quot;img/ai/mcroom.png&quot; style=&quot;max-width:80%;&quot;&gt;
 &lt;&lt;if $rentActive and (($day + 1 - $rentStartDay) % $rentInterval is 0)&gt;&gt;\
-	A bad feeling settles in. Tomorrow, payment is due.
+	Тревожное предчувствие сжимает грудь. Завтра придётся платить.
 &lt;&lt;/if&gt;&gt;\
 &lt;&lt;if $chaos&gt;&gt; \
-You hear unfamiliar voices in the hallway. 
+Из коридора доносятся незнакомые голоса. 
 &lt;&lt;/if&gt;&gt;\
 &lt;&lt;roomUI&gt;&gt;
 
-[[Hallway-&gt;hallway]]
+[[В коридор-&gt;hallway]]
 &lt;&lt;nicoleYourroom&gt;&gt;
 &lt;&lt;claraYourroom&gt;&gt;
 &lt;&lt;cassandraYourroom&gt;&gt;
@@ -1051,8 +1039,8 @@ You hear unfamiliar voices in the hallway.
 
 &lt;&lt;if $lilsisLocation is &quot;lilsisroom&quot; and $security &lt;= 20 and $chaos is false and $period is &quot;Night&quot; and $intruderlilsisCd &lt;=0 and random(1,100) &lt;= 30&gt;&gt;\
  	&lt;&lt;set $intruderlilsis = true&gt;&gt;\
-    There’s a commotion coming from $namelilsis&#39;s room.
-    [[Check it out -&gt;lilsisroom]]
+    Из комнаты $namelilsis доносится шум.
+    [[Проверить-&gt;lilsisroom]]
 &lt;&lt;/if&gt;&gt;\
 
 &lt;&lt;silently&gt;&gt;
@@ -1082,13 +1070,13 @@ You hear unfamiliar voices in the hallway.
 
 &lt;&lt;if $chaos&gt;&gt;
 	&lt;div class=&quot;house-warning&quot;&gt;
-		As you step out of your room, unfamiliar gang members are roaming your house like they own the place!
+		Как только ты выходишь из комнаты, незнакомые члены банды шатаются по дому, как у себя дома!
 	&lt;/div&gt;
 &lt;&lt;/if&gt;&gt;
 
 
 &lt;div class=&quot;house-question&quot;&gt;
-	Where do you want to go?
+	Куда пойти?
 &lt;/div&gt;
 
 &lt;div class=&quot;house-map&quot;&gt;
@@ -1117,7 +1105,7 @@ You hear unfamiliar voices in the hallway.
 		&lt;img src=&quot;img/portrait/cassandraicon.png&quot;&gt;
 	&lt;&lt;/if&gt;&gt;
 		&lt;/div&gt;
-        &lt;div class=&quot;room-label&quot;&gt;Your room&lt;/div&gt;
+        &lt;div class=&quot;room-label&quot;&gt;Моя комната&lt;/div&gt;
 	&lt;/div&gt;
 
 	&lt;div class=&quot;room-card&quot;&gt;
@@ -1136,7 +1124,7 @@ You hear unfamiliar voices in the hallway.
 				&lt;img src=&quot;img/portrait/momicon.jpg&quot;&gt;
 			&lt;&lt;/if&gt;&gt;
 		&lt;/div&gt;
-        &lt;div class=&quot;room-label&quot;&gt;$namelilsis&#39;s room&lt;/div&gt;
+        &lt;div class=&quot;room-label&quot;&gt;Комната $namelilsis&lt;/div&gt;
 	&lt;/div&gt;
 
 	&lt;div class=&quot;room-card&quot;&gt;
@@ -1155,7 +1143,7 @@ You hear unfamiliar voices in the hallway.
 				&lt;img src=&quot;img/portrait/momicon.jpg&quot;&gt;
 			&lt;&lt;/if&gt;&gt;
 		&lt;/div&gt;
-        &lt;div class=&quot;room-label&quot;&gt;$namebigsis&#39;s room&lt;/div&gt;
+        &lt;div class=&quot;room-label&quot;&gt;Комната $namebigsis&lt;/div&gt;
 	&lt;/div&gt;
 
 	&lt;div class=&quot;room-card&quot;&gt;
@@ -1174,7 +1162,7 @@ You hear unfamiliar voices in the hallway.
 				&lt;img src=&quot;img/portrait/momicon.jpg&quot;&gt;
 			&lt;&lt;/if&gt;&gt;
 		&lt;/div&gt;
-        &lt;div class=&quot;room-label&quot;&gt;$namemom&#39;s room&lt;/div&gt;
+        &lt;div class=&quot;room-label&quot;&gt;Комната $namemom&lt;/div&gt;
 	&lt;/div&gt;
 
 	&lt;div class=&quot;house-gap&quot;&gt;&lt;/div&gt;
@@ -1204,7 +1192,7 @@ You hear unfamiliar voices in the hallway.
 		&lt;img src=&quot;img/portrait/cassandraicon.png&quot;&gt;
 	&lt;&lt;/if&gt;&gt;
 		&lt;/div&gt;
-        &lt;div class=&quot;room-label&quot;&gt;Bathoom&lt;/div&gt;
+        &lt;div class=&quot;room-label&quot;&gt;Ванная&lt;/div&gt;
 	&lt;/div&gt;
 
 	&lt;div class=&quot;room-card&quot;&gt;
@@ -1232,7 +1220,7 @@ You hear unfamiliar voices in the hallway.
 		&lt;img src=&quot;img/portrait/cassandraicon.png&quot;&gt;
 	&lt;&lt;/if&gt;&gt;
 		&lt;/div&gt;
-        &lt;div class=&quot;room-label&quot;&gt;Kitchen&lt;/div&gt;
+        &lt;div class=&quot;room-label&quot;&gt;Кухня&lt;/div&gt;
 	&lt;/div&gt;
 
 	&lt;div class=&quot;room-card&quot;&gt;
@@ -1260,7 +1248,7 @@ You hear unfamiliar voices in the hallway.
 		&lt;img src=&quot;img/portrait/cassandraicon.png&quot;&gt;
 	&lt;&lt;/if&gt;&gt;
 		&lt;/div&gt;
-        &lt;div class=&quot;room-label&quot;&gt;Livingroom&lt;/div&gt;
+        &lt;div class=&quot;room-label&quot;&gt;Гостиная&lt;/div&gt;
 	&lt;/div&gt;
 
 	&lt;div class=&quot;room-card&quot;&gt;
@@ -1279,18 +1267,18 @@ You hear unfamiliar voices in the hallway.
 				&lt;img src=&quot;img/portrait/momicon.jpg&quot;&gt;
 			&lt;&lt;/if&gt;&gt;
 		&lt;/div&gt;
-        &lt;div class=&quot;room-label&quot;&gt;Outside&lt;/div&gt;
+        &lt;div class=&quot;room-label&quot;&gt;Улица&lt;/div&gt;
 	&lt;/div&gt;
 
 &lt;div class=&quot;house-action&quot;&gt;
-	&lt;&lt;link &quot;Reinforce the house&quot;&gt;&gt;
+	&lt;&lt;link &quot;Укрепить дом&quot;&gt;&gt;
 		&lt;&lt;goto &quot;securityfix1&quot;&gt;&gt;
 	&lt;&lt;/link&gt;&gt;
 &lt;/div&gt;
 &lt;/div&gt;\
 &lt;&lt;/nobr&gt;&gt;\
 &lt;&lt;if $ts and $chaos and $playerCorruption&gt;=80&gt;&gt;\
-&lt;&lt;link &quot;&lt;span style=&#39;color:#ff69b4;&#39;&gt;Fuck a gangmember&lt;/span&gt;&quot;&gt;&gt;\
+&lt;&lt;link &quot;&lt;span style=&#39;color:#ff69b4;&#39;&gt;Переспать с членом банды&lt;/span&gt;&quot;&gt;&gt;\
         &lt;&lt;goto &quot;tsgangfuckmenu&quot;&gt;&gt;\
     &lt;&lt;/link&gt;&gt;\
 &lt;&lt;/if&gt;&gt;\
@@ -1588,8 +1576,8 @@ Go to [[hallway]]
 
 </tw-passagedata><tw-passagedata pid="9" name="Bathroom" tags="Location" position="725,800" size="100,100">&lt;img src=&quot;img/ai/bathroom.png&quot; style=&quot;max-width:80%;&quot;&gt;
 &lt;&lt;if $lilsisLocation is &quot;Bathroom&quot; and random(1,100) &gt;80&gt;&gt;\
-You see $namelilsis walking out of the bathroom without pants.
-    [[Look at her-&gt;bathroomlilsisevent]]
+Ты видишь, как $namelilsis выходит из ванной без штанов.
+    [[Посмотреть на неё-&gt;bathroomlilsisevent]]
 &lt;&lt;/if&gt;&gt;\
 &lt;&lt;bigsisBathroom&gt;&gt;
 &lt;&lt;lilsisBathroom&gt;&gt;
@@ -1599,26 +1587,26 @@ You see $namelilsis walking out of the bathroom without pants.
 &lt;&lt;claraBathroom&gt;&gt;
 
 &lt;&lt;if $ts&gt;&gt;\
-	&lt;&lt;linkreplace &quot;Check out your body&quot;&gt;&gt;\
+	&lt;&lt;linkreplace &quot;Осмотреть своё тело&quot;&gt;&gt;\
 		&lt;&lt;if random(1, 2) is 1&gt;&gt;\
-			You pull up your shirt, revealing your medium sized boobs. 
+			Ты задираешь футболку, обнажая грудь среднего размера. 
 			&lt;img src=&quot;img/player/ts/inspect2.gif&quot; style=&quot;max-width:60%;&quot;&gt;
 		&lt;&lt;else&gt;&gt;\
-			You turn around and check yourself from behind. You stay there a moment, looking.
+			Ты оборачиваешься и рассматриваешь себя сзади. Задерживаешься на мгновение, разглядывая.
 			&lt;img src=&quot;img/player/ts/inspect.webp&quot; style=&quot;max-width:60%;&quot;&gt;
 		&lt;&lt;/if&gt;&gt;\
 	&lt;&lt;/linkreplace&gt;&gt;\
 &lt;&lt;/if&gt;&gt;\
 
 &lt;&lt;if not _bathroomBusy&gt;&gt;\
-	[[Shower-&gt;shower1]]
+	[[Душ-&gt;shower1]]
  &lt;&lt;else&gt;&gt;\
- 	Shower is busy.
+ 	Душ занят.
 &lt;&lt;/if&gt;&gt;\
 
-Go to [[hallway]] 
+Перейти в [[коридор-&gt;hallway]] 
 </tw-passagedata><tw-passagedata pid="10" name="Livingroom" tags="Location" position="875,1125" size="100,100">&lt;img src=&quot;img/ai/livingroom.png&quot; style=&quot;max-width:80%;&quot;&gt;
-Go to [[hallway]] 
+Перейти в [[коридор-&gt;hallway]] 
 &lt;&lt;lilsisLivingroom&gt;&gt;
 &lt;&lt;bigsisLivingroom&gt;&gt;
 &lt;&lt;momLivingroom&gt;&gt;
@@ -2164,53 +2152,53 @@ Go to [[hallway]]
 &lt;&lt;set $barbanned = 0&gt;&gt;
 &lt;&lt;set $gangorgyeventCd = 0&gt;&gt;
 
-&lt;&lt;set $helenliamevent1CD = 0&gt;&gt;</tw-passagedata><tw-passagedata pid="17" name="info" tags="" position="800,0" size="100,100">$namebigsis love: $bigsisLove / 100
-$namebigsis corruption: $bigsisCorruption / 100
+&lt;&lt;set $helenliamevent1CD = 0&gt;&gt;</tw-passagedata><tw-passagedata pid="17" name="info" tags="" position="800,0" size="100,100">$namebigsis любовь: $bigsisLove / 100
+$namebigsis порча: $bigsisCorruption / 100
 
-$namelilsis love: $lilsisLove / 100
-$namelilsis corruption: $lilsisCorruption / 100
+$namelilsis любовь: $lilsisLove / 100
+$namelilsis порча: $lilsisCorruption / 100
 
-$namemom love: $momLove / 100
-$namemom corruption: $momCorruption / 100
+$namemom любовь: $momLove / 100
+$namemom порча: $momCorruption / 100
 
 
 &lt;&lt;if $rentActive&gt;&gt;\
 	&lt;&lt;set _daysUntil = $rentInterval - (($day - $rentStartDay) % $rentInterval)&gt;&gt;\
 	&lt;&lt;if _daysUntil is $rentInterval&gt;&gt;\
-		Rent is due today.
+		Аренда к оплате сегодня.
 	&lt;&lt;else&gt;&gt;\
-		Rent due in &lt;&lt;print _daysUntil&gt;&gt; days.
+		Аренда через &lt;&lt;print _daysUntil&gt;&gt; дн.
 	&lt;&lt;/if&gt;&gt;\
 &lt;&lt;/if&gt;&gt;\
-Rent cost: $rentCost
+Стоимость аренды: $rentCost
 
 &lt;&lt;if $uptownUnlocked&gt;&gt;\
-&lt;&lt;linkreplace &quot;Toggle neighbor&#39;s stats&quot;&gt;&gt;\
+&lt;&lt;linkreplace &quot;Статистика соседей&quot;&gt;&gt;\
 	&lt;&lt;set $gntoggle = !$gntoggle&gt;&gt;\
 	&lt;&lt;if $gntoggle&gt;&gt;\
-		Neighbor&#39;s stats ENABLED.\
+		Статистика соседей ВКЛЮЧЕНА.\
 	&lt;&lt;else&gt;&gt;\
-		Neighbor&#39;s statse DISABLED.\
+		Статистика соседей ВЫКЛЮЧЕНА.\
 	&lt;&lt;/if&gt;&gt;\
 &lt;&lt;/linkreplace&gt;&gt;\
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;if $gntoggle&gt;&gt;\
-$namegf love: $gfLove / 100
-$namegf corruption: $gfCorruption / 100
-$namegf gang corruption: $gfGangcorr / 100
-Couple status: $gf
+$namegf любовь: $gfLove / 100
+$namegf порча: $gfCorruption / 100
+$namegf порча от банды: $gfGangcorr / 100
+Статус пары: $gf
 
-Helen corruption: $helenCorruption / 100
+Порча Хелен: $helenCorruption / 100
 
-Liam domination: $liamdom / 100
-Liam submission: $liamsub / 100
+Доминирование Лиама: $liamdom / 100
+Подчинение Лиама: $liamsub / 100
 &lt;&lt;/if&gt;&gt;
-&lt;b&gt;Security:&lt;/b&gt; This will decrease each night. When it gets low, bad things will start happening around the house. 
-&lt;b&gt;Gangdom: &lt;/b&gt;This determines how much control the gang has over your family.
+&lt;b&gt;Защита:&lt;/b&gt; Уменьшается каждую ночь. Когда она станет низкой, вокруг дома начнут происходить плохие вещи. 
+&lt;b&gt;Влияние банды: &lt;/b&gt;Определяет, насколько сильно банда контролирует твою семью.
 &lt;&lt;if $uptownUnlocked&gt;&gt;
-[[Tips for neighbors-&gt;tips1]]
+[[Советы по соседям-&gt;tips1]]
 &lt;&lt;/if&gt;&gt;
-[[Pornstars used-&gt;pornstars]]</tw-passagedata><tw-passagedata pid="18" name="dialogBoxes" tags="widget" position="1500,0" size="100,100">&lt;&lt;widget &quot;bigsis&quot; container&gt;&gt;
+[[Порноактрисы в игре-&gt;pornstars]]</tw-passagedata><tw-passagedata pid="18" name="dialogBoxes" tags="widget" position="1500,0" size="100,100">&lt;&lt;widget &quot;bigsis&quot; container&gt;&gt;
 &lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;\
     &lt;&lt;say $namebigsis &#39;img/portrait/bigsis.jpg&#39;&gt;&gt;_contents&lt;&lt;/say&gt;&gt;
 &lt;&lt;elseif $bigsisGangcorr &gt;= 40 and $bigsisGangcorr &lt; 70&gt;&gt;\
@@ -2453,7 +2441,7 @@ Your mind races with fear, anger, and you need to decide what to do.
   &lt;&lt;/if&gt;&gt;
   &lt;&lt;updatePeriod&gt;&gt;
 &lt;&lt;/widget&gt;&gt;
-</tw-passagedata><tw-passagedata pid="21" name="sleep" tags="" position="1025,500" size="100,100">You get in bed and sleep through the night.
+</tw-passagedata><tw-passagedata pid="21" name="sleep" tags="" position="1025,500" size="100,100">Ты ложишься в постель и спишь всю ночь.
 &lt;img src=&quot;img/player/sleep.gif&quot; style=&quot;max-width:80%;&quot;&gt;
 
   &lt;&lt;ghIncome&gt;&gt;\
@@ -2466,12 +2454,12 @@ Your mind races with fear, anger, and you need to decide what to do.
 &lt;&lt;KidnappedSleep&gt;&gt;
 
 &lt;&lt;if $fightLostSleep&gt;&gt;\
-You wake up sore and drained. You passed out after last night’s beating, leaving you with less energy than usual.
+Ты просыпаешься разбитым и обессиленным. После вчерашней побойки ты отключился, поэтому энергии меньше обычного.
 &lt;&lt;set $energy -=20&gt;&gt;\
 &lt;&lt;set $fightLostSleep = false&gt;&gt;
 &lt;&lt;/if&gt;&gt;\
 
-[[Wake up -&gt;Your room]]
+[[Проснуться-&gt;Your room]]
 
 
 &lt;&lt;silently&gt;&gt;
@@ -2484,9 +2472,9 @@ You wake up sore and drained. You passed out after last night’s beating, leavi
  &lt;&lt;if $bigsisGangcorr&gt;70 and not $bigsiskidnapped and $gangdom&gt;50 and random(1,100)&gt;90&gt;&gt;
 &lt;&lt;goto &quot;bigsisnightevent&quot;&gt;&gt;
 &lt;&lt;/if&gt;&gt;
- &lt;&lt;/silently&gt;&gt;</tw-passagedata><tw-passagedata pid="22" name="notTired" tags="" position="1225,325" size="100,100">You can only go to sleep at night.
+ &lt;&lt;/silently&gt;&gt;</tw-passagedata><tw-passagedata pid="22" name="notTired" tags="" position="1225,325" size="100,100">Спать можно только ночью.
 
-[[Go back -&gt;Your room]]</tw-passagedata><tw-passagedata pid="23" name="debug" tags="" position="900,0" size="100,100">&lt;h2&gt;DEBUG MENU&lt;/h2&gt;
+[[Назад-&gt;Your room]]</tw-passagedata><tw-passagedata pid="23" name="debug" tags="" position="900,0" size="100,100">&lt;h2&gt;DEBUG MENU&lt;/h2&gt;
 
 &lt;&lt;link &quot;chaos&quot;&gt;&gt;&lt;&lt;set $chaos to true&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;link &quot;removeChaos&quot;&gt;&gt; &lt;&lt;set $chaos to false&gt;&gt; &lt;&lt;/link&gt;&gt;
@@ -3282,9 +3270,9 @@ You search through the abandoned house, stepping over broken furniture and debri
 
 </tw-passagedata><tw-passagedata pid="58" name="shouldsleep" tags="" position="1225,425" size="100,100">&lt;img src=&quot;img/ai/mcroom.png&quot; style=&quot;max-width:80%;&quot;&gt;
 
-You should sleep in your bed through the night.
+Тебе стоит поспать в своей постели всю ночь.
 
-[[Sleep -&gt;sleep]]</tw-passagedata><tw-passagedata pid="59" name="barjob" tags="" position="3200,500" size="100,100">You ask the bartender if there are available jobs for you. He goes towards the back and gets the bar owner.
+[[Спать-&gt;sleep]]</tw-passagedata><tw-passagedata pid="59" name="barjob" tags="" position="3200,500" size="100,100">You ask the bartender if there are available jobs for you. He goes towards the back and gets the bar owner.
 
 
 &lt;&lt;barowner&gt;&gt; So you are looking for a job, huh?&lt;&lt;/barowner&gt;&gt;
@@ -3380,19 +3368,19 @@ You really need some way to earn money. What could happen if you can&#39;t get t
 
 &lt;&lt;widget &quot;updateLocationDisplay&quot;&gt;&gt;
 &lt;&lt;set $locationDisplay = {
-    &quot;lilsisroom&quot;: $namelilsis + &quot;&#39;s room&quot;,
-    &quot;bigsisroom&quot;: $namebigsis + &quot;&#39;s room&quot;,
-    &quot;momroom&quot;: $namemom + &quot;&#39;s room&quot;,
-    &quot;Your room&quot;: &quot;Your room&quot;,
-    &quot;Livingroom&quot;: &quot;Living room&quot;,
-    &quot;Kitchen&quot;: &quot;Kitchen&quot;,
-    &quot;Bathroom&quot;: &quot;Bathroom&quot;,
-    &quot;hallway&quot;: &quot;Hallway&quot;,
-    &quot;none&quot;: &quot;Not here&quot;,
-    &quot;Bar&quot;: &quot;Bar&quot;,
-    &quot;Brothel&quot;: &quot;Brothel&quot;,
-    &quot;Gang HQ&quot;: &quot;Gang HQ&quot;,
-    &quot;Glory House&quot;: &quot;Glory House&quot;
+    &quot;lilsisroom&quot;: &quot;Комната &quot; + $namelilsis,
+    &quot;bigsisroom&quot;: &quot;Комната &quot; + $namebigsis,
+    &quot;momroom&quot;: &quot;Комната &quot; + $namemom,
+    &quot;Your room&quot;: &quot;Моя комната&quot;,
+    &quot;Livingroom&quot;: &quot;Гостиная&quot;,
+    &quot;Kitchen&quot;: &quot;Кухня&quot;,
+    &quot;Bathroom&quot;: &quot;Ванная&quot;,
+    &quot;hallway&quot;: &quot;Коридор&quot;,
+    &quot;none&quot;: &quot;Не здесь&quot;,
+    &quot;Bar&quot;: &quot;Бар&quot;,
+    &quot;Brothel&quot;: &quot;Бордель&quot;,
+    &quot;Gang HQ&quot;: &quot;Штаб банды&quot;,
+    &quot;Glory House&quot;: &quot;Дом Славы&quot;
 }&gt;&gt;
 
 &lt;&lt;/widget&gt;&gt;</tw-passagedata><tw-passagedata pid="61" name="lilsisgrope" tags="action" position="500,400" size="100,100">&lt;&lt;if $energy &gt;= 15&gt;&gt;
@@ -5155,30 +5143,25 @@ Knowing this is Tray&#39;s little sister makes it 10 times better!
 &lt;video src=&quot;img/others/nicole/bathroom.webm&quot; autoplay muted loop style=&quot;max-width:80%;&quot;&gt;&lt;/video&gt;
 
 
- [[Finish up-&gt;hallway]]</tw-passagedata><tw-passagedata pid="147" name="intro1" tags="" position="350,100" size="100,100">World War III started, and everything went to shit. You and your family went into hiding in your homemade bunker. You were lucky—your father was a strange builder with a lot of free time.
+ [[Finish up-&gt;hallway]]</tw-passagedata><tw-passagedata pid="147" name="intro1" tags="" position="350,100" size="100,100">Началась Третья мировая война, и всё пошло к праху. Вы с семьёй спрятались в самодельном бункере. Вам повезло — твой отец был чудаковатым строителем с кучей свободного времени.
 
-&lt;&lt;mom&gt;&gt; Mother  name: &lt;&lt;textbox &quot;$namemom&quot; &quot;Ava&quot;&gt;&gt;&lt;&lt;/mom&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; Older sis name: &lt;&lt;textbox &quot;$namebigsis&quot; &quot;Kendra&quot;&gt;&gt;&lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;lilsis&gt;&gt;Younger sis name: &lt;&lt;textbox &quot;$namelilsis&quot; &quot;Lily&quot;&gt;&gt; &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;mom&gt;&gt; Имя матери: &lt;&lt;textbox &quot;$namemom&quot; &quot;Ava&quot;&gt;&gt;&lt;&lt;/mom&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Имя старшей сестры: &lt;&lt;textbox &quot;$namebigsis&quot; &quot;Kendra&quot;&gt;&gt;&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;Имя младшей сестры: &lt;&lt;textbox &quot;$namelilsis&quot; &quot;Lily&quot;&gt;&gt; &lt;&lt;/lilsis&gt;&gt;
 
-You and your family lived there for five years. Your younger sister grew to love you as a protective big brother, even though you are adopted. Your older sister was still bratty and often a headache to deal with, but over time, it grew on you. You got used to handling her. She probably had a hard time coping with everything that happened at the beginning of the war.
+Вы прожили там пять лет. Младшая сестра привязалась к тебе как к заботливому старшему брату, хотя ты и приёмный. Старшая сестра всё так же вела себя как капризная принцесса и частенько доставляла головную боль, но со временем ты привык с ней справляться. Ей, наверное, было тяжело свыкнуться со всем, что случилось в начале войны.
 
-Your mother was loving and caring. She always checked on you, even when you kept to yourself. Your father was always a bit of a dork who didn’t do much for himself. He never had a real job—he just built a lot of random things in and around the house. In the bunker, he mostly kept to himself, watching old cartoon movies.
+Твоя мать была любящей и заботливой. Она всегда проверяла, как ты, даже когда ты держался в стороне. Отец всегда был немного чудаком и мало что делал для себя. У него никогда не было настоящей работы — он просто строил кучу разных вещей в доме и вокруг него. В бункере он обычно сидел сам по себе и смотрел старые мультфильмы.
 
-One night, your parents gathered everyone to share some bad news. [[The power generator had broken down.-&gt;intro2]]
+Однажды ночью родители собрали всех, чтобы сообщить плохие новости. [[Генератор сломался.-&gt;intro2]]</tw-passagedata><tw-passagedata pid="148" name="intro2" tags="" position="450,100" size="100,100">Следующая главная цель была ясна: покинуть бункер и найти другое место для жизни.
 
+Скитаясь с места на место и останавливаясь в самых разных убежищах, вы в конце концов обосновались в большом особняке. Мир теперь стал совершенно другим — полная анархия. Не было ни правительства, ни работающей инфраструктуры. Здесь приходилось искать пропитание и выживать.
 
+Однажды ночью в ваш дом внезапно ворвалась группа бандитов. Твой отец схватил единственное ружьё, что у вас было, и вступил с ними в бой. Завязалась жестокая перестрелка, и он приказал тебе бежать вместе с сёстрами и матерью в безопасное место. Ты выбежал наружу и обогнул дом, заметив машину бандитов с ключами внутри. Ты сел в неё и стал ждать отца.
 
+Через мгновение он вылетел наружу, тяжело раненный, крича, чтобы ты уезжал без него. Он всё ещё сдерживал бандитов, пока те приближались. [[Ты замешкался — но потом уехал, пока ещё мог.-&gt;intro3]]</tw-passagedata><tw-passagedata pid="149" name="intro3" tags="" position="550,100" size="100,100">Через несколько часов машина сломалась. Вы с семьёй пешком направились к ближайшему городу, по дороге прячась и избегая людей. Никогда нельзя было знать их намерений.
 
-</tw-passagedata><tw-passagedata pid="148" name="intro2" tags="" position="450,100" size="100,100">The next major goal was clear: leave the bunker and find somewhere else to live.
-
-After jumping from place to place and staying in different locations, you eventually settled in a large mansion. The world was completely different now—total anarchy. There was no government and no functioning infrastructure. Out here, you had to scavenge and survive.
-
-One night, a group of bandits suddenly broke into your house. Your father grabbed the only gun you had and started fighting them. A violent shootout erupted, and he ordered you to run with your sisters and mother to safety. You ran outside and around the house, spotting the bandits’ car with the keys still inside. You got in and waited for your father.
-
-He burst out moments later, badly injured, screaming at you to leave without him. He was still holding the bandits back as they closed in. [[You hesitated—but then you drove away while you still could.-&gt;intro3]]</tw-passagedata><tw-passagedata pid="149" name="intro3" tags="" position="550,100" size="100,100">After a few hours, the car broke down. You and your family walked toward the nearest town, hiding and avoiding people along the way. You never knew their intentions.
-
-After several days, you reached a large city. You found a house in a good location. After barricading some windows and reinforcing the doors, the house was in livable condition. [[You and your family decided to stay.-&gt;Your room]]
+Через несколько дней вы добрались до большого города. Вы нашли дом в хорошем месте. Забив часть окон и укрепив двери, вы сделали дом пригодным для жизни. [[Вы с семьёй решили остаться.-&gt;Your room]]
 
 &lt;&lt;updatePeriod&gt;&gt;
 &lt;&lt;updateLocations&gt;&gt;</tw-passagedata><tw-passagedata pid="150" name="Big ass" tags="" position="3800,1925" size="100,100">&lt;img src=&quot;img/ai/trader.png&quot; style=&quot;max-width:80%;&quot;&gt;
@@ -20245,7 +20228,7 @@ After a while they finish, one after the other, leaving you on the floor messy a
 </tw-passagedata><tw-passagedata pid="732" name="roomWidget" tags="widget" position="675,475" size="100,100">&lt;&lt;widget &quot;roomUI&quot;&gt;&gt;\
 &lt;&lt;nobr&gt;&gt;
 
-&lt;&lt;link &quot;Sleep&quot;&gt;&gt;
+&lt;&lt;link &quot;Спать&quot;&gt;&gt;
 	&lt;&lt;if $period is &quot;Night&quot;&gt;&gt;
 		&lt;&lt;if $bigsisLocation is &quot;bigsisroom&quot; and $security &lt;= 20 and not $chaos and $intruderbigsiscd &lt; 1 and random(1,100) &gt; 90&gt;&gt;
 			&lt;&lt;goto &quot;bigsisintruderevent1&quot;&gt;&gt;
@@ -20259,7 +20242,7 @@ After a while they finish, one after the other, leaving you on the floor messy a
 
  | 
 
-&lt;&lt;link &quot;Nap (skip time)&quot;&gt;&gt;
+&lt;&lt;link &quot;Вздремнуть (пропустить время)&quot;&gt;&gt;
 	&lt;&lt;if $period is &quot;Night&quot;&gt;&gt;
 		&lt;&lt;goto &quot;sleep&quot;&gt;&gt;
 	&lt;&lt;elseif $ts and $chaos and random(1,100) &gt;= 90&gt;&gt;
@@ -20275,23 +20258,23 @@ After a while they finish, one after the other, leaving you on the floor messy a
 
  | 
 
-[[PC-&gt;PC1]]
+[[ПК-&gt;PC1]]
 
  | 
 
-[[Workout-&gt;workout1]]
+[[Тренировка-&gt;workout1]]
 
 &lt;&lt;if $playerCorruption &gt; 10&gt;&gt;
 
  | 
 
-&lt;&lt;linkreplace &quot;Read a book&quot;&gt;&gt;
+&lt;&lt;linkreplace &quot;Читать книгу&quot;&gt;&gt;
 	&lt;&lt;if $energy &gt;= 20&gt;&gt;
 		&lt;&lt;set $energy -= 20&gt;&gt;
 		&lt;&lt;set $playerCorruption -= 15&gt;&gt;
-		&lt;em&gt;You spend some time reading. You feel a little more like yourself.&lt;/em&gt;
+		&lt;em&gt;Ты немного читаешь. Чувствуешь себя чуть более собой.&lt;/em&gt;
 	&lt;&lt;else&gt;&gt;
-		You don’t have enough energy.
+		Недостаточно энергии.
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 
@@ -20301,8 +20284,8 @@ After a while they finish, one after the other, leaving you on the floor messy a
 &lt;&lt;/widget&gt;&gt;\
 
 
-OLD ROOM:
-&lt;&lt;link &quot;Sleep&quot;&gt;&gt;
+СТАРАЯ КОМНАТА:
+&lt;&lt;link &quot;Спать&quot;&gt;&gt;
 	&lt;&lt;if $period is &quot;Night&quot;&gt;&gt;
     	&lt;&lt;if $bigsisLocation is &quot;bigsisroom&quot; and $security &lt;= 20 and not $chaos and $intruderbigsiscd &lt; 1 and random(1,100) &gt;90&gt;&gt;\
         	&lt;&lt;goto &quot;bigsisintruderevent1&quot;&gt;&gt;\
@@ -20313,7 +20296,7 @@ OLD ROOM:
 		&lt;&lt;goto &quot;notTired&quot;&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;/link&gt;&gt;
-&lt;&lt;link &quot;Nap (skip time)&quot;&gt;&gt;
+&lt;&lt;link &quot;Вздремнуть (пропустить время)&quot;&gt;&gt;
 	&lt;&lt;if $period is &quot;Night&quot;&gt;&gt;\
 		&lt;&lt;goto &quot;sleep&quot;&gt;&gt;\
 	&lt;&lt;elseif $ts and $chaos and random(1,100) &gt;=90&gt;&gt;\
@@ -20326,16 +20309,16 @@ OLD ROOM:
     &lt;&lt;/if&gt;&gt;\
 &lt;&lt;/link&gt;&gt;
 
-[[PC -&gt;PC1]] 
-[[Workout -&gt;workout1]]
+[[ПК-&gt;PC1]] 
+[[Тренировка-&gt;workout1]]
 &lt;&lt;if $playerCorruption &gt; 10&gt;&gt;\
-&lt;&lt;linkreplace &quot;Read a book&quot;&gt;&gt;\
+&lt;&lt;linkreplace &quot;Читать книгу&quot;&gt;&gt;\
 	&lt;&lt;if $energy &gt;= 20&gt;&gt;\
 		&lt;&lt;set $energy -= 20&gt;&gt;\
 		&lt;&lt;set $playerCorruption -= 15&gt;&gt;\
-		&lt;em&gt;You spend some time reading. You feel a little more like yourself. (−15 Corruption)&lt;/em&gt;
+		&lt;em&gt;Ты немного читаешь. Чувствуешь себя чуть более собой. (−15 порчи)&lt;/em&gt;
 	&lt;&lt;else&gt;&gt;\
-		You don’t have enough energy. (Need at least 20)\
+		Недостаточно энергии. (Нужно не менее 20)\
 	&lt;&lt;/if&gt;&gt;\
 &lt;&lt;/linkreplace&gt;&gt;\
 &lt;&lt;/if&gt;&gt;\</tw-passagedata><tw-passagedata pid="733" name="KidnappedEncountersWidget" tags="widget" position="825,550" size="100,100">YOUR ROOM CLARA
