@@ -823,7 +823,29 @@ margin-top: 10px;
 	.eastside-card {
 		height: 70px;
 	}
-}</style><script role="script" id="twine-user-script" type="text/twine-javascript">// speech.min.js, for SugarCube 2, by Chapel
+}
+/* === Extended Edition: new elements === */
+.nt-badge {
+	display: inline-block;
+	margin: 0.4em 0 0.8em;
+	padding: 0.15em 0.6em;
+	font-size: 0.85em;
+	letter-spacing: 0.03em;
+	color: #ff9ad5;
+	background: #171016;
+	border: 1px solid #552b48;
+	border-radius: 999px;
+}
+.nt-card {
+	border: 1px solid #444;
+	border-left: 4px solid #7a4b6b;
+	background: #151515;
+	padding: 0.6em 0.8em;
+	margin: 0.8em 0;
+	border-radius: 6px;
+}
+a.link-internal[data-nt="sub"] { color: #ff69b4; }
+</style><script role="script" id="twine-user-script" type="text/twine-javascript">// speech.min.js, for SugarCube 2, by Chapel
 // v1.1.1, 2024-07-22, 336675ff2cabe5f729a5f30d86aa409cc8432726
 ;!function(){"use strict";var a=new Map;function t(t,e,r){if(void 0===r&&e&&(r=e,e=null),State.length)throw new Error("addCharacter() -> must be called before story starts");t&&r?(a.has(t)&&console.error('addCharacter() -> overwriting character "'+t+'"'),a.set(t,{displayName:e,image:r})):console.error("addCharacter() -> invalid arguments")}function e(t,e,r,s){var n=$(document.createElement("div")).addClass(Util.slugify(e)+" say"),i=a.has(e)?a.get(e).image:null,o=$(document.createElement("img")).attr("src",s||i||"");o.attr("src")&&o.attr("src").trim()&&n.append(o);var c=e.toUpperFirst();return a.has(e)&&a.get(e).displayName&&(c=a.get(e).displayName),n.append($(document.createElement("p")).wiki(c)).append($(document.createElement("p")).wiki(r)),t&&(t instanceof $||(t=$(t)),n.appendTo(t)),n}setup.say=e,setup.addCharacter=t,Macro.add("character",{handler:function(){t(this.args[0],this.args[1],this.args[2])}}),$(document).one(":passagestart",(function(){var t=Array.from(a.keys());t.push("say"),Macro.add(t,{tags:null,handler:function(){"say"!==this.name?e(this.output,this.name,this.payload[0].contents):e(this.output,this.args[0],this.payload[0].contents,this.args[1])}})}))}();
 // end speech.min.js
@@ -940,7 +962,7 @@ margin-top: 10px;
     window.cont = window.cont || setup.cont;
 
 }());
-</script><tw-tag name="startup" color="yellow"></tw-tag><tw-tag name="notes" color="blue"></tw-tag><tw-tag name="Widget" color="blue"></tw-tag><tw-tag name="Startup" color="purple"></tw-tag><tw-tag name="widget" color="green"></tw-tag><tw-tag name="wigdet" color="green"></tw-tag><tw-tag name="Location" color="yellow"></tw-tag><tw-tag name="action" color="red"></tw-tag><tw-tag name="passageinit" color="purple"></tw-tag><tw-tag name="PassageInit" color="purple"></tw-tag><tw-tag name="Passageinit" color="yellow"></tw-tag><tw-tag name="passagefooter" color="purple"></tw-tag><tw-tag name="passageheader" color="purple"></tw-tag><tw-tag name="ticketLocations" color="green"></tw-tag><tw-tag name="breakfastWidgety" color="blue"></tw-tag><tw-tag name="fightcalc" color="blue"></tw-tag><tw-tag name="placeholder" color="orange"></tw-tag><tw-tag name="quest" color="blue"></tw-tag><tw-tag name="statsDecayWidget" color="blue"></tw-tag><tw-tag name="Event" color="purple"></tw-tag><tw-tag name="outsideholder" color="purple"></tw-tag><tw-tag name="holders" color="orange"></tw-tag><tw-passagedata pid="1" name="Start" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/ai/introfront.png&quot; style=&quot;max-width:80%;&quot;&gt;
+</script><tw-tag name="startup" color="yellow"></tw-tag><tw-tag name="notes" color="blue"></tw-tag><tw-tag name="Widget" color="blue"></tw-tag><tw-tag name="Startup" color="purple"></tw-tag><tw-tag name="widget" color="green"></tw-tag><tw-tag name="wigdet" color="green"></tw-tag><tw-tag name="Location" color="yellow"></tw-tag><tw-tag name="action" color="red"></tw-tag><tw-tag name="passageinit" color="purple"></tw-tag><tw-tag name="PassageInit" color="purple"></tw-tag><tw-tag name="Passageinit" color="yellow"></tw-tag><tw-tag name="passagefooter" color="purple"></tw-tag><tw-tag name="passageheader"<tw-passagedata pid="1" name="Start" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/ai/introfront.png&quot; style=&quot;max-width:80%;&quot;&gt;
 
 Hey and welcome to City of Cinders! This game is heavily inspired by Condemned Town Expanded by Voluntas. I recommend to check out that game if you enjoy the idea of this one!
 
@@ -963,6 +985,8 @@ Forced feminization status:&lt;&lt;if $forcedfem&gt;&gt;&lt;b&gt; ENABLED&lt;/b&
 &lt;&lt;/link&gt;&gt;
 
 [[Changelog (spoilers!)]]
+
+[[Extended Edition — what was added-&gt;ntNewContent]]
 &lt;&lt;updateLocationDisplay&gt;&gt;
 
 
@@ -1071,7 +1095,12 @@ You hear unfamiliar voices in the hallway.
  &lt;&lt;goto &quot;tsyourroom&quot;&gt;&gt;
  &lt;&lt;/if&gt;&gt;
 
-  &lt;&lt;/silently&gt;&gt;</tw-passagedata><tw-passagedata pid="5" name="hallway" tags="Location" position="1000,850" size="200,200">&lt;&lt;nobr&gt;&gt;
+  &lt;&lt;/silently&gt;&gt;
+
+&lt;&lt;ntSubStatusCard&gt;&gt;
+&lt;&lt;if $chaos&gt;&gt;
+[[Be useful to the house-&gt;ntSubMenu]]
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="5" name="hallway" tags="Location" position="1000,850" size="200,200">&lt;&lt;nobr&gt;&gt;
 &lt;div class=&quot;house-top-image&quot;&gt;
 	&lt;&lt;if $chaos&gt;&gt;
 		&lt;img src=&quot;img/ai/hallwaychaos.png&quot;&gt;
@@ -1289,6 +1318,9 @@ You hear unfamiliar voices in the hallway.
 &lt;/div&gt;
 &lt;/div&gt;\
 &lt;&lt;/nobr&gt;&gt;\
+&lt;&lt;ntTsOfferButton&gt;&gt;
+&lt;&lt;ntTsHallwayBadge&gt;&gt;
+
 &lt;&lt;if $ts and $chaos and $playerCorruption&gt;=80&gt;&gt;\
 &lt;&lt;link &quot;&lt;span style=&#39;color:#ff69b4;&#39;&gt;Fuck a gangmember&lt;/span&gt;&quot;&gt;&gt;\
         &lt;&lt;goto &quot;tsgangfuckmenu&quot;&gt;&gt;\
@@ -1357,6 +1389,11 @@ You hear unfamiliar voices in the hallway.
 	&lt;&lt;goto &quot;livingroomgangOrgy&quot;&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
+&lt;&lt;if $vanessaKnows &lt; 1 and $vanessaTricked and $chaos and $playerCorruption &gt;= 30 and random(1,100) &gt; 92&gt;&gt;
+&lt;&lt;set $vanessaKnows to 1&gt;&gt;
+&lt;&lt;goto &quot;ntVanessaDeal&quot;&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;ntEventCheck&gt;&gt;
 &lt;&lt;/silently&gt;&gt;</tw-passagedata><tw-passagedata pid="6" name="lilsisroom" tags="Location" position="650,700" size="100,100">&lt;img src=&quot;img/ai/sisroom2.png&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;if $lilsisLocation is &quot;lilsisroom&quot; and $chaos is true and random(1,100) &gt;=60&gt;&gt;
@@ -1582,6 +1619,11 @@ Go to [[hallway]]
         &lt;&lt;/linkreplace&gt;&gt;
     &lt;&lt;/if&gt;&gt;
 
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $chaos and $gangdom &gt;= 40 and $ntEventCd &lt; 1 and random(1,100) &gt; 88&gt;&gt;
+	&lt;&lt;set $ntEventCd to 4&gt;&gt;
+	[[They want an audience-&gt;ntUseInFront]]
 &lt;&lt;/if&gt;&gt;
 
 Go to [[hallway]] 
@@ -2164,7 +2206,18 @@ Go to [[hallway]]
 &lt;&lt;set $barbanned = 0&gt;&gt;
 &lt;&lt;set $gangorgyeventCd = 0&gt;&gt;
 
-&lt;&lt;set $helenliamevent1CD = 0&gt;&gt;</tw-passagedata><tw-passagedata pid="17" name="info" tags="" position="800,0" size="100,100">$namebigsis love: $bigsisLove / 100
+&lt;&lt;set $helenliamevent1CD = 0&gt;&gt;
+
+// ==== Extended Edition: new variables ====
+&lt;&lt;set $ntEventCd = 0&gt;&gt;
+&lt;&lt;set $ntSleepDreamCd = 0&gt;&gt;
+&lt;&lt;set $ntDreams = 0&gt;&gt;
+&lt;&lt;set $ntFame = 0&gt;&gt;
+&lt;&lt;set $ntAriaClaims = 0&gt;&gt;
+&lt;&lt;set $ntVanessa = 0&gt;&gt;
+&lt;&lt;set $vanessaKnows = 0&gt;&gt;
+&lt;&lt;set $ntRentOffer = 0&gt;&gt;
+&lt;&lt;set $ntSeen = false&gt;&gt;</tw-passagedata><tw-passagedata pid="17" name="info" tags="" position="800,0" size="100,100">$namebigsis love: $bigsisLove / 100
 $namebigsis corruption: $bigsisCorruption / 100
 
 $namelilsis love: $lilsisLove / 100
@@ -2429,6 +2482,7 @@ Your mind races with fear, anger, and you need to decide what to do.
 &lt;&lt;if $gangorgyeventCd &gt; 0&gt;&gt;\
 	&lt;&lt;set $gangorgyeventCd -= 1&gt;&gt;\
 &lt;&lt;/if&gt;&gt;\
+&lt;&lt;ntNightCheck&gt;&gt;
 &lt;&lt;if $intruderlilsisCd &gt; 0&gt;&gt;\
 	&lt;&lt;set $intruderlilsisCd -= 1&gt;&gt;\
 &lt;&lt;/if&gt;&gt;\
@@ -2476,6 +2530,7 @@ You wake up sore and drained. You passed out after last night’s beating, leavi
 
 &lt;&lt;silently&gt;&gt;
 &lt;&lt;sleepNight&gt;&gt;
+&lt;&lt;ntNightCheck&gt;&gt;
 &lt;&lt;strengthDecay&gt;&gt;
 &lt;&lt;checkWakeupEvents&gt;&gt;
 &lt;&lt;/silently&gt;&gt;
@@ -4557,6 +4612,10 @@ You look at the collection for something you like.
 &lt;&lt;/if&gt;&gt;\
 
 
+&lt;&lt;if $playerCorruption &gt;= 45 and $chaos&gt;&gt;
+[[Stand in the hall and be looked at-&gt;ntGangHqShow]]
+&lt;&lt;/if&gt;&gt;
+
 [[Go back-&gt;ganghq]]</tw-passagedata><tw-passagedata pid="110" name="barhangout" tags="" position="3875,650" size="100,100">&lt;img src=&quot;img/ai/insidebar.png&quot; style=&quot;max-width:80%;&quot;&gt;
 
 You move through the bar, making small talk where you can, but the atmosphere feels off. You stand out and you know it.
@@ -5401,6 +5460,12 @@ A bouncer comes over to you. You walk out of the brothel feeling embarrassed..
 		&lt;&lt;goto &quot;brothelnocash&quot;&gt;&gt;
     &lt;&lt;/if&gt;&gt; 
 &lt;&lt;/link&gt;&gt; &lt;&lt;/if&gt;&gt;
+&lt;&lt;if $playerCorruption &gt;= 45&gt;&gt;
+&lt;&lt;link &quot;Ask about work instead of buying&quot;&gt;&gt;
+	&lt;&lt;goto &quot;ntSnowPassive&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
 [[Back-&gt;brothelinside]]</tw-passagedata><tw-passagedata pid="163" name="brothelgangbang" tags="" position="1900,2125" size="100,100">Mara sends you towards a private room. Once you walk inside you see a lot of naked dudes standing around there. Everyone is jerking they dick focusing on the girl, waiting for their turn. 
 
 &lt;video src=&quot;img/others//gang/brothelgangbang1.webm&quot; autoplay muted loop style=&quot;max-width:80%;&quot;&gt;&lt;/video&gt;
@@ -6800,6 +6865,15 @@ There is nothing you can do here. There is gangmembers everywhere. You need to g
 &lt;&lt;/linkreplace&gt;&gt;
 &lt;&lt;else&gt;&gt;
 &lt;&lt;tray&gt;&gt; What do you want?&lt;&lt;/tray&gt;&gt;
+	&lt;&lt;if $ts and $playerCorruption &gt;= 55&gt;&gt;
+		&lt;&lt;link &#39;&lt;span style=&quot;color:#ff69b4;&quot;&gt;Kneel and wait to be told&lt;/span&gt;&#39;&gt;&gt;
+			&lt;&lt;goto &quot;ntTrayFurniture&quot;&gt;&gt;
+		&lt;&lt;/link&gt;&gt;
+	&lt;&lt;elseif $playerCorruption &gt;= 40 and $chaos&gt;&gt;
+		&lt;&lt;link &quot;Offer to make yourself useful&quot;&gt;&gt;
+			&lt;&lt;goto &quot;ntTrayFurniture&quot;&gt;&gt;
+		&lt;&lt;/link&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
 	&lt;&lt;if $lilsiskidnapped is true&gt;&gt;\
 &lt;&lt;linkreplace &quot;Give Tray money for $namelilsis (cost 150)&quot;&gt;&gt;\
 &lt;&lt;if $money &gt;= 150&gt;&gt;
@@ -7404,6 +7478,11 @@ You walk in and see Helen laying on top of Paul while being fucked by a gangmemb
 
 
 
+&lt;&lt;if $helenCorruption &gt;= 35 and $gnchaos and $ntVanessa &lt; 1&gt;&gt;
+	&lt;&lt;set $ntVanessa to 1&gt;&gt;
+	[[Helen asks you for something-&gt;ntHelenFavour]]
+&lt;&lt;/if&gt;&gt;
+
 [[Back-&gt;gnhallway]]</tw-passagedata><tw-passagedata pid="229" name="gftalk1" tags="" position="2500,3175" size="100,100">&lt;&lt;set _talk to random(1,3)&gt;&gt;
         &lt;&lt;if _talk is 1&gt;&gt;
 &lt;&lt;player&gt;&gt;How is your family doing lately?&lt;&lt;/player&gt;&gt;
@@ -7700,6 +7779,12 @@ You don’t have enough energy for that right now (need at least 15).
 </tw-passagedata><tw-passagedata pid="242" name="liam" tags="" position="3050,5100" size="100,100">&lt;&lt;liam&gt;&gt; Hey! &lt;&lt;/liam&gt;&gt;
 
 [[Go back-&gt;gnhallway]]
+
+&lt;&lt;link &quot;Talk about everything and nothing&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkLiam&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;if $liamsub &gt;= 45 and $gnchaos and $ntSeen is false&gt;&gt;
+	&lt;&lt;set $ntSeen to true&gt;&gt;
+	[[Walk through the living room together-&gt;ntLiamTogether]]
+&lt;&lt;/if&gt;&gt;
 
 [[Check out his stuff-&gt;liamwork]]
 
@@ -9529,7 +9614,13 @@ WITH GF
 
 &lt;&lt;breakfast&gt;&gt;
 
-Go to [[hallway]] 
+Go to [[hallway]]
+
+&lt;&lt;if $chaos and $gangdom &gt;= 35 and $ntEventCd &lt; 1 and random(1,100) &gt; 88&gt;&gt;
+	&lt;&lt;set $ntEventCd to 3&gt;&gt;
+	The men at the table go quiet and one of them waves you over.
+	[[Sit down and play their game-&gt;ntChoreWager]]
+&lt;&lt;/if&gt;&gt; 
 
 &lt;&lt;lilsisKitchen&gt;&gt;
 &lt;&lt;bigsisKitchen&gt;&gt;
@@ -13133,6 +13224,11 @@ You are in your cell, just wandering around..
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;jailwait&gt;&gt;
 
+&lt;&lt;if $ntEventCd &lt; 1 and random(1,100) &gt; 55&gt;&gt;
+	&lt;&lt;set $ntEventCd to 2&gt;&gt;
+	[[Brood about what they do to you here-&gt;ntJailUse]]
+&lt;&lt;/if&gt;&gt;
+
 [[Shower-&gt;jailshower]]
 [[Mirror-&gt;jailmirror]]
 Days until you are released: &lt;&lt;= $jailcountdown&gt;&gt;
@@ -15027,6 +15123,10 @@ Evelyn&#39;s lab lies completely ravaged.
 &lt;&lt;evelynlabbroken&gt;&gt;
 
 &lt;&lt;/if&gt;&gt;\
+&lt;&lt;if $evelynTrust &gt;= 0 and $playerCorruption &gt;= 25 and random(1,100) &gt; 55&gt;&gt;
+[[Let Evelyn examine you-&gt;ntLabEdge]]
+&lt;&lt;/if&gt;&gt;
+
 [[Leave-&gt;evelynlabentrance]]
 
 &lt;&lt;if $labThreatActive and $labIntegrity &lt; 50 and not $labthreattalked and not $brokenlab&gt;&gt;\
@@ -16097,6 +16197,11 @@ You are too tired (need at least 10 energy).
 	&lt;&lt;/linkreplace&gt;&gt;
 &lt;&lt;/if&gt;&gt;\
 
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkLilsis&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;if $lilsisGangcorr &gt;= 25&gt;&gt;
+[[She has something to tell you-&gt;ntLilsisSecret]]
+&lt;&lt;/if&gt;&gt;
+
 &lt;&lt;if $chocolate &gt;=1&gt;&gt;
 [[Give chocolate-&gt;lilsischocolate]]
 &lt;&lt;/if&gt;&gt;
@@ -16187,6 +16292,11 @@ You are too tired (need at least 10 energy).
 	&lt;&lt;/linkreplace&gt;&gt;
 &lt;&lt;/if&gt;&gt;\
 
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkBigsis&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;if $gangdom &gt;= 55 and $bigsisGangcorr &gt;= 55 and $chaos&gt;&gt;
+[[Kendra wants to show them something-&gt;ntBigsisOrder]]
+&lt;&lt;/if&gt;&gt;
+
 &lt;&lt;if $chocolate &gt;=1&gt;&gt;\
 [[Give chocolate-&gt;bigsischocolate]]
 &lt;&lt;/if&gt;&gt;\
@@ -16232,6 +16342,11 @@ You are too tired (need at least 10 energy).
 		&lt;&lt;/if&gt;&gt;\
 &lt;&lt;/linkreplace&gt;&gt;\
 &lt;&lt;/if&gt;&gt;\
+
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkMom&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;if $momGangcorr &gt;= 20&gt;&gt;
+[[Mom wants to say something-&gt;ntMomConfession]]
+&lt;&lt;/if&gt;&gt;
 
 &lt;&lt;if $chocolate &gt;=1&gt;&gt;\
 [[Give chocolate-&gt;momchocolate]]
@@ -16519,6 +16634,8 @@ You are too tired (need at least 10 energy).
 &lt;&lt;/linkreplace&gt;&gt;\
 &lt;&lt;/if&gt;&gt;\
 
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkGf&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
 &lt;&lt;if $chocolate &gt;=1&gt;&gt;\
 [[Give chocolate-&gt;gfchocolate]]
 &lt;&lt;/if&gt;&gt;\
@@ -16569,6 +16686,10 @@ You are too tired (need at least 10 energy).
 		You are too tired (need at least 20 energy).
         &lt;&lt;/if&gt;&gt;\
        &lt;&lt;/linkreplace&gt;&gt;\
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $gfLove &gt;= 40 and $ntAriaClaims &lt; 1 and $gnchaos&gt;&gt;
+[[Aria has decided something about you-&gt;ntAriaTakeCharge]]
 &lt;&lt;/if&gt;&gt;
 
 [[Leave-&gt;gnhallway]]</tw-passagedata><tw-passagedata pid="589" name="gfchocolate" tags="" position="2600,3175" size="100,100">You pull out the small box of chocolate and offer it to Aria.
@@ -16998,6 +17119,8 @@ She doesn&#39;t finish the sentence. She doesn&#39;t need to.
     &lt;&lt;/if&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkEvelyn&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
 &lt;&lt;if $chocolate &gt;=1&gt;&gt;\
 [[Give chocolate-&gt;evelynchocolate]]
 &lt;&lt;/if&gt;&gt;\
@@ -17028,6 +17151,8 @@ She doesn&#39;t finish the sentence. She doesn&#39;t need to.
         You are too tired (need at least 20 energy).
     &lt;&lt;/if&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
+
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkEvelyn&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 
 &lt;&lt;if $chocolate &gt;=1&gt;&gt;\
 [[Give chocolate-&gt;evelynchocolate]]
@@ -23726,17 +23851,34 @@ He swallows what&#39;s left and wipes his mouth.
 [[Talk about tray-&gt;cassandratraytalk]]
 
 
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkCassandra&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if $cassandraCorruption &gt;= 20&gt;&gt;
+[[She has a proposition-&gt;ntCasandraLeverage]]
+&lt;&lt;/if&gt;&gt;
+
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="927" name="nicoletalkmenu" tags="" position="4150,150" size="100,100">&lt;img src=&quot;img/portrait/nicole.jpeg&quot; style=&quot;max-width:50%;&quot;&gt;
 
 [[Causal talk-&gt;nicolecasualtalk]]
 [[Talk about tray-&gt;nicoletraytalk]]
 
 
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkNicole&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;if $playerCorruption &gt;= 30&gt;&gt;
+[[She gives you a task-&gt;ntNicoleChallenge]]
+&lt;&lt;/if&gt;&gt;
+
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="928" name="claratalkmenu" tags="" position="4125,525" size="100,100">&lt;img src=&quot;img/others/clara/portrait.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
 
 [[Causal talk-&gt;claracasualtalk]]
 
 
+
+&lt;&lt;link &quot;Talk about something else&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkClara&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if $claraCorruption &gt;= 20&gt;&gt;
+[[She wants to tell you something-&gt;ntClaraQuiet]]
+&lt;&lt;/if&gt;&gt;
 
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="929" name="cassandraBathroomStrip" tags="" position="4625,225" size="100,100">You tell her to take the rest off.
 
@@ -25326,6 +25468,12 @@ You walk into the living room.
 &lt;&lt;set $gangdom += 3&gt;&gt;
 &lt;em&gt;Gang dominance increased.&lt;/em&gt;
 
+&lt;&lt;if $ts and $playerCorruption &gt;= 45&gt;&gt;
+	&lt;&lt;link &quot;Kneel between them and be used too&quot;&gt;&gt;
+		&lt;&lt;goto &quot;ntTsGroupUse&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
 &lt;&lt;if $ts&gt;&gt;\
 	&lt;&lt;linkreplace &quot;Join in&quot;&gt;&gt;
 		You drop to your knees and start sucking the gangmembers off while others fuck your family.
@@ -25766,6 +25914,2006 @@ She stands in the doorway, topless. Her face and tits are covered in cum. There&
 [[Yes-&gt;momsexsub4]]
 [[No-&gt;hallway]]
 </tw-passagedata><tw-passagedata pid="1030" name="momsexsub4" tags="" position="2225,1600" size="100,100">You step closer. She grabs your face and spits a mix of cum and spit into your mouth, then kisses you hard. Her tits press against you, still wet.
+
+&lt;video autoplay muted loop style=&quot;max-width:70%;&quot;&gt;
+	&lt;source src=&quot;img/ava/subevent2.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+She pulls back and wipes her mouth with the back of her hand.
+
+&lt;&lt;mom&gt;&gt; That&#39;s all you&#39;re getting. Now get out.&lt;&lt;/mom&gt;&gt;
+
+&lt;&lt;set $playerCorruption +=10&gt;&gt;\
+ &lt;em&gt;Player corruption increased.&lt;/em&gt;
+
+[[Leave-&gt;momroom]]</tw-passagedata><tw-passagedata pid="1031" name="ntTalkLilsis" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,5)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;player&gt;&gt;Remember when you used to make me walk you to school?&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;You complained the whole way. Every single time.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Because you were late every single time.&lt;&lt;/player&gt;&gt;
+She laughs, then her face softens.
+&lt;&lt;lilsis&gt;&gt;I made you do it because the older boys would shout things at me. You never let them get close.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;I remember.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;I used to think you were the strongest person in the world. I still kind of do.&lt;&lt;/lilsis&gt;&gt;
+You sit with her a while longer, and the room feels smaller and safer than it has in weeks.
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;player&gt;&gt;What scares you the most? Honest answer.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;That one day I&#39;ll stop being scared.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;What&#39;s that supposed to mean?&lt;&lt;/player&gt;&gt;
+She hugs her knees.
+&lt;&lt;lilsis&gt;&gt;Everyone says the girls who get used to it are the ones who are really gone. Sometimes it already feels... normal. Like I&#39;m watching it happen to someone else.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Then I&#39;ll be the one who keeps saying it isn&#39;t normal.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;Promise?&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Promise.&lt;&lt;/player&gt;&gt;
+She nods, small and serious, and leans her shoulder against yours.
+&lt;&lt;elseif _t is 3&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;Can I ask you something stupid?&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Sure.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;Do you ever wish I was more like Kendra? She never cries. She never hides. She just... bites.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;And you think that&#39;s better?&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;I think she survives better.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;You&#39;re surviving right now. Being soft isn&#39;t a weakness, Lily.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;...I don&#39;t think anyone ever told me that before.&lt;&lt;/lilsis&gt;&gt;
+She wipes her eyes with her sleeve and tries to smile properly.
+&lt;&lt;elseif _t is 4&gt;&gt;
+&lt;&lt;if $playerCorruption &gt;= 30&gt;&gt;
+    &lt;&lt;lilsis&gt;&gt;I heard them talking about you.&lt;&lt;/lilsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;Who?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;lilsis&gt;&gt;A couple of the men in the hallway. They said you... they said you don&#39;t fight back anymore.&lt;&lt;/lilsis&gt;&gt;
+    You feel your face heat. She isn&#39;t looking at you.
+    &lt;&lt;lilsis&gt;&gt;They laughed about it. Like it was funny.&lt;&lt;/lilsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;And what did you say?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;lilsis&gt;&gt;Nothing. I didn&#39;t know what to say.&lt;&lt;/lilsis&gt;&gt;
+    &lt;&lt;lilsis&gt;&gt;I&#39;m not judging you. I just... I don&#39;t want you to disappear too.&lt;&lt;/lilsis&gt;&gt;
+    She takes your hand and squeezes it hard.
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;lilsis&gt;&gt;You&#39;ve got that face again.&lt;&lt;/lilsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;What face?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;lilsis&gt;&gt;The one where you&#39;re carrying everything alone and pretending it&#39;s fine.&lt;&lt;/lilsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;It is fine.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;lilsis&gt;&gt;Liar.&lt;&lt;/lilsis&gt;&gt;
+    She says it gently, then hooks her arm around yours and refuses to let go.
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;Sit. No talking for a second, just sit.&lt;&lt;/lilsis&gt;&gt;
+You do. She shifts closer until her head is against your shoulder, and stays quiet for a long while.
+&lt;&lt;lilsis&gt;&gt;Okay. Talk now.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;About what?&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;Anything. What you&#39;d eat if you could eat anything tonight.&lt;&lt;/lilsis&gt;&gt;
+You spend the next half hour on a ridiculous, detailed description of a meal that doesn&#39;t exist anymore, and she argues with you about every single ingredient. It&#39;s the most normal you&#39;ve felt in days.
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $lilsisLove += 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;Love increased slightly.&lt;/em&gt;
+[[Leave-&gt;lilsistalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1032" name="ntTalkBigsis" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,5)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;player&gt;&gt;Tell me about the guy you were seeing. Before.&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;Why? So you can make fun of me?&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;No. I just want to know.&lt;&lt;/player&gt;&gt;
+She chews on her lip and stares at the wall.
+&lt;&lt;bigsis&gt;&gt;He was a prick. Charming prick. He used to drive me out to the reservoir at night and we&#39;d sit on the hood and drink cheap wine out of plastic cups.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;You liked that.&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;I liked being somebody&#39;s whole world for a few hours. Then he left the moment things got scary.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;That&#39;s not on you.&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;I know. Doesn&#39;t stop me from thinking about it.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;You keep looking at the floor. Posture&#39;s terrible. You look like a kicked dog.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Thanks.&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;I&#39;m serious. Stand up straight when they walk past you. If you look like prey, they treat you like prey.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;And if I already am?&lt;&lt;/player&gt;&gt;
+She is quiet for a moment, and something in her face shifts.
+&lt;&lt;bigsis&gt;&gt;Then learn to take it and make them think you gave it. It&#39;s not much, but it&#39;s something. It&#39;s what I do.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Kendra...&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;Don&#39;t. Don&#39;t do the soft voice. I&#39;ll punch you.&lt;&lt;/bigsis&gt;&gt;
+She says it without any heat, and looks away first.
+&lt;&lt;elseif _t is 3&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;Do you think he&#39;s going to kill me?&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Who?&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;Tray. When he&#39;s bored of me.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;I won&#39;t let that happen.&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;You can&#39;t stop a man like that with a speech, dumbass.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Then I&#39;ll find another way.&lt;&lt;/player&gt;&gt;
+She studies you for a long second, then laughs, short and brittle.
+&lt;&lt;bigsis&gt;&gt;You actually mean that. God. You&#39;re going to get yourself killed.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Maybe. But not before you.&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;...You&#39;re so annoying.&lt;&lt;/bigsis&gt;&gt;
+She turns her back to you, but she stays close enough that her shoulder touches yours.
+&lt;&lt;elseif _t is 4&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;I&#39;m out of those. The things. Whatever they&#39;re called. My shoes.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Shoes?&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;Yes, shoes. I have one pair and they&#39;re falling apart. I already gave up on being pretty, I&#39;m not giving up on shoes.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;I&#39;ll look for some when I&#39;m out.&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;You say that like it&#39;s normal. &quot;I&#39;ll look for shoes in the ruins for my sister.&quot;&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt;What would you rather I say?&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt;Nothing. Say nothing. Just... thank you. Ugh. Forget I said that.&lt;&lt;/bigsis&gt;&gt;
+She pulls a pillow over her face so you can&#39;t see her smile, which means you absolutely can.
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $bigsisGangcorr &gt;= 50 or $gangdom &gt;= 60&gt;&gt;
+    &lt;&lt;bigsis&gt;&gt;Tray asked about you today.&lt;&lt;/bigsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;What did he say?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;bigsis&gt;&gt;Wanted to know if you were the type to kneel without a fuss. I told him you were.&lt;&lt;/bigsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;You did what?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;bigsis&gt;&gt;Relax. It&#39;s a compliment where he&#39;s concerned. He treats people who fight him like problems. He treats people who don&#39;t like furniture. Furniture lasts.&lt;&lt;/bigsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;That&#39;s not comforting.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;bigsis&gt;&gt;It wasn&#39;t meant to be. But listen. If he calls you over, you go. And you don&#39;t look him in the eye unless he says so. And whatever happens, whatever he says about me, you nod and you take it.&lt;&lt;/bigsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;And if he asks me to...&lt;&lt;/player&gt;&gt;
+    &lt;&lt;bigsis&gt;&gt;Then you get on your knees and you make it good, and you come back up with your teeth intact. That&#39;s how we survive this. All of us.&lt;&lt;/bigsis&gt;&gt;
+    She reaches out and ruffles your hair like she did when you were small, ruining the serious moment on purpose.
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;bigsis&gt;&gt;You look like hell.&lt;&lt;/bigsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;Feel like it too.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;bigsis&gt;&gt;Come here. Sit down. Not on the bed, on the floor. Yes, the floor. And put your head back.&lt;&lt;/bigsis&gt;&gt;
+    She pulls your head into her lap without asking and starts working the knots out of your shoulders with a grip that&#39;s half massage, half torture.
+    &lt;&lt;bigsis&gt;&gt;You&#39;re tense as a board. Breathe.&lt;&lt;/bigsis&gt;&gt;
+    &lt;&lt;player&gt;&gt;You&#39;re stronger than you look.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;bigsis&gt;&gt;I know. Now shut up and let me do this.&lt;&lt;/bigsis&gt;&gt;
+    You do. Her fingers stay in your hair a lot longer than the massage requires.
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $bigsisLove += 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;Love increased slightly.&lt;/em&gt;
+[[Leave-&gt;bigsistalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1033" name="ntTalkMom" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,5)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;player&gt;&gt;What was the recipe you used to make when you were happy?&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;Hmm... the heavy stew. The one with the dumplings.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;I remember. You only made it when you were in a good mood.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;I made it when I was pretending to be in a good mood.&lt;&lt;/mom&gt;&gt;
+She laughs at herself, but it turns into something quieter.
+&lt;&lt;mom&gt;&gt;I made it the night before everything went down. We had all of you at the table and no idea. I keep thinking I should have said something. Anything I actually meant.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;You can say it now.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;I&#39;m proud of you. That&#39;s the thing I didn&#39;t say.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;mom&gt;&gt;Come here, let me see your arm.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;It&#39;s fine.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;Sit down and let me see your arm.&lt;&lt;/mom&gt;&gt;
+She rolls up your sleeve and goes quiet at the bruises, the kind of quiet that means she&#39;s deciding whether to cry.
+&lt;&lt;mom&gt;&gt;You always did this. You&#39;d come home with your knuckles split and tell me it was nothing.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;It was nothing, back then.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;And now?&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;Now it&#39;s not.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;I hate that I can&#39;t fix it. I used to be able to fix everything with a hot bath and a bandage.&lt;&lt;/mom&gt;&gt;
+She smooths the sleeve back down very carefully, like she&#39;s putting something away.
+&lt;&lt;elseif _t is 3&gt;&gt;
+&lt;&lt;player&gt;&gt;Can I ask about dad?&lt;&lt;/player&gt;&gt;
+Her hands stop moving.
+&lt;&lt;mom&gt;&gt;You can ask.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;Do you think he&#39;s still out there?&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;I think if he was, he&#39;d have come back for us by now. So no. I don&#39;t.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;Does it hurt to talk about him?&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;It hurts that the last thing I remember of him is a fight about money.&lt;&lt;/mom&gt;&gt;
+She wipes the countertop that&#39;s already clean, twice.
+&lt;&lt;mom&gt;&gt;Whatever happens to me in this house, I don&#39;t want it to be the thing you remember of me. Do you understand?&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;I understand.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;Good boy.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;elseif _t is 4&gt;&gt;
+&lt;&lt;mom&gt;&gt;Sit down for a minute. I need to say this while I can still say it.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;Okay.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;If I&#39;m gone one morning, if they take me, or if I just... stop being me... your sisters come first. Not me. Never me.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;Don&#39;t talk like that.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;I&#39;m your mother. This is what I&#39;m for. I&#39;m allowed to talk like this.&lt;&lt;/mom&gt;&gt;
+She takes both your hands.
+&lt;&lt;mom&gt;&gt;Lily needs kind words. Kendra needs someone who won&#39;t back down. And you need to stop being the one who never gets anything back.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;Mom...&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;Promise me you&#39;ll let someone take care of you now and then. Even if it&#39;s a small thing. Even if it&#39;s just a nap.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $momGangcorr &gt;= 50 or $gangdom &gt;= 60&gt;&gt;
+    &lt;&lt;mom&gt;&gt;Close the door. Sit down. No, look at me.&lt;&lt;/mom&gt;&gt;
+    You sit on the floor by the bed. She&#39;s wearing one of their shirts now, and she doesn&#39;t hide it when you notice.
+    &lt;&lt;mom&gt;&gt;They talk about you, you know. In front of me, like I&#39;m furniture.&lt;&lt;/mom&gt;&gt;
+    &lt;&lt;player&gt;&gt;What do they say?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;mom&gt;&gt;That your mouth is better than your attitude.&lt;&lt;/mom&gt;&gt;
+    You don&#39;t say anything. Her hand comes down and rests on the top of your head, gentle, almost maternal, which makes it worse.
+    &lt;&lt;mom&gt;&gt;I used to imagine I&#39;d be able to protect you from being humiliated like this. But I&#39;ve been humiliated so often now I don&#39;t think there&#39;s any shame left in the family.&lt;&lt;/mom&gt;&gt;
+    &lt;&lt;player&gt;&gt;Mom...&lt;&lt;/player&gt;&gt;
+    &lt;&lt;mom&gt;&gt;Hush. Do this for me: don&#39;t break. Not for them and not for me. Be shamed all you want, they can&#39;t take who you are. But don&#39;t break.&lt;&lt;/mom&gt;&gt;
+    She leans down and kisses your forehead, and her hand stays in your hair.
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;mom&gt;&gt;You look tired. Would you sit with me?&lt;&lt;/mom&gt;&gt;
+    &lt;&lt;player&gt;&gt;I&#39;ve got things to do.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;mom&gt;&gt;They can wait fifteen minutes.&lt;&lt;/mom&gt;&gt;
+    You sit. She doesn&#39;t talk much at all, just rests her head against you and breathes, and you find yourself breathing along with her without meaning to.
+    &lt;&lt;mom&gt;&gt;Fifteen minutes of nothing. That&#39;s all I want. One day, when this is over, we&#39;ll have a house with a chair in the sun and I&#39;ll sit in it all afternoon and you can complain about it.&lt;&lt;/mom&gt;&gt;
+    &lt;&lt;player&gt;&gt;Deal.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;mom&gt;&gt;Deal.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $momLove += 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;Love increased slightly.&lt;/em&gt;
+[[Leave-&gt;momtalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1034" name="ntTalkGf" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,5)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;player&gt;&gt;If this was all over tomorrow, what&#39;s the first thing you&#39;d do?&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;Sleep in a bed that doesn&#39;t have a hard frame. Then walk outside without checking behind me.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;That&#39;s a small list.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;I used to have a big list. Now I think small is realistic.&lt;&lt;/gf&gt;&gt;
+She plucks at her sleeve.
+&lt;&lt;gf&gt;&gt;What&#39;s your first thing?&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;Same as yours. The walking one.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;Good. Then we walk together. That&#39;s allowed, right? To plan something nice?&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;I think that&#39;s allowed.&lt;&lt;/player&gt;&gt;
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;player&gt;&gt;How&#39;s your mom doing?&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;She laughs too loud now. Like she&#39;s proving something. And dad pretends not to hear it.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;And Liam?&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;Liam&#39;s... changing. You&#39;ve seen it.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;Yeah.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;He used to be the one who&#39;d break a window to get my cat out of a tree. Now he won&#39;t look at me in the hallway.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;It&#39;s not his fault.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;I know. I know it isn&#39;t. But I still lost him. I&#39;m allowed to be sad about a thing that isn&#39;t anyone&#39;s fault.&lt;&lt;/gf&gt;&gt;
+You nod. She wipes her thumb under her eye before the tear even falls, practised.
+&lt;&lt;elseif _t is 3&gt;&gt;
+&lt;&lt;gf&gt;&gt;You&#39;ve got new scars.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;You noticed.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;I notice everything about you. It&#39;s embarrassing and I can&#39;t stop.&lt;&lt;/gf&gt;&gt;
+She traces one of them with the tip of her finger, then pulls her hand back as if she&#39;d been caught.
+&lt;&lt;gf&gt;&gt;You keep going out there. And you keep coming back with pieces missing.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;I keep coming back.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;That&#39;s what I tell myself. Every night. &quot;He keeps coming back.&quot;&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;Then keep telling yourself that. I&#39;ll keep making it true.&lt;&lt;/player&gt;&gt;
+&lt;&lt;elseif _t is 4&gt;&gt;
+&lt;&lt;gf&gt;&gt;Can I ask something selfish?&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;Go ahead.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;When you talk to my mom. Or your sisters. Am I... in there somewhere?&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;You are.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;Because it&#39;s stupid, but I used to be the only one who got your attention and now there&#39;s a whole house full of people who need you more than me.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;It&#39;s not a competition.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt;I know. I know. That&#39;s why I said it was selfish.&lt;&lt;/gf&gt;&gt;
+She sighs and straightens her back, becoming the version of herself that makes jokes when she&#39;s hurting.
+&lt;&lt;gf&gt;&gt;Ignore me. I&#39;m being a brat.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt;You&#39;re allowed to be. You&#39;re the only person in this neighbourhood who doesn&#39;t get on my nerves.&lt;&lt;/player&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $gfGangcorr &gt;= 40 or $gnchaos&gt;&gt;
+    &lt;&lt;gf&gt;&gt;Did you hear what they did in the kitchen today?&lt;&lt;/gf&gt;&gt;
+    &lt;&lt;player&gt;&gt;No.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;gf&gt;&gt;No. You wouldn&#39;t have. They don&#39;t tell you things, do they. They just do them and then everyone has to pretend it&#39;s normal.&lt;&lt;/gf&gt;&gt;
+    She crosses her arms, then uncrosses them, then just looks tired.
+    &lt;&lt;gf&gt;&gt;They made me stand there and watch while they talked about me like a purchase. Whether I&#39;d sell. What I&#39;d be worth. Liam was in the room.&lt;&lt;/gf&gt;&gt;
+    &lt;&lt;player&gt;&gt;I&#39;m sorry.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;gf&gt;&gt;Don&#39;t be sorry. Be something else. Angry. Anything. You keep coming to this house and talking like you&#39;re a guest, and I need you to stop being polite about it.&lt;&lt;/gf&gt;&gt;
+    &lt;&lt;player&gt;&gt;Then tell me what to be.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;gf&gt;&gt;Mine. Or theirs. Pick one, and mean it.&lt;&lt;/gf&gt;&gt;
+    For a second she looks like she might cry again, then she packs it away and smiles a hollow smile.
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;gf&gt;&gt;You look like a man who hasn&#39;t eaten something sweet in a month.&lt;&lt;/gf&gt;&gt;
+    &lt;&lt;player&gt;&gt;I haven&#39;t.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;gf&gt;&gt;Sit. I saved something. Don&#39;t ask what&#39;s in it.&lt;&lt;/gf&gt;&gt;
+    She brings out something small and grey and triumphant, and you eat it on her bed while she watches you with her chin on her knees, entirely too pleased with herself.
+    &lt;&lt;gf&gt;&gt;You&#39;d have died in the first week without me.&lt;&lt;/gf&gt;&gt;
+    &lt;&lt;player&gt;&gt;You&#39;re probably right.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;gf&gt;&gt;I&#39;m definitely right. Say it again.&lt;&lt;/gf&gt;&gt;
+    &lt;&lt;player&gt;&gt;You&#39;re definitely right.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;gf&gt;&gt;Good. That&#39;s going in my record.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $gfLove += 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;Love increased slightly.&lt;/em&gt;
+[[Leave-&gt;gftalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1035" name="ntTalkLiam" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,5)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;liam&gt;&gt;Do you remember the pool hall? Before?&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;You lost every night.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;I lost every night because you cheated.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;I never cheated. I just knew what a bad player was going to do.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;That&#39;s cheating with extra steps.&lt;&lt;/liam&gt;&gt;
+He laughs, and for a moment he&#39;s the kid you used to know, lazy and loud and sure he&#39;d win eventually.
+&lt;&lt;liam&gt;&gt;We should go back sometime. When it&#39;s safer. Just one game. I want a rematch.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;You&#39;re on.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;Don&#39;t say that like you mean it if you don&#39;t.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;I mean it, Liam.&lt;&lt;/player&gt;&gt;
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;liam&gt;&gt;What is that lab actually doing?&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;Evelyn tests things. Pills, mostly.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;Pills that do what?&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;It depends on the pill.&lt;&lt;/player&gt;&gt;
+He looks at his hands for a while.
+&lt;&lt;liam&gt;&gt;You know I&#39;ve taken some. Or she&#39;s given me some, whatever. I feel things differently now. Colors are louder.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;Does it hurt?&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;No. That&#39;s the part that scares me.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;Why?&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;Because they&#39;re changing me and the changing doesn&#39;t hurt. That means it&#39;s not something my body&#39;s fighting.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;elseif _t is 3&gt;&gt;
+&lt;&lt;liam&gt;&gt;Can I ask you something and you don&#39;t laugh?&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;I won&#39;t laugh.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;Does it... does it stop.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;Does what stop?&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;The wanting. The way they make you want it even when you hate them. Does it ever stop or does it just get bigger?&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;I don&#39;t know. I&#39;m figuring it out too.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;I thought you&#39;d have an answer. You&#39;re the one who always has an answer.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;I don&#39;t have one for this.&lt;&lt;/player&gt;&gt;
+He nods slowly, and something in his shoulders relaxes.
+&lt;&lt;liam&gt;&gt;Okay. That&#39;s... weirdly better. Thanks.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;elseif _t is 4&gt;&gt;
+&lt;&lt;liam&gt;&gt;Hey. Huge favor. Don&#39;t tell my sister what I&#39;ve been doing.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;Liam...&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;No, listen. I know. I know. But she still looks at me like I&#39;m her brother and if she stops, I&#39;ve got nothing left.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;Lying to her is only going to hurt her more later.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;Later is later. I just need right now.&lt;&lt;/liam&gt;&gt;
+He wipes his face with the heel of his hand.
+&lt;&lt;liam&gt;&gt;I&#39;m not a good person anymore. I don&#39;t think. I keep trying to be and it&#39;s like climbing a wall with wet hands.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;I&#39;ll hold the ladder.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;...You&#39;d do that.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt;Yeah.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt;God. Don&#39;t be nice to me, I&#39;m already losing it.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $liamsub &gt;= 50&gt;&gt;
+    &lt;&lt;liam&gt;&gt;Can I tell you something and you don&#39;t get weird about it?&lt;&lt;/liam&gt;&gt;
+    &lt;&lt;player&gt;&gt;I&#39;ll try.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;liam&gt;&gt;When it&#39;s happening to me. When they use me. I don&#39;t go somewhere else like people say. I stay.&lt;&lt;/liam&gt;&gt;
+    &lt;&lt;player&gt;&gt;Why?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;liam&gt;&gt;Because if I&#39;m going to be this, I want to be this properly. Half of a thing is worse than none of it.&lt;&lt;/liam&gt;&gt;
+    He shifts on the bed, the way someone does when they&#39;re working up to saying the actual thing.
+    &lt;&lt;liam&gt;&gt;And I&#39;ve been thinking. About you. About the way they look at you when you walk into a room.&lt;&lt;/liam&gt;&gt;
+    &lt;&lt;player&gt;&gt;Liam.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;liam&gt;&gt;I&#39;m not asking. I&#39;m just saying that when it happens, I want to be there. That&#39;s all. Whatever they do to you, let me be in the room. I won&#39;t laugh. I&#39;ll just be there.&lt;&lt;/liam&gt;&gt;
+    You both sit in that for a while, and neither of you says the obvious thing.
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;liam&gt;&gt;You look like a man with a plan for the day.&lt;&lt;/liam&gt;&gt;
+    &lt;&lt;player&gt;&gt;I have a list.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;liam&gt;&gt;Read it to me. Out loud. In order.&lt;&lt;/liam&gt;&gt;
+    &lt;&lt;player&gt;&gt;Why?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;liam&gt;&gt;Because a list read out loud sounds survivable. Say it fast, like it&#39;s normal. Like we&#39;re going to have a boring day.&lt;&lt;/liam&gt;&gt;
+    So you do. He interrupts constantly with objections and better ideas, and by the end you&#39;ve both talked every problem into something small enough to carry.
+    &lt;&lt;liam&gt;&gt;See? Boring days are the best days. Don&#39;t tell anyone I said that before noon.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;if $liamsub &gt; $liamdom&gt;&gt;
+&lt;&lt;set $liamsub += 2&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;set $liamdom += 2&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;Bond with Liam deepened.&lt;/em&gt;
+[[Leave-&gt;liam]]
+</tw-passagedata>
+<tw-passagedata pid="1036" name="ntTalkHelen" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,4)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;player&gt;&gt;Do you miss the office?&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;I miss the air conditioning. I miss the sound of a printer being wrong.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt;That&#39;s a strange thing to miss.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;It&#39;s an honest thing to miss. Everything here is loud and hot and it wants something from me. The printer just wanted paper.&lt;&lt;/helen&gt;&gt;
+She laughs, and the laugh turns into a sigh halfway through.
+&lt;&lt;helen&gt;&gt;I had meetings, you know. I was the person who said &quot;let&#39;s circle back&quot; and meant it. Nobody circles back anymore. They just take.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt;You could still say it. To me.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;Let&#39;s circle back. ...No. That was for budgets.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;helen&gt;&gt;Paul&#39;s been quiet. Have you noticed?&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt;A little.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;He used to fight. Not with his fists, he&#39;s useless with his fists. He used to argue. Now he just watches and says nothing at all, and I don&#39;t know which version of him I lost.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt;Maybe he&#39;s just holding on.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;Maybe. Or maybe he decided I&#39;m not worth arguing about. I can&#39;t tell which one and at this point I&#39;m afraid to ask.&lt;&lt;/helen&gt;&gt;
+She smooths her dress down with both hands, twice.
+&lt;&lt;helen&gt;&gt;Sorry. You came here to talk to me and I&#39;m complaining about my marriage.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt;I don&#39;t mind.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;I know. That&#39;s why I do it.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;elseif _t is 3&gt;&gt;
+&lt;&lt;helen&gt;&gt;You&#39;re interesting, you know that?&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt;Am I?&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;You&#39;ve been through things that would break most people, and you still knock politely. It&#39;s almost funny. It makes me want to corrupt it and see if the knocking survives.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt;That&#39;s a strange thing to say.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;Everything I say is strange. I&#39;ve stopped apologising for it. Everyone else here is pretending and I got tired of pretending.&lt;&lt;/helen&gt;&gt;
+She leans a little closer, entirely unembarrassed.
+&lt;&lt;helen&gt;&gt;If I ever ask you to do something for me, something for the family, will you say yes?&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt;Depends on the thing.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt;That&#39;s the right answer. Don&#39;t ever say yes before you know.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $helenCorruption &gt;= 50 or $gnchaos&gt;&gt;
+    &lt;&lt;helen&gt;&gt;Come in. Close the door. No, keep looking at me.&lt;&lt;/helen&gt;&gt;
+    She&#39;s wearing almost nothing and she knows exactly what it does to the conversation.
+    &lt;&lt;helen&gt;&gt;I&#39;ve noticed something. When they use me, you look at the floor. Not at me. The floor.&lt;&lt;/helen&gt;&gt;
+    &lt;&lt;player&gt;&gt;I...&lt;&lt;/player&gt;&gt;
+    &lt;&lt;helen&gt;&gt;I&#39;m not scolding you. It&#39;s just interesting. Everyone here looks at me like I&#39;m food. You look at me like I&#39;m a person having a very bad day, and that might be the most arousing thing that&#39;s happened to me in months.&lt;&lt;/helen&gt;&gt;
+    &lt;&lt;player&gt;&gt;That&#39;s not healthy.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;helen&gt;&gt;Nothing about this house is healthy. I&#39;ve stopped expecting it to be.&lt;&lt;/helen&gt;&gt;
+    She steps close, rests one hand flat on your chest and looks up at you.
+    &lt;&lt;helen&gt;&gt;Stay a while. Talk to me like I&#39;m normal. And when you go home, don&#39;t tell my daughter.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;helen&gt;&gt;Sit with me. I want to hear about something that isn&#39;t the end of the world.&lt;&lt;/helen&gt;&gt;
+    &lt;&lt;player&gt;&gt;Everything is the end of the world.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;helen&gt;&gt;Then lie to me. I&#39;m a professional at being lied to, I&#39;ll pretend not to notice.&lt;&lt;/helen&gt;&gt;
+    So you tell her about a ridiculous story from before the collapse, one of Liam&#39;s failed ideas, and she laughs with her whole chest, loud enough that Paul looks in from the kitchen and doesn&#39;t know what to do with the sound.
+    &lt;&lt;helen&gt;&gt;Oh, that was worth it. Do that again tomorrow.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $helenCorruption += 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;Corruption increased slightly.&lt;/em&gt;
+[[Back-&gt;gnhallway]]
+</tw-passagedata>
+<tw-passagedata pid="1037" name="ntTalkClara" tags="" position="100,100" size="100,100">&lt;&lt;clara&gt;&gt;You&#39;ll think it&#39;s silly.&lt;&lt;/clara&gt;&gt;</tw-passagedata>
+<tw-passagedata pid="1038" name="ntTalkNicole" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/nicole/room.webp&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,4)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;player&gt;&gt;Show me something you can still do.&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt;What?&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;player&gt;&gt;From before. Anything.&lt;&lt;/player&gt;&gt;
+She looks at you like it&#39;s a trap, then shrugs and gets up. One motion, clean, and she&#39;s standing on her hands against the wall, holding it, breathing slow through her nose.
+&lt;&lt;nicole&gt;&gt;I could hold this for four minutes once. Two if I&#39;m out of practice.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;player&gt;&gt;How long now?&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt;...Long enough.&lt;&lt;/nicole&gt;&gt;
+She comes down, and there&#39;s something in her face that&#39;s almost angry at how good it felt.
+&lt;&lt;nicole&gt;&gt;Don&#39;t tell anyone. If they know I still like doing this, they&#39;ll take it.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;player&gt;&gt;What happens if Tray gets you back?&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt;He doesn&#39;t want me back. He wants me to stop being somewhere else.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;player&gt;&gt;That&#39;s the same thing.&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt;No. If I came back on my knees and begged, he&#39;d put me in a room and forget me. It&#39;s not about having me. It&#39;s about nobody else having me.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;player&gt;&gt;And you know this how?&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt;Because I grew up in that house and I watched him do it to three people before me. He&#39;s not complicated. He&#39;s just strong.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;elseif _t == 3&gt;&gt;
+&lt;&lt;nicole&gt;&gt;You keep looking at me like I might break.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;player&gt;&gt;You might.&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt;I might. But I&#39;m not going to. There&#39;s a difference and I&#39;d like you to start using it.&lt;&lt;/nicole&gt;&gt;
+She says it flat and matter-of-fact, and it lands harder than any speech.
+&lt;&lt;player&gt;&gt;Okay. I&#39;ll use it.&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt;Good. Now stop being careful around me. I hate careful.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $nicoleCorruption &gt;= 40 or $chaos&gt;&gt;
+    &lt;&lt;nicole&gt;&gt;Come here. I want to figure something out.&lt;&lt;/nicole&gt;&gt;
+    &lt;&lt;player&gt;&gt;What?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;nicole&gt;&gt;How much of you is left. Everyone in this house gets carved down a bit at a time. I want to know what you still flinch at.&lt;&lt;/nicole&gt;&gt;
+    She walks a slow circle around you, appraising, entirely without shame. It&#39;s more unnerving than anything the gang has done.
+    &lt;&lt;nicole&gt;&gt;Your sisters, my brother, this house. Three things. That&#39;s more than you can protect.&lt;&lt;/nicole&gt;&gt;
+    &lt;&lt;player&gt;&gt;And what do you keep?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;nicole&gt;&gt;My sister. And whatever I decide to keep. It used to be a much longer list.&lt;&lt;/nicole&gt;&gt;
+    She stops in front of you.
+    &lt;&lt;nicole&gt;&gt;If you want to matter to me, be useful. I don&#39;t have room for people who need to be carried.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;nicole&gt;&gt;Sit. I&#39;ll keep it short.&lt;&lt;/nicole&gt;&gt;
+    She ties her hair back and hands you a hairbrush, which is so unexpected that you just hold it for a second.
+    &lt;&lt;nicole&gt;&gt;What. It&#39;s a brush. The hands are for other things.&lt;&lt;/nicole&gt;&gt;
+    You brush her hair while she talks about nothing, and she tilts her head into it like an animal leaning into a hand, and pretends very hard that she isn&#39;t doing that.
+    &lt;&lt;nicole&gt;&gt;That&#39;s enough. Thank you.&lt;&lt;/nicole&gt;&gt;
+    She says the last part so quietly it barely counts, which is exactly how she says the things she means.
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $nicoleCorruption += 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;The bond deepened.&lt;/em&gt;
+[[Leave-&gt;nicoletalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1039" name="ntTalkCassandra" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/cassandra/talk.webp&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,4)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;player&gt;&gt;Do you miss the law?&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;I miss clear rules. People think lawyers love winning. We love predictability.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;player&gt;&gt;And here?&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;Here, the rules are a man&#39;s mood. I can predict most things. I cannot predict a mood at four in the morning.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;player&gt;&gt;So why stay?&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;Because if I leave, he burns it all down, and my sister is still inside the building.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;You&#39;re smarter than you look. You also look like a man who hasn&#39;t slept.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;player&gt;&gt;Both of those things are true.&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;Then stop doing the second one. Tired people make mistakes, and in this house a mistake is not a small thing.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;player&gt;&gt;I can&#39;t afford to sleep.&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;You can&#39;t afford not to. Fascinating. Every man in this house thinks he&#39;s the only one who can&#39;t rest.&lt;&lt;/cassandra&gt;&gt;
+She slides a folded piece of paper across the table to you without looking, like a conspirator.
+&lt;&lt;cassandra&gt;&gt;A schedule. When the patrols change. Don&#39;t waste it.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;elseif _t == 3&gt;&gt;
+&lt;&lt;player&gt;&gt;What do you actually want?&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;...Nobody asks me that.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;player&gt;&gt;I&#39;m asking.&lt;&lt;/player&gt;&gt;
+She looks at you for a long time, calculating whether the honesty is worth the exposure.
+&lt;&lt;cassandra&gt;&gt;I want to be the person who decides. Not the person who cleans up after the decision. In the firm I was close. Here I&#39;m closer than anyone thinks, and only because he can&#39;t read a supply list.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;player&gt;&gt;That&#39;s not a want. That&#39;s a plan.&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;Yes. Well. Most women my age learn to dress their plans up as wants so people stop being afraid of them.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $cassandraCorruption &gt;= 40 or $chaos&gt;&gt;
+    &lt;&lt;cassandra&gt;&gt;Sit. I&#39;ve been thinking about leverage.&lt;&lt;/cassandra&gt;&gt;
+    She pours something amber into a glass and doesn&#39;t offer you one.
+    &lt;&lt;cassandra&gt;&gt;You give away the wrong things. You give away dignity for free, like it costs you nothing, and then you wonder why people keep taking it.&lt;&lt;/cassandra&gt;&gt;
+    &lt;&lt;player&gt;&gt;Because it&#39;s all I have left to give.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;cassandra&gt;&gt;No. It&#39;s the only thing you&#39;ve been taught you can give. Those are different.&lt;&lt;/cassandra&gt;&gt;
+    She finally pours a second glass and sets it down in front of you.
+    &lt;&lt;cassandra&gt;&gt;Here&#39;s my offer. In this house, when they decide to use you, they will do it in front of people. It&#39;s not about the sex, it&#39;s about who gets to be an audience. I can give you a very small number of things they can&#39;t do in front of an audience.&lt;&lt;/cassandra&gt;&gt;
+    &lt;&lt;player&gt;&gt;And what do you want back?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;cassandra&gt;&gt;Information. Small, boring, constant information. You&#39;d be amazed what a man says when he thinks he&#39;s talking to furniture.&lt;&lt;/cassandra&gt;&gt;
+    She raises her glass, a small precise movement, and waits.
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;cassandra&gt;&gt;Sit. Not because I need something. Because you look like you need to sit.&lt;&lt;/cassandra&gt;&gt;
+    You sit. She works through a stack of papers, reading, marking, and doesn&#39;t say anything for a while.
+    &lt;&lt;cassandra&gt;&gt;Silence is underrated. Everyone thinks a conversation should be constant noise. It&#39;s a skill to sit with someone and not fill the space.&lt;&lt;/cassandra&gt;&gt;
+    &lt;&lt;player&gt;&gt;Is this you being kind?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;cassandra&gt;&gt;This is me being tired in company, which for me is close enough.&lt;&lt;/cassandra&gt;&gt;
+    You stay. After a while she pushes half the stack toward you and you sort papers together in the dark, and it&#39;s the most peaceful hour either of you has had in weeks.
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $cassandraCorruption += 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;The bond deepened.&lt;/em&gt;
+[[Leave-&gt;cassandratalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1040" name="ntTalkEvelyn" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/evelyn/evelyn.png&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;set _t to random(1,4)&gt;&gt;
+&lt;&lt;if _t is 1&gt;&gt;
+&lt;&lt;player&gt;&gt;What is this place actually for?&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt;Efficiency. That&#39;s the word I put on the grant application.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt;And the real answer?&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt;The real answer is that in a city like this, a woman alone with equipment is either useless or dangerous. I chose dangerous and made it look useful.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt;That&#39;s a good answer.&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt;It&#39;s an honest one. Honest answers are better in a lab. In a lab, a lie costs you a whole cycle.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;elseif _t is 2&gt;&gt;
+&lt;&lt;player&gt;&gt;Do the pills hurt people?&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt;No. The withdrawal hurts people. The pills are just doors. Someone else chooses which door and pushes you through.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt;That&#39;s a convenient way to put it.&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt;I&#39;ve had practice.&lt;&lt;/evelyn&gt;&gt;
+She writes something on a form, then adds, without looking up:
+&lt;&lt;evelyn&gt;&gt;I do try to count the ones I&#39;ve hurt. It&#39;s not nothing. But I don&#39;t pretend it&#39;s absolution either.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;elseif _t == 3&gt;&gt;
+&lt;&lt;evelyn&gt;&gt;Stand there. No, straight. Yes.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt;What are you doing?&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt;Looking. That&#39;s most of the job. Everyone thinks science is cleverness. It&#39;s mostly patience and noticing what other people walk past.&lt;&lt;/evelyn&gt;&gt;
+She walks around you, notes something, and tucks her pen back.
+&lt;&lt;evelyn&gt;&gt;You&#39;re carrying more weight in your shoulders than your frame suggests. Your hands are steady but your jaw is not. You&#39;re afraid, and it&#39;s the useful kind.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt;Is that supposed to help?&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt;Observation isn&#39;t supposed to help. It&#39;s supposed to be correct. It&#39;s a habit of mine. It&#39;s why nobody likes me.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $evelynCorruption &gt;= 40 or $ts&gt;&gt;
+    &lt;&lt;evelyn&gt;&gt;Sit down. I want to examine you. Clinically. Mostly.&lt;&lt;/evelyn&gt;&gt;
+    &lt;&lt;player&gt;&gt;Mostly?&lt;&lt;/player&gt;&gt;
+    &lt;&lt;evelyn&gt;&gt;I&#39;m a scientist with a small budget and a lot of curiosity. That combination has ruined better people than me.&lt;&lt;/evelyn&gt;&gt;
+    She&#39;s clinical and unhurried, all cool fingers and even voice, checking your pulse, your breathing, the state of your body with no ceremony at all. It&#39;s strangely more unsettling than anything the gang does with a show of force.
+    &lt;&lt;evelyn&gt;&gt;You&#39;ve absorbed more than your share. There&#39;s the shape of it in your posture. It&#39;s not reversible. It never is.&lt;&lt;/evelyn&gt;&gt;
+    &lt;&lt;player&gt;&gt;That&#39;s a cheerful diagnosis.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;evelyn&gt;&gt;Would you prefer I lie? You&#39;d know. And then I&#39;d be a liar and a bad scientist, and you&#39;d still be sitting here with the same body.&lt;&lt;/evelyn&gt;&gt;
+    She hands you a small vial of something clear.
+    &lt;&lt;evelyn&gt;&gt;Take this if you need to sleep. And come back tomorrow. I&#39;ll find a reason to examine you again if I have to invent one.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;else&gt;&gt;
+    &lt;&lt;evelyn&gt;&gt;Do you want to know something useless?&lt;&lt;/evelyn&gt;&gt;
+    &lt;&lt;player&gt;&gt;Always.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;evelyn&gt;&gt;There&#39;s a fungus in the basement that only grows where the concrete has been broken by roots. It&#39;s the most optimistic thing in the building and it will outlive us all.&lt;&lt;/evelyn&gt;&gt;
+    &lt;&lt;player&gt;&gt;You sound fond of it.&lt;&lt;/player&gt;&gt;
+    &lt;&lt;evelyn&gt;&gt;I am. It doesn&#39;t want anything. It just grows where the break is. I think about that more than I should.&lt;&lt;/evelyn&gt;&gt;
+    She almost smiles, which on her is a whole speech.
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $evelynCorruption += 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;em&gt;Corruption increased slightly.&lt;/em&gt;
+[[Back-&gt;evelyntalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1041" name="ntTsOfferMenu" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:80%;&quot;&gt;
+You step into the hallway and the noise of the house drops. Two of them are leaning on the wall, and one of them is already watching you the way a man watches a thing he&#39;s decided he owns.
+
+&lt;&lt;gangmember&gt;&gt; There she is. Come here.&lt;&lt;/gangmember&gt;&gt;
+
+You go. You always go now.
+
+&lt;&lt;gangmember&gt;&gt; Get on your knees and ask properly. Say what you are.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;&lt;link &quot;Kneel and ask&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntTsAsk&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Stall and look at your sisters&#39; door&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntTsStall&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+[[Walk away (they will remember it)-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1042" name="ntTsAsk" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/gangmember.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+You get down. The floor is cold through your knees.
+&lt;&lt;player&gt;&gt; Please. I want to be useful. Use me.&lt;&lt;/player&gt;&gt;
+It comes out in a voice you barely recognise as your own, and that&#39;s the part that makes him grin.
+&lt;&lt;gangmember&gt;&gt; Louder. Say it so the whole hallway hears.&lt;&lt;/gangmember&gt;&gt;
+You say it again. A door somewhere opens. Someone laughs.
+
+&lt;&lt;set _s to random(1,3)&gt;&gt;
+&lt;&lt;if _s is 1&gt;&gt;
+He pulls you up by the hair and pushes you against the wall, one hand on your jaw, turning your face, looking at you like produce.
+&lt;video src=&quot;img/player/ts/grope.webm&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;elseif _s is 2&gt;&gt;
+He makes you crawl to the end of the hall and back while he follows with his belt loose in his fist, whistling.
+&lt;img src=&quot;img/player/ts/undress.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+He sits down on the stairs and makes you stand in front of him while two others come out to look at you.
+&lt;img src=&quot;img/player/ts/inspect2.gif&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;gangmember&gt;&gt; Good girl. Now open your mouth and hold still while we talk.&lt;&lt;/gangmember&gt;&gt;
+
+That&#39;s how the next hour goes. You kneel with your mouth open and are used as a place to put things while they argue about a trade, nobody bothering to finish, nobody bothering to stop either, your jaw aching and your eyes watering and your body getting quieter and hotter at the same time.
+
+&lt;&lt;link &quot;Say thank you when they&#39;re done&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntTsThanks&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+[[Get up and leave while they&#39;re distracted-&gt;hallway]]
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 7&gt;&gt;
+&lt;&lt;set $ntFame += 1&gt;&gt;
+&lt;&lt;set $energy -= 15&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1043" name="ntTsThanks" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/gangmember.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;gangmember&gt;&gt; Alright. Get out of here before I find something else for you.&lt;&lt;/gangmember&gt;&gt;
+
+You get up. Your knees have gone soft and your legs don&#39;t entirely listen.
+&lt;&lt;player&gt;&gt; Thank you.&lt;&lt;/player&gt;&gt;
+He doesn&#39;t even look up. One of the others snorts.
+&lt;&lt;gangmember&gt;&gt; Listen to that. She says thank you.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; They always do. Give it a week and she&#39;ll be asking for it in the street.&lt;&lt;/gangmember&gt;&gt;
+
+You walk away with your face burning, and the worst part is how warm the middle of your chest feels when he says it.
+
+&lt;em&gt;Your corruption increased. Word about you spreads in the house.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 5&gt;&gt;
+&lt;&lt;set $gangdom += 3&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Go to your room-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1044" name="ntTsStall" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:80%;&quot;&gt;
+You hesitate. You look at the closed door where your sister is, three steps away, and something in you wants her to open it and see this.
+
+&lt;&lt;gangmember&gt;&gt; Oh, she&#39;s shy now. Look at that.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Bet she&#39;s thinking about whether we&#39;d do it in front of the family.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; No... I...&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Then say it. Or should I go and knock on that door and ask your sister what she thinks of her brother on his knees?&lt;&lt;/gangmember&gt;&gt;
+
+&lt;&lt;link &quot;Beg him not to. Beg properly.&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntTsBeg&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+[[Do it in front of the door-&gt;ntTsDoor]]
+</tw-passagedata>
+<tw-passagedata pid="1045" name="ntTsBeg" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/gangmember.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;player&gt;&gt; Please. Please don&#39;t. I&#39;ll do whatever you want, just don&#39;t tell my sisters.&lt;&lt;/player&gt;&gt;
+You&#39;re on the floor before you finish the sentence. He crouches down and takes your chin in two fingers, gentle, almost kind, and that&#39;s worse than being hit.
+&lt;&lt;gangmember&gt;&gt; There it is. That&#39;s the voice I wanted.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; From now on, when I want something from you, you don&#39;t ask what it is. You just pull your clothes down.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; Yes.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Good. Now get up and go home. And tomorrow I&#39;m going to want something, and you&#39;re going to be early.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;img src=&quot;img/player/ts/taken5.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+You don&#39;t even remember the walk to your room.
+
+&lt;em&gt;Your corruption increased. A promise like that is a door that doesn&#39;t close.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 10&gt;&gt;
+&lt;&lt;set $ntFame += 2&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Go to your room-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1046" name="ntTsDoor" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:80%;&quot;&gt;
+You knock on your own sister&#39;s door and then stand there, hands behind your back, while two men watch you do it.
+&lt;&lt;gangmember&gt;&gt; Louder.&lt;&lt;/gangmember&gt;&gt;
+You knock again.
+&lt;&lt;lilsis&gt;&gt; ...Bro? Is everything okay?&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Answer her.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; Everything&#39;s fine. Go back to sleep.&lt;&lt;/player&gt;&gt;
+Your voice comes out too high. There&#39;s a long silence from the other side of the door, and then the sound of the bed moving as she settles back down, pretending, because she&#39;s learned to pretend too.
+
+&lt;&lt;gangmember&gt;&gt; Now ask me to use you while she listens.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; ...Please use me. Right here. While she listens.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Good.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;img src=&quot;img/player/ts/taken5.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+He turns you around with one hand and takes you against the door so hard the hinges tick, and you bite your own wrist to keep quiet, and that&#39;s the moment you understand you have gone somewhere you can&#39;t come back from.
+
+&lt;em&gt;Your corruption increased a lot.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 12&gt;&gt;
+&lt;&lt;set $lilsisCorruption += 3&gt;&gt;
+&lt;&lt;set $ntFame += 2&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Slip into your room-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1047" name="ntTsGroupUse" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;gangmember&gt;&gt; We&#39;re bored. Come and be interesting for us.&lt;&lt;/gangmember&gt;&gt;
+
+They take you into the main room and set you up like furniture. One of them sits on the couch with his hand in your hair. Another uses your mouth and doesn&#39;t care about your breathing. A third is mostly watching and that&#39;s the one you feel the entire time.
+
+&lt;&lt;set _v to random(1,3)&gt;&gt;
+&lt;&lt;if _v is 1&gt;&gt;
+They pass you around until your jaw is numb and your throat is raw.
+&lt;video src=&quot;img/player/ts/groupbj1.webm&quot; autoplay muted loop style=&quot;max-width:70%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;elseif _v is 2&gt;&gt;
+They make you kneel in the middle of the floor and hold position while they each take their turn.
+&lt;video src=&quot;img/player/ts/groupbj3.webm&quot; autoplay muted loop style=&quot;max-width:70%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;else&gt;&gt;
+Two of them at once, one at your mouth and one behind you, and you stop trying to keep track of who is who.
+&lt;img src=&quot;img/player/ts/gangbj2.webp&quot; style=&quot;max-width:70%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Let them finish on you&quot;&gt;&gt;
+&lt;&lt;set _c to random(1,2)&gt;&gt;
+They don&#39;t pull out politely. You end up kneeling in the middle of the room with your face and chest covered, blinking it out of your eyes, and someone takes a photo of you like that and shows it to the room.
+&lt;&lt;if _c is 1&gt;&gt;
+&lt;video src=&quot;img/player/ts/groupcum1.webm&quot; autoplay muted loop style=&quot;max-width:70%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/player/ts/groupcum2.gif&quot; style=&quot;max-width:70%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Look at her. She&#39;s happier like this.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Say it.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; I&#39;m happier like this.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Good girl.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+&lt;em&gt;Your corruption increased. Gang dominance increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 12&gt;&gt;
+&lt;&lt;set $gangdom += 5&gt;&gt;
+&lt;&lt;set $ntFame += 2&gt;&gt;
+&lt;&lt;set $energy -= 30&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Clean up in the bathroom-&gt;Bathroom]]
+[[Go to your room-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1048" name="ntTrayFurniture" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/ganghqboss.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;tray&gt;&gt; Sit.&lt;&lt;/tray&gt;&gt;
+You sit. He&#39;s got his boots up on the desk and a bottle at his elbow and he doesn&#39;t look at you once while he talks to Cody about a shipment.
+&lt;&lt;tray&gt;&gt; She&#39;ll do. She&#39;s obedient. You can tell by the way she waits to be told to breathe.&lt;&lt;/tray&gt;&gt;
+&lt;&lt;cody&gt;&gt; The sisters are better-looking.&lt;&lt;/cody&gt;&gt;
+&lt;&lt;tray&gt;&gt; The sisters are leverage. This one&#39;s furniture. Furniture doesn&#39;t get ideas.&lt;&lt;/tray&gt;&gt;
+
+He finally turns his head.
+&lt;&lt;tray&gt;&gt; Take your clothes off. Slowly. And when you&#39;re done, kneel by the wall and stay there until I need something.&lt;&lt;/tray&gt;&gt;
+
+&lt;&lt;link &quot;Obey&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntTrayFurniture2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Hesitate&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntTrayFurnitureHesitate&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1049" name="ntTrayFurniture2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/player/ts/undress.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+You undress. Your hands are shaking but you get it all off, and you fold it, which is stupid, and he notices.
+&lt;&lt;tray&gt;&gt; Look at that. Folding. Like she thinks she&#39;s going home later.&lt;&lt;/tray&gt;&gt;
+&lt;&lt;cody&gt;&gt; She is going home later.&lt;&lt;/cody&gt;&gt;
+&lt;&lt;tray&gt;&gt; No. She&#39;s going home when I&#39;m finished with her.&lt;&lt;/tray&gt;&gt;
+
+You kneel by the wall with your hands on your thighs. For a long time nothing happens except the low sound of two men talking about numbers. Then he beckons with two fingers without looking up.
+&lt;&lt;tray&gt;&gt; Come here. On your hands and knees.&lt;&lt;/tray&gt;&gt;
+He uses your mouth while he finishes his drink and doesn&#39;t stop talking business over the top of your head, and this, more than anything else in this house, is what makes you understand what you&#39;ve become in his eyes.
+
+&lt;img src=&quot;img/player/ts/bj10.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;tray&gt;&gt; Swallow. Then get dressed and get out. And when I whistle, you come. Like a dog.&lt;&lt;/tray&gt;&gt;
+
+&lt;em&gt;Your corruption increased greatly. Tray sees you as property now.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 15&gt;&gt;
+&lt;&lt;set $gangdom += 8&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;set $ntFame += 3&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave the HQ-&gt;ganghqhallway]]
+</tw-passagedata>
+<tw-passagedata pid="1050" name="ntTrayFurnitureHesitate" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/ganghqboss.png&quot; style=&quot;max-width:80%;&quot;&gt;
+You don&#39;t move fast enough. He&#39;s across the room before you&#39;ve decided anything, and his hand closes around the back of your neck.
+&lt;&lt;tray&gt;&gt; I didn&#39;t ask for a discussion.&lt;&lt;/tray&gt;&gt;
+&lt;&lt;tray&gt;&gt; You think because I let you walk around this city that you&#39;re a man? You&#39;re not. You&#39;re the thing I keep in the house so the girls know what happens to the ones who make me repeat myself.&lt;&lt;/tray&gt;&gt;
+
+He shoves you down and it&#39;s over quickly, with no ceremony at all, and afterwards he goes back to his desk and says:
+&lt;&lt;tray&gt;&gt; Now go home, be useful to someone, and tell your sisters I&#39;m in a good mood. That&#39;s the only thing you&#39;re good for today.&lt;&lt;/tray&gt;&gt;
+
+&lt;img src=&quot;img/player/ts/tslost4.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;em&gt;Your corruption increased. Gang dominance increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 12&gt;&gt;
+&lt;&lt;set $gangdom += 10&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave the HQ-&gt;ganghqhallway]]
+</tw-passagedata>
+<tw-passagedata pid="1051" name="ntLabEdge" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/evelyn/evelyn.png&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;evelyn&gt;&gt; Close the door. I need a baseline and my usual subject has stopped answering messages.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt; What do you need me to do?&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt; Stand there and be honest. That&#39;s all. Lies ruin the data.&lt;&lt;/evelyn&gt;&gt;
+
+She works slowly, taking your pulse, your breathing, the temperature of your skin, asking questions in a flat voice that doesn&#39;t care how the answers sound.
+
+&lt;&lt;evelyn&gt;&gt; Does it frighten you? What&#39;s been done to you.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt; Yes.&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt; Does part of it not frighten you?&lt;&lt;/evelyn&gt;&gt;
+You don&#39;t answer. She writes something down.
+&lt;&lt;evelyn&gt;&gt; That&#39;s the useful answer. The one you won&#39;t say out loud.&lt;&lt;/evelyn&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+She turns your chin toward the equipment and makes you watch yourself in the glass while she runs her hands over you, measuring, adjusting, and her voice never changes pitch once.
+&lt;video src=&quot;img/player/ts/testing.webp&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;evelyn&gt;&gt; There. Now look at your own face and tell me what you see.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt; Someone who&#39;s used to it.&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt; Good. Accurate. That&#39;s exactly what I needed to know.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;else&gt;&gt;
+She sits you down and puts a small mirror in front of you, then uses one finger under your chin to hold you looking at it.
+&lt;&lt;evelyn&gt;&gt; Every man who comes through here tells me he&#39;s still in control. Then I ask him to say his name and he has to think about it.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;player&gt;&gt; I know my name.&lt;&lt;/player&gt;&gt;
+&lt;&lt;evelyn&gt;&gt; You do. That&#39;s rare. Don&#39;t lose it, and don&#39;t give it away for a warm bed. Both are harder than they sound.&lt;&lt;/evelyn&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;evelyn&gt;&gt; Take this. It&#39;s not charity, it&#39;s a control. A small one. Fifty percent less of what the gang gives you, for a night. If you can&#39;t sleep, this is what you take instead of going back to them.&lt;&lt;/evelyn&gt;&gt;
+
+You take the vial. Her fingers stay on yours a second longer than the handover needs.
+&lt;&lt;evelyn&gt;&gt; Come back in two days. Same time. And don&#39;t tell anyone I&#39;m being kind, it&#39;s terrible for my reputation.&lt;&lt;/evelyn&gt;&gt;
+
+&lt;em&gt;You feel a little steadier. Corruption increased slightly.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $evelynTrust += 3&gt;&gt;
+&lt;&lt;set $evelynCorruption += 3&gt;&gt;
+&lt;&lt;set $playerCorruption -= 3&gt;&gt;
+&lt;&lt;set $energy += 20&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave the lab-&gt;evelynlabentrance]]
+</tw-passagedata>
+<tw-passagedata pid="1052" name="ntSnowPassive" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/brothel.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;mara&gt;&gt; You again. Good. I&#39;ve got a customer who doesn&#39;t want one of the girls.&lt;&lt;/mara&gt;&gt;
+&lt;&lt;player&gt;&gt; What does he want?&lt;br&gt;&lt;&lt;/player&gt;&gt;
+&lt;&lt;mara&gt;&gt; Don&#39;t play coy with me. He wants to use someone the whole room knows is a man. He wants the story more than the body. Nine hundred, and you take whatever he does with a smile.&lt;&lt;/mara&gt;&gt;
+
+She pushes a folded towel across the counter, along with a small glass of something amber that you didn&#39;t ask for.
+
+&lt;&lt;link &quot;Take the money&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntSnowPassive2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Ask what he&#39;s going to do&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntSnowPassiveAsk&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+[[Walk out-&gt;brothelinside]]
+</tw-passagedata>
+<tw-passagedata pid="1053" name="ntSnowPassiveAsk" tags="" position="100,100" size="100,100">&lt;&lt;mara&gt;&gt; Then you&#39;ll still get paid, and word will get around that you&#39;re the sort who costs the house money. Your call.&lt;&lt;/mara&gt;&gt;</tw-passagedata>
+<tw-passagedata pid="1054" name="ntSnowPassive2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gang/vanessabar.jpg&quot; style=&quot;max-width:70%;&quot;&gt;
+He&#39;s already in the back room when you get there, and the first thing he does is make you stand under the light while he walks around you, fully dressed, telling you out loud how he plans to use you.
+&lt;&lt;gangmember&gt;&gt; Say &quot;yes, sir&quot; after everything I say. If you miss one, we start again.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; Yes, sir.&lt;&lt;/player&gt;&gt;
+It goes on much longer than you expect. He talks about what he&#39;s going to do, in detail, and each time he pauses you have to answer, out loud, into a room where the door isn&#39;t even fully closed.
+
+&lt;video src=&quot;img/others/gang/creampie3.webm&quot; autoplay muted loop style=&quot;max-width:70%;&quot;&gt;&lt;/video&gt;
+
+By the end you&#39;re shaking and he hasn&#39;t done a single thing that would leave a mark.
+&lt;&lt;gangmember&gt;&gt; There. That&#39;s what I paid for. You can tell the madam I&#39;ll be back every week.&lt;&lt;/gangmember&gt;&gt;
+
+You walk out with the money in your fist and a strange, hollow pride that you don&#39;t have a name for.
+
+&lt;em&gt;Corruption increased. You have money.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $money += 900&gt;&gt;
+&lt;&lt;set $playerCorruption += 15&gt;&gt;
+&lt;&lt;set $ntFame += 3&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Back to the brothel-&gt;brothelinside]]
+</tw-passagedata>
+<tw-passagedata pid="1055" name="ntVanessaDeal" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/vanessa/portrait.png&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;vanessa&gt;&gt; Well. Look at you, still walking upright.&lt;&lt;/vanessa&gt;&gt;
+&lt;&lt;player&gt;&gt; Vanessa.&lt;&lt;/player&gt;&gt;
+&lt;&lt;vanessa&gt;&gt; Don&#39;t say my name like that, it&#39;s not a greeting, it&#39;s a prayer.&lt;&lt;/vanessa&gt;&gt;
+
+She&#39;s dressed like she&#39;s got somewhere better to be and she takes her time looking at you.
+&lt;&lt;vanessa&gt;&gt; I heard something interesting. About a certain someone&#39;s sisters and a certain someone who does whatever he&#39;s told in the hallway.&lt;&lt;/vanessa&gt;&gt;
+&lt;&lt;player&gt;&gt; What do you want?&lt;&lt;/player&gt;&gt;
+&lt;&lt;vanessa&gt;&gt; Nothing yet. I just like knowing. It&#39;s the only currency that doesn&#39;t rot.&lt;&lt;/vanessa&gt;&gt;
+
+&lt;&lt;link &quot;Ask her to keep it quiet&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntVanessaQuiet&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+[[Leave before she makes it worse-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1056" name="ntVanessaQuiet" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/vanessa/portrait.png&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;player&gt;&gt; Keep it to yourself. Please.&lt;&lt;/player&gt;&gt;
+&lt;&lt;vanessa&gt;&gt; Please. He says please. Oh, that&#39;s lovely.&lt;&lt;/vanessa&gt;&gt;
+She steps closer.
+&lt;&lt;vanessa&gt;&gt; Everything has a price. Yours is small. When I say &quot;kneel&quot; the next time I see you, you kneel, and you stay there until I&#39;m bored.&lt;&lt;/vanessa&gt;&gt;
+&lt;&lt;player&gt;&gt; And then you&#39;ll be quiet?&lt;&lt;/player&gt;&gt;
+&lt;&lt;vanessa&gt;&gt; Then I&#39;ll be quiet about what I already know, and I&#39;ll start collecting what I don&#39;t.&lt;&lt;/vanessa&gt;&gt;
+
+&lt;video src=&quot;img/others/vanessa/vanessabed.jpg&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+
+She leaves you in the hallway with your heart going far too fast.
+
+&lt;em&gt;Vanessa has something on you now.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $vanessaKnows += 1&gt;&gt;
+&lt;&lt;set $playerCorruption += 5&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Back to the house-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1057" name="ntHelenFavour" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;helen&gt;&gt; Sit down. I want to ask you for something and I want you to hear me out before you get that look on your face.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt; What look?&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt; The one where you decide whether to be a hero or a martyr. It&#39;s exhausting to watch.&lt;&lt;/helen&gt;&gt;
+
+She sets two glasses down, doesn&#39;t drink hers.
+&lt;&lt;helen&gt;&gt; They&#39;re going to come for me again tonight. Paul will be in the room. And I&#39;ve decided how I want to get through it, which is not the way Paul wants me to get through it.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt; How?&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt; I want to be able to look at one person in this house who isn&#39;t pretending it isn&#39;t happening. That&#39;s all. Just be in the room and don&#39;t look away.&lt;&lt;/helen&gt;&gt;
+
+&lt;&lt;link &quot;Agree&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntHelenFavour2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Refuse&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntHelenFavourNo&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1058" name="ntHelenFavour2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/kiannacuck.webm&quot; style=&quot;max-width:60%;&quot;&gt;
+You stand in the corner of the bedroom and don&#39;t look away.
+
+It&#39;s worse than being used yourself. They take their time with her because they can, and Paul sits on the edge of the bed with his hands in his lap and his eyes on the wall, and Helen keeps finding your face over the shoulder of whoever is on top of her, checking, like a swimmer checking the shore.
+
+&lt;video src=&quot;img/others/gn/kiannacuck.webm&quot; autoplay muted loop style=&quot;max-width:70%;&quot;&gt;&lt;/video&gt;
+
+Afterwards, when they&#39;ve gone, she&#39;s the one who gets up, gets a cloth, and cleans herself with steady hands.
+&lt;&lt;helen&gt;&gt; Thank you. That was worth more than you think.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt; I didn&#39;t do anything.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt; You stayed. Nobody stays.&lt;&lt;/helen&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+Then she looks at you differently, taking in what you&#39;re becoming.
+&lt;&lt;helen&gt;&gt; And when it&#39;s your turn. When they put you on your knees in the middle of the room. You&#39;ll want someone to stay as well.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt; Yes.&lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt; Then I&#39;ll be there. Nobody in this house gets to be alone while it happens to them. Not while I&#39;ve got a say.&lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;em&gt;Helen trusts you.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $helenCorruption += 5&gt;&gt;
+&lt;&lt;set $helenGangcorr += 5&gt;&gt;
+&lt;&lt;set $playerCorruption += 5&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Back to the hallway-&gt;gnhallway]]
+</tw-passagedata>
+<tw-passagedata pid="1059" name="ntHelenFavourNo" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;player&gt;&gt; I can&#39;t. I&#39;m sorry.&lt;&lt;/player&gt;&gt;
+She nods, once, and it&#39;s the nod of someone who has practised not being disappointed.
+&lt;&lt;helen&gt;&gt; That&#39;s alright. You&#39;re allowed to say no. It&#39;s more than most people here do.&lt;&lt;/helen&gt;&gt;
+She picks up her glass after all and drinks it in one go.
+&lt;&lt;helen&gt;&gt; Go on. Go home before Paul comes back and has to make conversation about it.&lt;&lt;/helen&gt;&gt;
+
+&lt;em&gt;She doesn&#39;t blame you. That&#39;s somehow worse.&lt;/em&gt;
+[[Back to the hallway-&gt;gnhallway]]
+</tw-passagedata>
+<tw-passagedata pid="1060" name="ntClaraQuiet" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/clara/portrait.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;clara&gt;&gt; Close the door. I need to tell you something and I need to do it fast or I&#39;ll lose my nerve.&lt;&lt;/clara&gt;&gt;
+&lt;&lt;player&gt;&gt; Alright.&lt;&lt;/player&gt;&gt;
+&lt;&lt;clara&gt;&gt; I&#39;ve started to like the way they look at me. Not the ones who hurt me. The others. The ones who watch.&lt;&lt;/clara&gt;&gt;
+&lt;&lt;player&gt;&gt; Clara...&lt;&lt;/player&gt;&gt;
+&lt;&lt;clara&gt;&gt; Don&#39;t. I know how it sounds. I&#39;m not asking you to tell me it&#39;s normal. I just need one person to know and not leave.&lt;&lt;/clara&gt;&gt;
+
+She wipes her hands on her apron and puts them flat on the table, steadying herself.
+&lt;&lt;clara&gt;&gt; There&#39;s something else. Jack used to make me do things. Small things. And I hated it, and I did it anyway, and I think that&#39;s the part that&#39;s still in me.&lt;&lt;/clara&gt;&gt;
+&lt;&lt;player&gt;&gt; What kind of things?&lt;&lt;/player&gt;&gt;
+&lt;&lt;clara&gt;&gt; He liked me on my knees while he read. Just there. Not doing anything. Just there.&lt;&lt;/clara&gt;&gt;
+
+&lt;&lt;link &quot;Tell her it isn&#39;t her fault&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntClaraQuiet2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Ask what she wants now&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntClaraQuiet3&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1061" name="ntClaraQuiet2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/clara/room.gif&quot; alt=&quot;Scene&quot;&gt;
+&lt;&lt;player&gt;&gt; It isn&#39;t your fault. None of it.&lt;&lt;/player&gt;&gt;
+&lt;&lt;clara&gt;&gt; I know. My brain knows. My hands haven&#39;t caught up.&lt;&lt;/clara&gt;&gt;
+She laughs, wet and short, and then does something unexpected: she reaches over and holds your wrist, exactly the way she&#39;d hold someone&#39;s hand at a hospital bed.
+&lt;&lt;clara&gt;&gt; You&#39;re the only person in this house who doesn&#39;t want something from me. Do you understand how rare that is? I&#39;d rather sit with you than be saved.&lt;&lt;/clara&gt;&gt;
+&lt;&lt;player&gt;&gt; I can do that.&lt;&lt;/player&gt;&gt;
+&lt;&lt;clara&gt;&gt; Then sit. And if they come and take me to that room again, come and find me afterwards. Don&#39;t be gentle about it, just be there.&lt;&lt;/clara&gt;&gt;
+
+&lt;em&gt;Clara trusts you.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $claraCorruption += 5&gt;&gt;
+&lt;&lt;set $claraLove += 5&gt;&gt;
+&lt;&lt;set $playerCorruption += 3&gt;&gt;
+&lt;&lt;set $energy -= 15&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Back-&gt;claratalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1062" name="ntClaraQuiet3" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/clara/portrait.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;player&gt;&gt; What do you actually want now? Not what he wanted. What do you want?&lt;&lt;/player&gt;&gt;
+She blinks at you like you&#39;ve said something in another language.
+&lt;&lt;clara&gt;&gt; Nobody has asked me that in years.&lt;&lt;/clara&gt;&gt;
+She thinks about it for a long time.
+&lt;&lt;clara&gt;&gt; I want to be the one who decides something. One thing. Even if the thing is small and stupid.&lt;&lt;/clara&gt;&gt;
+&lt;&lt;player&gt;&gt; Then decide.&lt;&lt;/player&gt;&gt;
+&lt;&lt;clara&gt;&gt; ...Alright. Tonight, when they come for me, I&#39;m going to make them ask. Not take. Ask. And I&#39;ll go anyway, but they&#39;ll have to say the words, and that will be mine.&lt;&lt;/clara&gt;&gt;
+
+She nods, once, and you can see her put the whole of herself behind it.
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;clara&gt;&gt; And you. When it&#39;s your turn and they&#39;ve got you on the floor. Make them ask too. It&#39;s a small thing but it&#39;s the only thing they can&#39;t take.&lt;&lt;/clara&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;em&gt;Corruption increased. A small piece of her came back.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $claraCorruption += 6&gt;&gt;
+&lt;&lt;set $claraLove += 3&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Back-&gt;claratalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1063" name="ntNicoleChallenge" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/nicole/room.webp&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;nicole&gt;&gt; You want to be useful? Do something useful.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;player&gt;&gt; Like what?&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt; Go and take something from the house next door. One thing, doesn&#39;t matter what. Come back with it.&lt;&lt;/nicole&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+She says it without looking up, and then, when you&#39;re at the door:
+&lt;&lt;nicole&gt;&gt; And if a man stops you on the way and wants something, don&#39;t fight. You&#39;re not built for it. Buy your way past him with what you&#39;ve got, come back, and don&#39;t make it into a story.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;player&gt;&gt; You&#39;re telling me to let them use me.&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt; I&#39;m telling you that a thing that survives is worth more than a thing that&#39;s dignified. I learned that from my brother and I hate that he was right.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;player&gt;&gt; And if they catch me?&lt;&lt;/player&gt;&gt;
+&lt;&lt;nicole&gt;&gt; Then you run. Or you fight. Or you kneel. Whatever keeps your ribs whole, I&#39;m not your mother.&lt;&lt;/nicole&gt;&gt;
+She looks up at last.
+&lt;&lt;nicole&gt;&gt; But don&#39;t come back empty-handed and tell me about how hard it was. I don&#39;t have the patience for sad men.&lt;&lt;/nicole&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;em&gt;The task is set.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $energy -= 5&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Back to the hallway-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1064" name="ntAriaTakeCharge" tags="" position="100,100" size="100,100">&lt;&lt;gf&gt;&gt; Don&#39;t say it like that. Say it like you mean it.&lt;&lt;/gf&gt;&gt;</tw-passagedata>
+<tw-passagedata pid="1065" name="ntAriaTakeChargeLaugh" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+You laugh. You can&#39;t help it — it&#39;s the laugh of a man who&#39;s suddenly not sure of the floor under his feet.
+&lt;&lt;gf&gt;&gt; Oh, funny, is it.&lt;&lt;/gf&gt;&gt;
+She picks up her shoe and taps it against her palm twice, and the sound is so much like the sound the men make in the hallway that your whole body gets the joke before your brain does.
+&lt;&lt;gf&gt;&gt; Down. Now.&lt;&lt;/gf&gt;&gt;
+You go down. She sits on the bed, knee to knee with you, and looks at you for a long time with her head tilted.
+&lt;&lt;gf&gt;&gt; There. That&#39;s better. Now say sorry for laughing.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt; Sorry.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt; Sorry what?&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt; Sorry, Aria.&lt;&lt;/player&gt;&gt;
+
+[[Continue-&gt;ntAriaTakeCharge2]]
+</tw-passagedata>
+<tw-passagedata pid="1066" name="ntAriaTakeCharge2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/ariahorny.webm&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;gf&gt;&gt; Good. Now here&#39;s what you&#39;re going to do.&lt;&lt;/gf&gt;&gt;
+
+It&#39;s not much, in the end, and it&#39;s everything. She makes you kneel beside the bed with your hands behind your back while she reads. Then she makes you rub her feet. Then she makes you say out loud, in a clear voice, what you&#39;ll do the next time a man in the hallway tells you to kneel.
+&lt;&lt;player&gt;&gt; I&#39;ll kneel. I&#39;ll do what I&#39;m told and I&#39;ll say thank you afterwards.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt; And then?&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt; And then I&#39;ll come home and tell you about it.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt; Good.&lt;&lt;/gf&gt;&gt;
+
+&lt;video src=&quot;img/others/gn/ariaused.gif&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+
+She puts her hand in your hair, gently, and leaves it there.
+&lt;&lt;gf&gt;&gt; I know what I&#39;m like. I know this is a strange way to look after someone.&lt;&lt;/gf&gt;&gt;
+&lt;&lt;player&gt;&gt; I don&#39;t mind.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gf&gt;&gt; No. You really don&#39;t, do you. That&#39;s what worries me.&lt;&lt;/gf&gt;&gt;
+
+&lt;em&gt;Corruption increased. You belong to Aria now, by a small and private arrangement.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $gfCorruption += 8&gt;&gt;
+&lt;&lt;set $gfLove += 5&gt;&gt;
+&lt;&lt;set $playerCorruption += 8&gt;&gt;
+&lt;&lt;set $ntAriaClaims += 1&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave-&gt;gftalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1067" name="ntLiamTogether" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;liam&gt;&gt; They&#39;re in the living room and they&#39;ve been drinking. If we walk past, they&#39;ll take us both.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt; Then we walk past.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt; You say that like it&#39;s a plan.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt; It is a plan. It&#39;s just a bad one.&lt;&lt;/player&gt;&gt;
+
+His mouth quirks. He gets up. And the two of you walk through that room shoulder to shoulder, and they notice, of course they notice.
+
+&lt;&lt;gangmember&gt;&gt; Well. Look at that. Both of them.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Makes it easier. One on each side.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;&lt;link &quot;Kneel first, before Liam has to&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntLiamTogether2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Let Liam go first&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntLiamTogether3&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1068" name="ntLiamTogether2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/liamtaken2.webm&quot; style=&quot;max-width:70%;&quot;&gt;
+You get down first. You do it fast and clean and you don&#39;t let yourself think about the fact that Liam is standing there watching you do it.
+
+They use you both, side by side, and you can hear him breathe badly through it and then slowly learn how to breathe again the way you did, the way everyone does, staying with it instead of leaving.
+
+&lt;video src=&quot;img/others/gn/liamfuck3.webm&quot; autoplay muted loop style=&quot;max-width:70%;&quot;&gt;&lt;/video&gt;
+
+Afterwards the room is quiet and one of them tosses a torn blanket at the two of you like he&#39;s feeding dogs.
+&lt;&lt;liam&gt;&gt; You didn&#39;t have to go first.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt; Yeah, I did.&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt; ...Thank you.&lt;&lt;/liam&gt;&gt;
+He&#39;s looking at the floor when he says it, but he says it.
+
+&lt;em&gt;Corruption increased. Liam trusts you.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 10&gt;&gt;
+&lt;&lt;set $liamsub += 5&gt;&gt;
+&lt;&lt;set $gangdom += 4&gt;&gt;
+&lt;&lt;set $ntFame += 2&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Go to the hallway-&gt;gnhallway]]
+</tw-passagedata>
+<tw-passagedata pid="1069" name="ntLiamTogether3" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/gn/liamfuck4.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+Liam goes first because he always goes first, he&#39;s learned the reflex, and you stand there and let it happen to your friend without lifting a hand.
+
+They use him while you stand in the middle of the room like furniture that hasn&#39;t been knocked over yet, and when they&#39;re finished with him they look at you and laugh and tell you to get out.
+
+&lt;video src=&quot;img/others/gn/liamtaken3.webm&quot; autoplay muted loop style=&quot;max-width:70%;&quot;&gt;&lt;/video&gt;
+
+You find him afterwards in the bathroom, sitting on the floor with his back to the tub.
+&lt;&lt;liam&gt;&gt; You just stood there.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;player&gt;&gt; Liam...&lt;&lt;/player&gt;&gt;
+&lt;&lt;liam&gt;&gt; I&#39;m not angry. God help me, I&#39;m not. I&#39;d have stood there too.&lt;&lt;/liam&gt;&gt;
+&lt;&lt;liam&gt;&gt; I just wish one of us was a different kind of man.&lt;&lt;/liam&gt;&gt;
+
+&lt;em&gt;Something in Liam&#39;s trust is smaller now.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $liamsub += 10&gt;&gt;
+&lt;&lt;set $liamdom -= 5&gt;&gt;
+&lt;&lt;set $playerCorruption += 5&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave the bathroom-&gt;gnhallway]]
+</tw-passagedata>
+<tw-passagedata pid="1070" name="ntJailUse" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/ganghqjail2.png&quot; style=&quot;max-width:80%;&quot;&gt;
+The cell is a cage and the men who come to look at the animals do whatever they like with the ones inside.
+
+&lt;&lt;guard&gt;&gt; On your knees, and put your hands on the bars. You know the drill by now.&lt;&lt;/guard&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+You do. When it&#39;s over you sit back against the wall with your legs out in front of you and try to decide whether you still count as a person after what the day has made of you.
+&lt;video src=&quot;img/player/ts/tslost1.webm&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;else&gt;&gt;
+You do. When it&#39;s over you sit back against the wall and clean yourself with the one rag they&#39;ve left you, because that&#39;s what&#39;s left of your dignity: not how you hold yourself, but that you bother.
+&lt;img src=&quot;img/player/ts/tslost4.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;guard&gt;&gt; Same time tomorrow, if you behave.&lt;&lt;/guard&gt;&gt;
+
+&lt;em&gt;Corruption increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 8&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;set $jailhorny += 5&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Sit and wait-&gt;jail1]]
+</tw-passagedata>
+<tw-passagedata pid="1071" name="ntSleepDream" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/player/sleep.gif&quot; style=&quot;max-width:60%;&quot;&gt;
+You dream of the hallway.
+
+In the dream the men are all standing in a line and you&#39;re the one who has to walk past all of them, and you do it, and the door at the end of the hallway is your sister&#39;s door, and it&#39;s open, and she&#39;s watching, and she does not look away.
+
+You wake up with your heart slamming and your body humming and something cold and heavy in your chest that isn&#39;t fear and isn&#39;t guilt and won&#39;t take a name.
+
+&lt;em&gt;The dream stays with you.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 3&gt;&gt;
+&lt;&lt;set $ntDreams += 1&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Wake up-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1072" name="ntHallwayAmbush" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:80%;&quot;&gt;
+Something hits you from behind and the hallway tilts over.
+
+&lt;&lt;gangmember&gt;&gt; We&#39;ve been wondering something.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; You keep walking around this house like you live here. You don&#39;t live here. You&#39;re the entertainment.&lt;&lt;/gangmember&gt;&gt;
+
+They pin you against the wall and take their time deciding.
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Look at her. She&#39;s already breathing like she likes it.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; I don&#39;t—&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Say &quot;use me&quot; and I&#39;ll let you keep your shirt.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;link &quot;Say it&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntTsAsk&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Try to fight them off&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntAmbushFight&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Strip. And fold it. It&#39;s worth more than you.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;link &quot;Obey&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntAmbushObey&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Try to fight them off&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntAmbushFight&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1073" name="ntAmbushFight" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $eventLock = true&gt;&gt;
+&lt;&lt;fight&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+
+&lt;&lt;if $fightOutcome is &quot;won&quot;&gt;&gt;
+You get your elbow into the first one&#39;s throat and he goes down, and the second one thinks better of it. You&#39;re shaking all over, and you&#39;re still standing.
+&lt;em&gt;You won. Barely.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $gangdom -= 3&gt;&gt;
+&lt;&lt;set $playerCorruption -= 2&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Get to your room-&gt;Your room]]
+&lt;&lt;else&gt;&gt;
+You don&#39;t win. You never win these.
+
+They peel you off the floor and use you against the wall in the hallway where anyone walking past can see, and one of them keeps his hand on your mouth the whole time so the moment never becomes a scene, and when they&#39;re done they tell you to clean yourself up before your sisters see.
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;em&gt;Corruption increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 8&gt;&gt;
+&lt;&lt;set $gangdom += 5&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;set $eventLock = false&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Get up-&gt;Your room]]
+&lt;&lt;/if&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1074" name="ntAmbushObey" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:80%;&quot;&gt;
+You strip and you fold it, like he said, because you learned the folding in a better room and it didn&#39;t leave you.
+
+&lt;&lt;gangmember&gt;&gt; Look at him. Folding.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Man&#39;s been housebroke.&lt;&lt;/gangmember&gt;&gt;
+
+They put you on your knees and take turns, and the thing that stays with you afterwards isn&#39;t the pain, it&#39;s that halfway through you stopped caring whether anyone opened a door and saw.
+
+&lt;img src=&quot;img/others/gang/outside2.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;gangmember&gt;&gt; Get up. Take your clothes. You can put them back on when we&#39;re not looking, it&#39;s more fun that way.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;em&gt;Corruption increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 10&gt;&gt;
+&lt;&lt;set $gangdom += 5&gt;&gt;
+&lt;&lt;set $ntFame += 1&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Get up-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1075" name="ntBigsisOrder" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;bigsis&gt;&gt;Come here. No — stop. Stand right there and let me look at you.&lt;&lt;/bigsis&gt;&gt;
+
+She&#39;s sitting on the arm of the couch with a drink, and there are two of them in the room and she&#39;s talking to you like they&#39;re not there.
+
+&lt;&lt;bigsis&gt;&gt;They want to see if you&#39;ll do it in front of me. And I want to see if you&#39;ll be told what to do by your own sister.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt; Kendra...&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; It&#39;s not a test you can fail. That&#39;s the whole point. Whatever you do, you&#39;re the one who did it.&lt;&lt;/bigsis&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; So here&#39;s what happens. You get on your hands and knees in the middle of this room, and you stay there while they use you, and you keep your eyes on me.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt; Why?&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Because if you look at me, I can&#39;t pretend it&#39;s happening to someone else. And neither can you.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;link &quot;Do it&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntBigsisOrder2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Refuse and take the consequence&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntBigsisOrderNo&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Strip, and stand in the corner, and don&#39;t cover yourself.&lt;&lt;/bigsis&gt;&gt;
+She says it flatly, and one of the men laughs into his drink.
+&lt;&lt;link &quot;Obey her&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntBigsisOrder2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Refuse&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntBigsisOrderNo&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1076" name="ntBigsisOrder2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/angel/gang4.webm&quot; style=&quot;max-width:70%;&quot;&gt;
+You obey her. That&#39;s the sentence you&#39;ll remember later: not what they did, but that your sister said it and you did it.
+
+&lt;&lt;if $ts&gt;&gt;
+They use you in the middle of the room and you keep your eyes on her the entire time, and she doesn&#39;t flinch, she doesn&#39;t look away, she hasn&#39;t got a single tear in her — and then near the end she does, one, and she wipes it away with the back of her hand as if it&#39;s sweat and drinks the rest of her glass.
+&lt;video src=&quot;img/angel/gang4.webm&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;else&gt;&gt;
+You stand in the corner while they talk about you and put their hands on you and make you hold still, and she watches every second.
+&lt;&lt;bigsis&gt;&gt; Is that all you&#39;ve got? Look at him. He&#39;s not even fighting.&lt;&lt;/bigsis&gt;&gt;
+The men laugh. She doesn&#39;t.
+&lt;video src=&quot;img/angel/gang5.webm&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;/if&gt;&gt;
+
+Afterwards, upstairs, she catches your sleeve in the hallway.
+&lt;&lt;bigsis&gt;&gt; Don&#39;t you dare think I did that because I wanted to.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt; Then why?&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Because if I don&#39;t learn how to spend you like currency, they&#39;ll spend you some other way and I&#39;ll get nothing for it. That&#39;s what&#39;s left of my job, alright? Getting something for it.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt; Kendra—&lt;&lt;/player&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Go to bed. And don&#39;t tell Lily.&lt;&lt;/bigsis&gt;&gt;
+
+&lt;em&gt;Your sister&#39;s corruption is no longer just about her. Corruption increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 10&gt;&gt;
+&lt;&lt;set $bigsisGangcorr += 5&gt;&gt;
+&lt;&lt;set $gangdom += 3&gt;&gt;
+&lt;&lt;set $ntFame += 2&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Go to your room-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1077" name="ntBigsisOrderNo" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;player&gt;&gt; No. Not like this. Not because you said it.&lt;&lt;/player&gt;&gt;
+The room changes temperature. She looks at you for a long time.
+&lt;&lt;bigsis&gt;&gt; Say that again and mean it.&lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;player&gt;&gt; No.&lt;&lt;/player&gt;&gt;
+She stands up so fast the glass goes over on the arm of the couch and breaks.
+&lt;&lt;bigsis&gt;&gt; You absolute idiot.&lt;&lt;/bigsis&gt;&gt;
+One of the men is already moving, and she puts herself between you and him, furious, gesturing at him to stay.
+&lt;&lt;bigsis&gt;&gt; Get out. Go to your room. Now.&lt;&lt;/bigsis&gt;&gt;
+
+You go. Behind you, she&#39;s talking fast and low to the man, taking the blame for you, and it&#39;s the first time in weeks that you&#39;ve seen her use her own price on someone else&#39;s behalf.
+
+&lt;em&gt;She&#39;ll pay for that refusal. So will you, in ways that don&#39;t show yet.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $bigsisLove += 3&gt;&gt;
+&lt;&lt;set $bigsisGangcorr += 2&gt;&gt;
+&lt;&lt;set $playerCorruption -= 3&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Go to your room-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1078" name="ntLilsisSecret" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;lilsis&gt;&gt;Can I tell you something and you have to promise not to be weird?&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;I promise.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;They made me do something in the kitchen. Two of them. They said if I was quiet about it they&#39;d leave Kendra alone for a week.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Lily.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;I was quiet. I was really quiet. And the awful thing is I keep thinking about it and not the way you&#39;d think.&lt;&lt;/lilsis&gt;&gt;
+She&#39;s red to her ears and won&#39;t look at you.
+&lt;&lt;lilsis&gt;&gt;Is that broken? Am I broken now?&lt;&lt;/lilsis&gt;&gt;
+
+&lt;&lt;link &quot;Tell her honestly&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntLilsisSecret2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Tell her it&#39;s fine, it&#39;s all fine&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntLilsisSecret3&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1079" name="ntLilsisSecret2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;player&gt;&gt;You&#39;re not broken. You survived something and your body did what bodies do. That&#39;s not you.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;But it felt like me.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;It felt like a body. There&#39;s a difference and I&#39;ll keep reminding you until you believe it. Every day if I have to.&lt;&lt;/player&gt;&gt;
+She puts her forehead against your shoulder and stays there, and her shoulders shake, and you don&#39;t say anything else, because there isn&#39;t anything else to say.
+&lt;&lt;lilsis&gt;&gt;You keep saying the right thing. It&#39;s really annoying.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;I know.&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;Don&#39;t stop.&lt;&lt;/lilsis&gt;&gt;
+
+&lt;em&gt;Love increased greatly.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $lilsisLove += 8&gt;&gt;
+&lt;&lt;set $lilsisCorruption += 3&gt;&gt;
+&lt;&lt;set $energy -= 15&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave-&gt;lilsistalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1080" name="ntLilsisSecret3" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;player&gt;&gt;It&#39;s fine. Everything&#39;s fine. It&#39;s not your fault.&lt;&lt;/player&gt;&gt;
+She nods. She wants to believe it. Then her face closes over like a door.
+&lt;&lt;lilsis&gt;&gt;Yeah. Sure.&lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;player&gt;&gt;Lily—&lt;&lt;/player&gt;&gt;
+&lt;&lt;lilsis&gt;&gt;It&#39;s fine. Really. I shouldn&#39;t have said anything.&lt;&lt;/lilsis&gt;&gt;
+She&#39;s fine for the rest of the conversation, in the way that means nothing at all, and you leave feeling like you dropped something and didn&#39;t hear it break.
+
+&lt;em&gt;She&#39;ll think twice before telling you anything again.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $lilsisLove -= 2&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave-&gt;lilsistalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1081" name="ntMomConfession" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;mom&gt;&gt;Sit with me. There&#39;s something I want to say before they come back.&lt;&lt;/mom&gt;&gt;
+You sit on the end of her bed. She&#39;s got her hands folded in her lap like she&#39;s at a funeral.
+&lt;&lt;mom&gt;&gt;I used to think that as long as I kept the house, kept you fed, kept everyone alive, I could call myself a mother. Now I let them use me and you, and I call it survival, and it works.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;Mom, you&#39;re not responsible for what they do.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;I know. That&#39;s the worst part. If it was my fault I could fix it.&lt;&lt;/mom&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;mom&gt;&gt;And now you. My son in a body I don&#39;t recognise, kneeling in the hallway for men who don&#39;t know your name.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt;Mom.&lt;&lt;/player&gt;&gt;
+&lt;&lt;mom&gt;&gt;I&#39;m not angry. I want you to understand that. I would have taken it for you if they&#39;d let me. They wouldn&#39;t.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;mom&gt;&gt;So I&#39;ll do the only thing left. I&#39;ll be the one person in this house who still says your name and means it.&lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+She takes your face in her hands, and she says your name, slowly, twice.
+&lt;&lt;mom&gt;&gt;There. Whatever they call you out there, that&#39;s who you are in here.&lt;&lt;/mom&gt;&gt;
+
+&lt;em&gt;Love increased greatly. Something in you steadies.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $momLove += 8&gt;&gt;
+&lt;&lt;set $playerCorruption -= 4&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave-&gt;momtalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1082" name="ntCasandraLeverage" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/others/cassandra/talk.webp&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;cassandra&gt;&gt;Close the door and sit where I can see you.&lt;&lt;/cassandra&gt;&gt;
+You do. She&#39;s got the ledgers open and a glass at her elbow and she doesn&#39;t apologise for the mess.
+&lt;&lt;cassandra&gt;&gt;Tray wants to take your sister into the basement. I&#39;m the only reason he hasn&#39;t. I&#39;m telling you that so you understand what you&#39;re buying when you are pleasant to me.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;player&gt;&gt;What do you want?&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;Nothing yet. Understanding first. People die because they don&#39;t understand the deal they&#39;re in.&lt;&lt;/cassandra&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+She looks you over the way she&#39;d look over a document.
+&lt;&lt;cassandra&gt;&gt;He&#39;ll put you in front of people. Not for pleasure, for policy. A man on his knees is easy to obey, and a boy on his knees is easier. You know that already, don&#39;t you.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;player&gt;&gt;Yes.&lt;&lt;/player&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;Then when it happens, don&#39;t perform for them. Perform for me. Keep your spine and your eyes up while you do whatever they ask, and they will lose interest in a week. Pride makes their fun better. Nothingness bores them.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;You&#39;re the one thing in this house he hasn&#39;t got a policy for. He can&#39;t work out if you&#39;re furniture or a weapon. That&#39;s worth more than a gun.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;cassandra&gt;&gt;So stop acting like a beaten dog and start acting like a man with a plan he doesn&#39;t talk about.&lt;&lt;/cassandra&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+She slides a folded note across to you.
+&lt;&lt;cassandra&gt;&gt;Times when the hallway&#39;s clear. Use them. If you get caught, I never wrote that.&lt;&lt;/cassandra&gt;&gt;
+
+&lt;em&gt;Cassandra is playing a longer game than you are.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $cassandraCorruption += 5&gt;&gt;
+&lt;&lt;set $energy -= 10&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave-&gt;cassandratalkmenu]]
+</tw-passagedata>
+<tw-passagedata pid="1083" name="ntChoreWager" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallwaychaos.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;gangmember&gt;&gt; Hey. Kitchen. Now.&lt;&lt;/gangmember&gt;&gt;
+
+They&#39;ve got a table cleared and a bottle between them, and they&#39;ve clearly been waiting for something to be amused by.
+
+&lt;&lt;gangmember&gt;&gt; We&#39;re playing a game. You do what the loser says. Guess what. You&#39;re the losing player.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Take your shirt off and kneel. Then we&#39;re going to ask you questions and you answer honestly, and if we don&#39;t like the answer, you get used by whoever&#39;s sitting nearest.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;&lt;link &quot;Play along&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntChoreWager2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Refuse&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntChoreWagerNo&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1084" name="ntChoreWager2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/kitchen.png&quot; style=&quot;max-width:60%;&quot;&gt;
+The first question is easy. The second one isn&#39;t.
+&lt;&lt;gangmember&gt;&gt; When your sister&#39;s door is shut at night. What do you think about?&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; I think about getting out.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Wrong answer.&lt;&lt;/gangmember&gt;&gt;
+
+You&#39;re pulled over the table before you can say anything else, and the man nearest takes his turn while the rest make comments about your posture, your weight, the noise you make when you&#39;re not expecting it.
+
+&lt;video src=&quot;img/others/gang/fuck9.webm&quot; autoplay muted loop style=&quot;max-width:70%;&quot;&gt;&lt;/video&gt;
+
+The game goes on for three more questions. You get two of them right.
+&lt;&lt;gangmember&gt;&gt; Look at that. You&#39;re getting better at this than the cards.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;player&gt;&gt; Can I ask something?&lt;br&gt;&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; No.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;em&gt;Corruption increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 9&gt;&gt;
+&lt;&lt;set $gangdom += 4&gt;&gt;
+&lt;&lt;set $ntFame += 1&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Get dressed-&gt;Kitchen]]
+</tw-passagedata>
+<tw-passagedata pid="1085" name="ntChoreWagerNo" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/kitchen.png&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;player&gt;&gt; No. I&#39;m not playing.&lt;&lt;/player&gt;&gt;
+The silence is worse than a slap. Then one of them laughs, and it&#39;s not a kind laugh.
+&lt;&lt;gangmember&gt;&gt; Fine. Then you can stand in the corner and watch while we find someone who will.&lt;&lt;/gangmember&gt;&gt;
+They call for your sister&#39;s name and your stomach drops, and you&#39;re already talking before they finish the sentence.
+&lt;&lt;player&gt;&gt; Wait. Wait. I&#39;ll play.&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; There he is. Sit down.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;em&gt;You gave up something for her. She doesn&#39;t know.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 4&gt;&gt;
+&lt;&lt;set $lilsisLove += 2&gt;&gt;
+&lt;&lt;set $energy -= 15&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Sit down-&gt;ntChoreWager2]]
+</tw-passagedata>
+<tw-passagedata pid="1086" name="ntOutdoorShame" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/badhood.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;gangmember&gt;&gt; We&#39;re going for a walk. You&#39;re coming. In front.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; In front?&lt;br&gt;&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; In front, and lightly dressed. The street should know what we&#39;ve got in the house.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;&lt;link &quot;Go out like that&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntOutdoorShame2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+[[Refuse and take the beating-&gt;ntOutdoorShameNo]]
+</tw-passagedata>
+<tw-passagedata pid="1087" name="ntOutdoorShame2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/outside.png&quot; style=&quot;max-width:80%;&quot;&gt;
+You walk down the middle of the street with a torn shirt and nothing else, and the neighbours come to their windows, and by the end of the block you have stopped trying to cover yourself.
+
+&lt;video src=&quot;img/others/travel/travelEastside2.gif&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+
+&lt;&lt;gangmember&gt;&gt; Look at them looking. You&#39;re famous now.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Turn around. Slowly. Let them see the back too.&lt;&lt;/gangmember&gt;&gt;
+You turn. Somebody upstairs wolf-whistles, and you hate how much of you wants to know which window.
+
+&lt;em&gt;You are known in the street now. Corruption increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 12&gt;&gt;
+&lt;&lt;set $gangdom += 5&gt;&gt;
+&lt;&lt;set $ntFame += 3&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Get back inside-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1088" name="ntOutdoorShameNo" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/badhood.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;player&gt;&gt; No.&lt;br&gt;&lt;&lt;/player&gt;&gt;
+You get the beating. It&#39;s efficient and it leaves the parts of you that show.
+Then they take you out anyway, because it was never a request, and the beating has made you slow enough to be led.
+
+&lt;video src=&quot;img/others/travel/travelEastside2.gif&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+
+&lt;em&gt;Corruption increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 8&gt;&gt;
+&lt;&lt;set $gangdom += 3&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Get back inside-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1089" name="ntUseInFront" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/masterbedroom.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;gangmember&gt;&gt; Come in here. Both of you. No, one at a time. Her first.&lt;&lt;/gangmember&gt;&gt;
+
+They make you stand by the wall while they use your sister, and they make you answer questions while it happens, ordinary questions, where the salt is kept, whether the boiler works.
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; And you. Get over here and make yourself useful while you watch.&lt;br&gt;&lt;&lt;/gangmember&gt;&gt;
+They put you on your knees beside her and keep you there, and the two of you stay in the same room and don&#39;t look at each other, and that is the closest thing to honesty your family has managed in weeks.
+&lt;video src=&quot;img/player/ts/tslost6.gif&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; And you. On your knees in the corner. Not to do anything. Just to be there.&lt;br&gt;&lt;&lt;/gangmember&gt;&gt;
+You kneel in the corner of your mother&#39;s bedroom while your sister is used on the bed, and nobody touches you, and it goes on for an hour, and it is by far the worst thing that has happened to you here.
+&lt;img src=&quot;img/ai/masterbedroom.png&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;em&gt;Corruption increased greatly.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 12&gt;&gt;
+&lt;&lt;set $bigsisGangcorr += 3&gt;&gt;
+&lt;&lt;set $momGangcorr += 3&gt;&gt;
+&lt;&lt;set $gangdom += 4&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Leave the room-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1090" name="ntGangHqShow" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/ganghqboss.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;cody&gt;&gt; Boss wants a demonstration. You&#39;re the demonstration.&lt;&lt;/cody&gt;&gt;
+
+They take you out into the main hall of the HQ where a dozen men are standing around drinking and talking, and they put you in the middle of the floor.
+
+&lt;&lt;cody&gt;&gt; Show them what a broken man looks like. Take your time. They&#39;ve got all day.&lt;&lt;/cody&gt;&gt;
+
+&lt;&lt;link &quot;Do it&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntGangHqShow2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Refuse in front of all of them&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntGangHqShowNo&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1091" name="ntGangHqShow2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/ganghqjail2.png&quot; style=&quot;max-width:80%;&quot;&gt;
+You do it. In front of all of them, without anyone laying a hand on you, because the alternative is worse and you&#39;ve learned that arithmetic by heart.
+
+&lt;&lt;if $ts&gt;&gt;
+You kneel and you say the words they want and you let them use you one after another in the middle of the floor, and a few of them don&#39;t even bother, they just watch, and that&#39;s worse.
+
+&lt;video src=&quot;img/player/ts/tsgangbang2.gif&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+
+&lt;&lt;gangmember&gt;&gt; Look at her. Didn&#39;t even have to be asked twice.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;cody&gt;&gt; That&#39;s not fear. That&#39;s training.&lt;&lt;/cody&gt;&gt;
+&lt;&lt;else&gt;&gt;
+You strip and kneel and put your hands behind your back and let a room full of men look at you, and then you do what they ask, and the only sound is their talking and the hum of the generator.
+
+&lt;img src=&quot;img/ai/ganghqboss.png&quot; style=&quot;max-width:60%;&quot;&gt;
+
+&lt;&lt;cody&gt;&gt; Good. Nobody touch him. He did it himself. That&#39;s the point.&lt;&lt;/cody&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;em&gt;Gang dominance increased. You are part of the HQ&#39;s furniture now.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $playerCorruption += 15&gt;&gt;
+&lt;&lt;set $gangdom += 10&gt;&gt;
+&lt;&lt;set $ntFame += 4&gt;&gt;
+&lt;&lt;set $energy -= 30&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Get dressed and leave-&gt;ganghq]]
+</tw-passagedata>
+<tw-passagedata pid="1092" name="ntGangHqShowNo" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/ganghqboss.png&quot; style=&quot;max-width:80%;&quot;&gt;
+&lt;&lt;player&gt;&gt; No. Not in front of all of them.&lt;br&gt;&lt;&lt;/player&gt;&gt;
+&lt;&lt;cody&gt;&gt; That&#39;s what they all say.&lt;&lt;/cody&gt;&gt;
+
+He doesn&#39;t shout. He just nods at two of them, and they take your arms and hold you up while the rest of the room takes their time finding out how long it takes before you say please.
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;set $playerCorruption += 12&gt;&gt;
+&lt;video src=&quot;img/player/ts/gangcum.webm&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;set $playerCorruption += 12&gt;&gt;
+&lt;img src=&quot;img/others/gang/fuck7.webm&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;cody&gt;&gt; Now ask to do it properly. In front of everyone.&lt;br&gt;&lt;&lt;/cody&gt;&gt;
+&lt;&lt;player&gt;&gt; ...Please. Let me do it in front of everyone.&lt;br&gt;&lt;&lt;/player&gt;&gt;
+&lt;&lt;cody&gt;&gt; There. See? Nobody has to be broken. They just have to be asked nicely.&lt;&lt;/cody&gt;&gt;
+
+&lt;em&gt;Gang dominance increased greatly.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $gangdom += 15&gt;&gt;
+&lt;&lt;set $ntFame += 3&gt;&gt;
+&lt;&lt;set $energy -= 30&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Get up and leave-&gt;ganghq]]
+</tw-passagedata>
+<tw-passagedata pid="1093" name="ntRentCollector" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/hallway.png&quot; style=&quot;max-width:80%;&quot;&gt;
+There&#39;s a knock, and then a man&#39;s voice through the door saying your name in a friendly way that means nothing good.
+&lt;&lt;gangmember&gt;&gt; Rent&#39;s short this week. Boss isn&#39;t angry. Boss is bored. Guess what he does when he&#39;s bored.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;&lt;link &quot;Open the door and ask what he wants&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntRentCollector2&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+[[Keep quiet and hope he leaves-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1094" name="ntRentCollector2" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/gangmember.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;gangmember&gt;&gt; Here&#39;s the arrangement. You come down to the house tonight and do a shift. Not the bar. The house.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;player&gt;&gt; Doing what?&lt;br&gt;&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; Whatever you&#39;re told. That&#39;s the whole job description.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; And wear something that shows your legs. The men like to see what they&#39;re paying for.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; And don&#39;t bother dressing like you&#39;re a guest. You&#39;re not a guest.&lt;&lt;/gangmember&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Agree&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntRentCollector3&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Refuse&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntRentCollectorNo&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1095" name="ntRentCollector3" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/ganghqjail2.png&quot; style=&quot;max-width:80%;&quot;&gt;
+You turn up. They put you in a room with a chair and a low light and use you for the evening while men come in and out and talk about things that have nothing to do with you.
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;video src=&quot;img/player/ts/tsbjcum.webm&quot; autoplay muted loop style=&quot;max-width:60%;&quot;&gt;&lt;/video&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/others/gang/cumface.webp&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+At the end of it a man counts out notes onto the table in front of you like he&#39;s paying a tradesman.
+&lt;&lt;gangmember&gt;&gt; That&#39;s the week. Go home and be a brother for a day. It&#39;s good for you.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;em&gt;Rent covered. Corruption increased.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $money += 150&gt;&gt;
+&lt;&lt;set $playerCorruption += 10&gt;&gt;
+&lt;&lt;set $gangdom += 3&gt;&gt;
+&lt;&lt;set $rentFail = false&gt;&gt;
+&lt;&lt;set $rentpaid = true&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;advanceHour&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Pocket the money-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1096" name="ntRentCollectorNo" tags="" position="100,100" size="100,100">
+&lt;img src=&quot;img/ai/gangmember.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;&lt;player&gt;&gt; No. Find another way to take it.&lt;br&gt;&lt;&lt;/player&gt;&gt;
+&lt;&lt;gangmember&gt;&gt; There is no other way. There&#39;s your family, and there&#39;s the basement, and there&#39;s you being nice in a room for an evening.&lt;&lt;/gangmember&gt;&gt;
+He waits. He&#39;s not even impatient.
+&lt;&lt;gangmember&gt;&gt; Four days. Then the boss decides for you. He&#39;s a good decision maker. Ask the last man.&lt;&lt;/gangmember&gt;&gt;
+
+&lt;em&gt;You bought yourself four days.&lt;/em&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $rentFail = true&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+[[Close the door-&gt;hallway]]
+</tw-passagedata>
+<tw-passagedata pid="1097" name="ntWidTalk" tags="widget" position="100,100" size="100,100">&lt;&lt;widget &quot;ntReturn&quot;&gt;&gt;
+&lt;&lt;switch _args[0]&gt;&gt;
+&lt;&lt;case &quot;lilsis&quot;&gt;&gt;[[Leave-&gt;lilsistalkmenu]]
+&lt;&lt;case &quot;bigsis&quot;&gt;&gt;[[Leave-&gt;bigsistalkmenu]]
+&lt;&lt;case &quot;mom&quot;&gt;&gt;[[Leave-&gt;momtalkmenu]]
+&lt;&lt;case &quot;gf&quot;&gt;&gt;[[Leave-&gt;gftalkmenu]]
+&lt;&lt;case &quot;evelyn&quot;&gt;&gt;[[Back-&gt;evelyntalkmenu]]
+&lt;&lt;case &quot;liam&quot;&gt;&gt;[[Back-&gt;liam]]
+&lt;&lt;case &quot;helen&quot;&gt;&gt;[[Back-&gt;gnhallway]]
+&lt;&lt;case &quot;clara&quot;&gt;&gt;[[Leave-&gt;claratalkmenu]]
+&lt;&lt;case &quot;nicole&quot;&gt;&gt;[[Leave-&gt;nicoletalkmenu]]
+&lt;&lt;case &quot;cassandra&quot;&gt;&gt;[[Leave-&gt;cassandratalkmenu]]
+&lt;&lt;default&gt;&gt;[[Back-&gt;hallway]]
+&lt;&lt;/switch&gt;&gt;
+&lt;&lt;/widget&gt;&gt;
+
+&lt;&lt;widget &quot;ntTalkButton&quot;&gt;&gt;
+&lt;&lt;link &quot;Keep talking&quot;&gt;&gt;
+  &lt;&lt;switch _args[0]&gt;&gt;
+  &lt;&lt;case &quot;lilsis&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkLilsis&quot;&gt;&gt;
+  &lt;&lt;case &quot;bigsis&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkBigsis&quot;&gt;&gt;
+  &lt;&lt;case &quot;mom&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkMom&quot;&gt;&gt;
+  &lt;&lt;case &quot;gf&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkGf&quot;&gt;&gt;
+  &lt;&lt;case &quot;evelyn&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkEvelyn&quot;&gt;&gt;
+  &lt;&lt;case &quot;liam&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkLiam&quot;&gt;&gt;
+  &lt;&lt;case &quot;helen&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkHelen&quot;&gt;&gt;
+  &lt;&lt;case &quot;clara&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkClara&quot;&gt;&gt;
+  &lt;&lt;case &quot;nicole&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkNicole&quot;&gt;&gt;
+  &lt;&lt;case &quot;cassandra&quot;&gt;&gt;&lt;&lt;goto &quot;ntTalkCassandra&quot;&gt;&gt;
+  &lt;&lt;default&gt;&gt;&lt;&lt;goto &quot;hallway&quot;&gt;&gt;
+  &lt;&lt;/switch&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/widget&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1098" name="ntWidTs" tags="widget" position="100,100" size="100,100">&lt;&lt;widget &quot;ntTsOfferButton&quot;&gt;&gt;
+&lt;&lt;if $ts and $chaos&gt;&gt;
+  &lt;&lt;if $playerCorruption &gt;= 40&gt;&gt;
+    &lt;&lt;link &#39;&lt;span style=&quot;color:#ff69b4;&quot;&gt;Offer yourself&lt;/span&gt;&#39;&gt;&gt;
+      &lt;&lt;goto &quot;ntTsOfferMenu&quot;&gt;&gt;
+    &lt;&lt;/link&gt;&gt;
+  &lt;&lt;else&gt;&gt;
+    &lt;span style=&quot;color:#ff69b4;&quot;&gt;Offer yourself&lt;/span&gt; &lt;em&gt;(you&#39;re not desperate enough yet)&lt;/em&gt;
+  &lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/widget&gt;&gt;
+
+&lt;&lt;widget &quot;ntTsHallwayBadge&quot;&gt;&gt;
+&lt;&lt;if $ts and $chaos&gt;&gt;
+&lt;div class=&quot;nt-badge&quot;&gt;Submissive &amp;middot; the house knows your name (fame &lt;&lt;print $ntFame&gt;&gt;)&lt;/div&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/widget&gt;&gt;
+
+&lt;&lt;widget &quot;ntSubStatusCard&quot;&gt;&gt;
+&lt;&lt;if $chaos&gt;&gt;
+&lt;div style=&quot;border:1px solid #444;border-left:4px solid #7a4b6b;background:#151515;padding:0.6em;margin:0.6em 0;border-radius:6px;&quot;&gt;
+&lt;b&gt;Household standing&lt;/b&gt;&lt;br&gt;
+Gang dominance: &lt;&lt;print $gangdom&gt;&gt;&lt;br&gt;
+Your corruption: &lt;&lt;print $playerCorruption&gt;&gt;&lt;br&gt;
+&lt;&lt;if $ts and $ntFame &gt; 0&gt;&gt;Known as: &lt;em&gt;the one who kneels&lt;/em&gt; (fame &lt;&lt;print $ntFame&gt;&gt;)&lt;br&gt;&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/widget&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1099" name="ntWidEvents" tags="widget" position="100,100" size="100,100">&lt;&lt;widget &quot;ntEventCheck&quot;&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;set _ok to true&gt;&gt;
+&lt;&lt;if $eventLock&gt;&gt;&lt;&lt;set _ok to false&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ntEventCd &gt; 0&gt;&gt;&lt;&lt;set $ntEventCd -= 1&gt;&gt;&lt;&lt;set _ok to false&gt;&gt;&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if _ok and $chaos and $gangdom &gt;= 25 and random(1,100) &gt; 86&gt;&gt;
+  &lt;&lt;set $ntEventCd to 2&gt;&gt;
+  &lt;&lt;goto &quot;ntHallwayAmbush&quot;&gt;&gt;
+&lt;&lt;elseif _ok and $ts and $chaos and $playerCorruption &gt;= 50 and random(1,100) &gt; 88&gt;&gt;
+  &lt;&lt;set $ntEventCd to 2&gt;&gt;
+  &lt;&lt;goto &quot;ntTsGroupUse&quot;&gt;&gt;
+&lt;&lt;elseif _ok and $chaos and $gangdom &gt;= 45 and random(1,100) &gt; 92&gt;&gt;
+  &lt;&lt;set $ntEventCd to 2&gt;&gt;
+  &lt;&lt;goto &quot;ntOutdoorShame&quot;&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;&lt;/widget&gt;&gt;
+
+&lt;&lt;widget &quot;ntNightCheck&quot;&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;if $ntSleepDreamCd &gt; 0&gt;&gt;&lt;&lt;set $ntSleepDreamCd -= 1&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ntEventCd &gt; 0&gt;&gt;&lt;&lt;set $ntEventCd -= 1&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ntAriaClaims &gt; 3&gt;&gt;&lt;&lt;set $ntAriaClaims to 3&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;&lt;/widget&gt;&gt;
+
+&lt;&lt;widget &quot;ntDreamCheck&quot;&gt;&gt;
+&lt;&lt;silently&gt;&gt;
+&lt;&lt;if $ntDreams is 0 and $playerCorruption &gt;= 25 and $chaos and $ntSleepDreamCd &lt; 1&gt;&gt;
+  &lt;&lt;set $ntSleepDreamCd to 4&gt;&gt;
+  &lt;&lt;goto &quot;ntSleepDream&quot;&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/silently&gt;&gt;
+&lt;&lt;/widget&gt;&gt;
+</tw-passagedata>
+<tw-passagedata pid="1100" name="ntSubMenu" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/ai/mcroom.png&quot; style=&quot;max-width:60%;&quot;&gt;
+&lt;b&gt;How do you want to be useful?&lt;/b&gt;
+
+&lt;&lt;if not $chaos&gt;&gt;
+&lt;em&gt;The gang isn&#39;t living in your house yet. Nothing here will work until they are.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $chaos&gt;&gt;
+&lt;&lt;link &quot;Wait in the hallway to be picked&quot;&gt;&gt;
+&lt;&lt;if $playerCorruption &gt;= 30&gt;&gt;&lt;&lt;goto &quot;ntTsOfferMenu&quot;&gt;&gt;&lt;&lt;else&gt;&gt;You aren&#39;t that far gone yet.&lt;&lt;/if&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Go and watch the living room&quot;&gt;&gt;
+&lt;&lt;goto &quot;Livingroom&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if $gangdom &gt;= 30&gt;&gt;
+&lt;&lt;link &quot;Answer the door when they come for the rent&quot;&gt;&gt;
+&lt;&lt;goto &quot;ntRentCollector&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;hr&gt;
+&lt;b&gt;What&#39;s left of you&lt;/b&gt;&lt;br&gt;
+Corruption kept: &lt;&lt;print $playerCorruption&gt;&gt; / 100
+&lt;&lt;if $ntAriaClaims &gt; 0&gt;&gt;
+&lt;br&gt;&lt;em&gt;Aria has claimed something of you.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $vanessaKnows &gt; 0&gt;&gt;
+&lt;br&gt;&lt;em&gt;Vanessa knows. Vanessa collects.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts and $ntFame &gt; 0&gt;&gt;
+&lt;br&gt;&lt;em&gt;The house knows your name now. It says it in a certain way.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Keep it private-&gt;Your room]]
+</tw-passagedata>
+<tw-passagedata pid="1101" name="ntNewContent" tags="" position="100,100" size="100,100">&lt;h2&gt;City of Cinders &amp;mdash; Extended Edition&lt;/h2&gt;
+&lt;em&gt;Content added on top of the original game. Nothing in the base game has been redesigned, only deepened.&lt;/em&gt;
+
+&lt;h3&gt;1. Conversations&lt;/h3&gt;
+Every character with a &quot;Talk&quot; option now has a much larger pool of conversations. Where the original had one repeated scene per character, there are now five per character, drawn at random, so a talk rarely repeats.
+&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Lily&lt;/b&gt; &amp;mdash; memories, the fear of going numb, and a confession about what the gang made her do.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Kendra&lt;/b&gt; &amp;mdash; the ex-boyfriend, posture, the arrangement with Tray, and a scene where she is asked to spend you.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Ava&lt;/b&gt; &amp;mdash; the stew she made when she was pretending to be happy, your father, and the promise she wants from you.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Aria&lt;/b&gt; &amp;mdash; the future, her family falling apart, and later a scene where she decides to take charge of you.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Liam&lt;/b&gt; &amp;mdash; the pool hall, the pills, and the confession about staying present.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Helen&lt;/b&gt; &amp;mdash; the office, Paul going quiet, and the fact that you keep knocking.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Clara&lt;/b&gt; &amp;mdash; the garden drawings, the tally of things that happened, and Jack.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Nicole&lt;/b&gt; &amp;mdash; gymnastics, Tray&#39;s logic, and a warning against being careful around her.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Cassandra&lt;/b&gt; &amp;mdash; the law, leverage, and her own long game with the gang.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Evelyn&lt;/b&gt; &amp;mdash; the lab, the ethics of the pills, and being examined.&lt;/li&gt;
+&lt;/ul&gt;
+Talks cost energy and time, exactly like the originals.
+
+&lt;h3&gt;2. Being the passive one&lt;/h3&gt;
+The original game already let you be taken when you lost a fight or when the pills changed you. Now there is a whole system around it:
+&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Offer yourself&lt;/b&gt; in the hallway (appears in TS mode once your corruption is high enough).&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Kneel and ask&lt;/b&gt;, &lt;b&gt;beg&lt;/b&gt;, or &lt;b&gt;submit in front of a door&lt;/b&gt; so your sisters can hear.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Be used by a group&lt;/b&gt; in the living room.&lt;/li&gt;
+&lt;li&gt;Kneel for &lt;b&gt;Tray&lt;/b&gt; as furniture, and be shown off in the HQ hall.&lt;/li&gt;
+&lt;li&gt;Take the brothel&#39;s &lt;b&gt;passive job&lt;/b&gt; for money from the Snowbunny desk.&lt;/li&gt;
+&lt;li&gt;Be paraded through the street in front of the neighbours.&lt;/li&gt;
+&lt;li&gt;Pay the rent with a shift of your own body instead of money.&lt;/li&gt;
+&lt;li&gt;Kneel in the hallway for the guards in jail.&lt;/li&gt;
+&lt;/ul&gt;
+None of it raises love. It raises &lt;b&gt;corruption&lt;/b&gt;, and the house treats you differently afterwards: events get bolder, the men start talking about you, and some characters notice.
+
+&lt;h3&gt;3. New events&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Ambushed in the hallway &amp;mdash; with a fight you can actually win.&lt;/li&gt;
+&lt;li&gt;Cornered in the kitchen over a card game.&lt;/li&gt;
+&lt;li&gt;Paraded through the street.&lt;/li&gt;
+&lt;li&gt;Used in front of your family in the master bedroom.&lt;/li&gt;
+&lt;li&gt;Demonstrated in the HQ hall.&lt;/li&gt;
+&lt;li&gt;A dream that follows you into the day.&lt;/li&gt;
+&lt;li&gt;Kendra ordering you to submit in front of the men in the living room.&lt;/li&gt;
+&lt;li&gt;Helen asking you to be the one person who doesn&#39;t look away.&lt;/li&gt;
+&lt;li&gt;Vanessa finding out, and charging for her silence.&lt;/li&gt;
+&lt;li&gt;Evelyn&#39;s clinical offer of a small, private help.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;4. What has not been touched&lt;/h3&gt;
+No image, video or audio path has been renamed, moved or removed &amp;mdash; every new scene uses media that was already in the game. No original scene has been rewritten. The idea of the original &amp;mdash; a house slowly taken over, a family slowly worn down, and a man slowly learning what he will do to keep them alive &amp;mdash; is unchanged, only extended.
+&lt;br&gt;&lt;br&gt;
+[[Back-&gt;Start]]
+</tw-passagedata>
+<!-- removed -->nst you, still wet.
 
 &lt;video autoplay muted loop style=&quot;max-width:70%;&quot;&gt;
 	&lt;source src=&quot;img/ava/subevent2.webm&quot; type=&quot;video/webm&quot;&gt;
