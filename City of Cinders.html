@@ -1564,6 +1564,29 @@ Go to [[hallway]]
        You pull down the blanket and expose her big boobs
 &lt;img src=&quot;img/ava/grope1.gif&quot; alt=&quot;Scene image&quot;&gt;
 &lt;&lt;/linkreplace&gt;&gt;\
+    &lt;&lt;elseif $momGangcorr &gt;= 70 and random(1,100) &gt; 65&gt;&gt;
+        You quietly open the door and catch $namemom on her bed, breathing heavily and touching herself.
+        &lt;img src=&quot;img/ava/subevent1.gif&quot; style=&quot;max-width:80%;&quot;&gt;
+        &lt;&lt;if $momGangcorr &gt;= 85&gt;&gt;
+        &lt;&lt;mom&gt;&gt; Mmm... I keep thinking about those strong gang guys... the way they grab me... &lt;&lt;/mom&gt;&gt;
+        She notices you but doesn't even try to hide it, just bites her lip with a guilty smile.
+        &lt;&lt;else&gt;&gt;
+        &lt;&lt;mom&gt;&gt; $player?! I... I was just... relaxing... it&#39;s nothing... &lt;&lt;/mom&gt;&gt;
+        She blushes hard, but her thighs are still trembling.
+        &lt;&lt;/if&gt;&gt;
+        [[Talk-&gt;momtalkmenu]] | [[Sit with her-&gt;momroomGangTalk]] | [[Leave quietly-&gt;hallway]]
+    &lt;&lt;elseif $momGangcorr &gt;= 40 and random(1,100) &gt; 75&gt;&gt;
+        You find $namemom sitting on the bed in revealing clothes, scrolling through her phone with a strange little smile.
+        &lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+            &lt;source src=&quot;img/ava/message.webm&quot; type=&quot;video/webm&quot;&gt;
+        &lt;/video&gt;
+        &lt;&lt;if $momGangcorr &gt;= 55&gt;&gt;
+        &lt;&lt;mom&gt;&gt; Oh, $player... don&#39;t mind me. Someone just sent me a... message. &lt;&lt;/mom&gt;&gt;
+        She locks the phone quickly, but her cheeks are flushed.
+        &lt;&lt;else&gt;&gt;
+        &lt;&lt;mom&gt;&gt; Oh! $player. I was just... bored. This place makes your head weird. &lt;&lt;/mom&gt;&gt;
+        &lt;&lt;/if&gt;&gt;
+        [[Talk-&gt;momtalkmenu]] | [[Leave-&gt;hallway]]
     &lt;&lt;elseif random(1,100) &gt; 80&gt;&gt;
         $namemom is changing!
         &lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
@@ -1827,6 +1850,17 @@ Go to [[hallway]]
 &lt;&lt;set $debtMomTaken to false&gt;&gt;
 &lt;&lt;set $debtBigsisTaken to false&gt;&gt;
 &lt;&lt;set $debtLilsisTaken to false&gt;&gt;
+&lt;&lt;set $mcAssSkill = 0&gt;&gt;
+&lt;&lt;set $mcBlowjobSkill = 0&gt;&gt;
+&lt;&lt;set $momBrothelWork = false&gt;&gt;
+&lt;&lt;set $helenBrothelWork = false&gt;&gt;
+&lt;&lt;set $sentMomBrothel = false&gt;&gt;
+&lt;&lt;set $sentHelenBrothel = false&gt;&gt;
+&lt;&lt;set $mcSabotageMom = 0&gt;&gt;
+&lt;&lt;set $mcSabotageBigsis = 0&gt;&gt;
+&lt;&lt;set $mcSabotageLilsis = 0&gt;&gt;
+&lt;&lt;set $mcSabotageGf = 0&gt;&gt;
+&lt;&lt;set $mcAdvertisedFamily = 0&gt;&gt;
 &lt;&lt;set $fightLostSleep = false&gt;&gt;
 &lt;&lt;set $showeredToday = false&gt;&gt;
 
@@ -4607,6 +4641,12 @@ You look at the collection for something you like.
 &lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Advertise your girls to the gang&quot;&gt;&gt;
+	&lt;&lt;goto &quot;ghqAdvertise&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
 [[Go back-&gt;ganghq]]</tw-passagedata><tw-passagedata pid="110" name="barhangout" tags="" position="3875,650" size="100,100">&lt;img src=&quot;img/ai/insidebar.png&quot; style=&quot;max-width:80%;&quot;&gt;
 
 You move through the bar, making small talk where you can, but the atmosphere feels off. You stand out and you know it.
@@ -5397,6 +5437,13 @@ A fine lady behind the counter looks at you.
 
 
 [[Buy services-&gt;brothelbuy]]
+
+&lt;&lt;if $momBrothelWork&gt;&gt;
+&lt;&lt;link &quot;Check on $namemom (brothel work)&quot;&gt;&gt;&lt;&lt;goto &quot;momBrothelShift&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $helenBrothelWork&gt;&gt;
+&lt;&lt;link &quot;Check on Helen (brothel work)&quot;&gt;&gt;&lt;&lt;goto &quot;helenBrothelShift&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 &lt;&lt;if $lilsiskidnapped&gt;&gt;\
 &lt;&lt;linkreplace &quot;$namelilsis is here&quot;&gt;&gt;
@@ -8440,6 +8487,17 @@ You don’t have enough energy for that right now (need at least 15).
         (Not corrupted enough)
     &lt;&lt;/if&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;linkreplace &quot;Sneaky actions...&quot;&gt;&gt;
+&lt;&lt;goto &quot;helenSabotage&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 70 and $helenCorruption &gt;= 60 and not $helenBrothelWork&gt;&gt;
+&lt;&lt;linkreplace &quot;Convince her to work at the brothel&quot;&gt;&gt;
+&lt;&lt;goto &quot;helenBrothelSend&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 &lt;&lt;back&gt;&gt;</tw-passagedata><tw-passagedata pid="257" name="helenhandjob" tags="" position="1850,3000" size="100,100">&lt;&lt;if $energy&gt;=15&gt;&gt;
 &lt;video src=&quot;img/others/gn/kiannahandjob.webm&quot; autoplay muted loop style=&quot;max-width:80%;&quot;&gt;&lt;/video&gt;
@@ -11847,6 +11905,17 @@ You see a gangmember groping $namemom!
 &lt;em&gt;$namemom corruption towards the gang increased.&lt;/em&gt;
 [[Watch in silence-&gt;momKitchenWatchNtr]]
 [[Intervene-&gt;momgangfight1]]
+	&lt;&lt;elseif $momLocation is &quot;Kitchen&quot; and $momGangcorr &gt;= 65 and random(1,100) &gt; 75&gt;&gt;
+	You walk into the kitchen and freeze. $namemom is barely dressed, moving slowly like she wants to be watched.
+	&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+		&lt;source src=&quot;img/ava/kitchen.webm&quot; type=&quot;video/webm&quot;&gt;
+	&lt;/video&gt;
+	&lt;&lt;if $momGangcorr &gt;= 80&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Oh, $player... I was just thinking... those gang boys always get so hungry when they come by. Maybe I should give them a reason to be nice to us. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I know, I know... this outfit is too much. I just... feel different lately. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	[[Talk-&gt;momtalkmenu]] | [["Help" her in the kitchen-&gt;momkitchenGangFlirt]] | [[Leave-&gt;Kitchen]]
 	&lt;&lt;elseif $momLocation is &quot;Kitchen&quot; and $momCorruption &gt;90 and random (1,100)&gt;80&gt;&gt;
  You walk into the kitchen and see $namemom is horny playing with her tits out!
   &lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
@@ -11943,6 +12012,18 @@ MOM BATHROOM
 	You open the bathroom door and catch $namemom in the tub. She is touching herself, eyes closed.\
 	&lt;img src=&quot;img/ava/bathroomcatch.gif&quot; style=&quot;max-width:80%;&quot;&gt;
 	She doesn&#39;t notice you at first.
+&lt;&lt;elseif $momLocation is &quot;Bathroom&quot; and $momGangcorr &gt;= 55 and random(1,100) &gt; 75&gt;&gt;\
+	&lt;&lt;set _bathroomBusy = true&gt;&gt;\
+	You open the door and see $namemom in the shower, soaping herself slowly and deliberately.
+	&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+		&lt;source src=&quot;img/ava/shower1.webm&quot; type=&quot;video/webm&quot;&gt;
+	&lt;/video&gt;
+	&lt;&lt;if $momGangcorr &gt;= 75&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Mmm... $player? You can look if you want. A woman likes to feel wanted... and those gang boys make me feel *so* wanted. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; $player? I... I didn't lock the door? Sorry... I guess I wasn't thinking. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	[[Talk through the door-&gt;momtalkmenu]] | [[Leave-&gt;Bathroom]]
 &lt;&lt;elseif $momLocation is &quot;Bathroom&quot;&gt;&gt;\
 	&lt;&lt;set _bathroomBusy = true&gt;&gt;\
 	&lt;&lt;link &quot;$namemom is in the shower. Maybe peek a little&quot;&gt;&gt;\
@@ -12066,6 +12147,17 @@ MOM LIVINGROOM
 	You walk into the livingroom and catch $namemom on the couch. Her legs are spread and she is touching herself.\
 	&lt;img src=&quot;img/ava/livingroomcatch.gif&quot; style=&quot;max-width:80%;&quot;&gt;
 	She notices you and stops, but she doesn&#39;t look that embarrassed.
+&lt;&lt;elseif $momLocation is &quot;Livingroom&quot; and $momGangcorr &gt;= 60 and random(1,100) &gt; 72&gt;&gt;\
+	You walk into the living room and see $namemom stretching in a way that makes it impossible not to stare.
+	&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+		&lt;source src=&quot;img/ava/subflash.webm&quot; type=&quot;video/webm&quot;&gt;
+	&lt;/video&gt;
+	&lt;&lt;if $momGangcorr &gt;= 80&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Oh... $player. I was just feeling... restless. The house gets so lonely when the strong guys aren't around. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Oh! $player. I didn't hear you. I've been feeling strange lately... like my body isn't mine. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	[[Talk-&gt;momtalkmenu]] | [[Sit with her-&gt;momroomGangTalk]] | [[Leave-&gt;hallway]]
 &lt;&lt;elseif $momLocation is &quot;Livingroom&quot;&gt;&gt;\
 		&lt;&lt;if random(1,100) &lt;= 20&gt;&gt;\
 		$namemom is vacuuming the livingroom. Nothing special.\
@@ -16362,6 +16454,12 @@ You are too tired (need at least 10 energy).
 &lt;&lt;goto "lilsistalkreact"&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;linkreplace &quot;Sneaky actions...&quot;&gt;&gt;
+&lt;&lt;goto &quot;lilsisSabotage&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="576" name="lilsistalk1" tags="" position="375,300" size="100,100">&lt;&lt;set _talk to random(1,3)&gt;&gt;
 		&lt;&lt;if _talk is 1&gt;&gt;
 &lt;&lt;player&gt;&gt;Hey Lily, how has your day been?&lt;&lt;/player&gt;&gt;
@@ -16455,6 +16553,12 @@ You are too tired (need at least 10 energy).
 &lt;&lt;goto "bigsistalkreact"&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;linkreplace &quot;Sneaky actions...&quot;&gt;&gt;
+&lt;&lt;goto &quot;bigsisSabotage&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="578" name="momtalkmenu" tags="action" position="1675,1075" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;\
    &lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
 &lt;&lt;elseif $momGangcorr &gt;= 40 and $momGangcorr &lt; 70&gt;&gt;
@@ -16506,6 +16610,18 @@ You are too tired (need at least 10 energy).
 &lt;&lt;goto "momtalkreact"&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;linkreplace &quot;Sneaky actions...&quot;&gt;&gt;
+&lt;&lt;goto &quot;momSabotage&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 70 and $momCorruption &gt;= 60 and $momLove &gt;= 40 and not $momBrothelWork&gt;&gt;
+&lt;&lt;linkreplace &quot;Convince her to work at the brothel&quot;&gt;&gt;
+&lt;&lt;goto &quot;momBrothelSend&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="579" name="lilsisanal" tags="" position="225,800" size="100,100">&lt;&lt;if $energy &gt;= 25&gt;&gt;
 &lt;&lt;set _anal to random(1,3)&gt;&gt;
 
@@ -16844,6 +16960,12 @@ You are too tired (need at least 10 energy).
 &lt;&lt;goto "gftalkreact"&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;linkreplace &quot;Sneaky actions...&quot;&gt;&gt;
+&lt;&lt;goto &quot;gfSabotage&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 [[Leave-&gt;gnhallway]]</tw-passagedata><tw-passagedata pid="589" name="gfchocolate" tags="" position="2600,3175" size="100,100">You pull out the small box of chocolate and offer it to Aria.
 &lt;&lt;player&gt;&gt;I thought you might like this.&lt;&lt;/player&gt;&gt;
 &lt;&lt;gf&gt;&gt;Wait... is that actually chocolate?&lt;&lt;/gf&gt;&gt;
@@ -20611,6 +20733,17 @@ After a while they finish, one after the other, leaving you on the floor messy a
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
 
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 30&gt;&gt;
+ | 
+&lt;&lt;link &quot;Train ass&quot;&gt;&gt;&lt;&lt;goto &quot;mcAssTrain&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+ | 
+&lt;&lt;link &quot;Practice blowjob&quot;&gt;&gt;&lt;&lt;goto &quot;mcBjTrain&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+ | 
+&lt;&lt;link &quot;Use dildo (private)&quot;&gt;&gt;&lt;&lt;goto &quot;mcDildoRoom&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
 &lt;&lt;/nobr&gt;&gt;
@@ -28002,6 +28135,707 @@ He finishes deep inside you and slaps your ass.
 &lt;&lt;/linkreplace&gt;&gt;
 
 [[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100001" name="momroomGangTalk" tags="" position="100,100" size="100,100">You sit beside $namemom on the bed. The air feels heavy and wrong.
+
+&lt;&lt;if $momGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;mom&gt;&gt; I know I shouldn't feel this way... but when the gang looks at me, I feel wanted. Alive. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;elseif $momGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;mom&gt;&gt; I keep having these thoughts... about them. About what they do to me. I hate it. But I don't hate it enough. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; I don't know what's happening to me, $player. This place is messing with my head. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;linkreplace &quot;Tell her it's okay to enjoy it&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Mom... maybe it's not so bad. If it makes you feel good, and it keeps us safer... maybe you should stop fighting it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;mom&gt;&gt; You really think so? ...Maybe you're right. Maybe I deserve to feel good too. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; $player... that's a terrible thing to say... but part of me wants to hear it. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momGangcorr += 3&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namemom gang corruption increased.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;linkreplace &quot;Comfort her&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Hey. Whatever you're feeling, we'll get through it. I'm here. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;set $momLove += 2&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Thank you, sweetie... I needed that. &lt;&lt;/mom&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100002" name="momkitchenGangFlirt" tags="" position="100,100" size="100,100">You step closer, pretending to help with breakfast.
+
+&lt;&lt;mom&gt;&gt; Careful... I'm in a weird mood today. &lt;&lt;/mom&gt;&gt;
+
+She brushes against you on purpose, then laughs softly.
+
+&lt;&lt;if $momGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;mom&gt;&gt; You know... if the gang boys saw me like this, they wouldn't be able to behave. Maybe that's a good thing. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;elseif $momGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;mom&gt;&gt; I shouldn't be dressing like this around the house... but it makes me feel powerful. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; I don't know why I even put this on. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;linkreplace &quot;Encourage her to be sluttier for the gang&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You look amazing, mom. If it keeps the gang happy with us, maybe you should lean into it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Mmm... maybe you're right. Better to be wanted than hurt. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; $player... that's wrong... but maybe a little flirting wouldn't hurt... &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momGangcorr += 3&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namemom gang corruption increased.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;linkreplace &quot;Just have a normal moment&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Let's just eat before the day gets worse. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Heh... okay, sweetie. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+[[Leave-&gt;Kitchen]]</tw-passagedata>
+<tw-passagedata pid="100010" name="mcAssTrain" tags="" position="100,100" size="100,100">&lt;&lt;if $energy &lt; 20&gt;&gt;
+You are too tired to do that right now.
+[[Back-&gt;Your room]]
+&lt;&lt;else&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;set $mcAssSkill += 5&gt;&gt;
+&lt;&lt;if $mcAssSkill &gt; 100&gt;&gt;&lt;&lt;set $mcAssSkill = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $playerCorruption += 1&gt;&gt;
+
+You lock the door, get on the bed, and start stretching yourself slowly. It's humiliating, but your body is learning to take it.
+
+&lt;img src=&quot;img/player/ts/showerdildo.webp&quot; style=&quot;max-width:70%;&quot;&gt;
+
+&lt;&lt;if $mcAssSkill &lt; 30&gt;&gt;
+&lt;em&gt;You clumsily practice, breathing through the discomfort. Ass training +5.&lt;/em&gt;
+&lt;&lt;elseif $mcAssSkill &lt; 70&gt;&gt;
+&lt;em&gt;You work yourself open with shaky breaths, getting used to the feeling. Ass training +5.&lt;/em&gt;
+&lt;&lt;else&gt;&gt;
+&lt;em&gt;Your body takes it easier now. The shame is still there — but so is the heat. Ass training +5.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set _caught = false&gt;&gt;
+&lt;&lt;if random(1,100) &gt; 75 and $momLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;mom&quot;&gt;&gt;
+&lt;&lt;elseif random(1,100) &gt; 75 and $bigsisLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;bigsis&quot;&gt;&gt;
+&lt;&lt;elseif random(1,100) &gt; 75 and $lilsisLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;lilsis&quot;&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if _caught&gt;&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;em&gt;The door handle suddenly moves...&lt;/em&gt;
+&lt;&lt;if _who is &quot;mom&quot;&gt;&gt;
+	&lt;&lt;link `$namemom + " saw you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtMom&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;elseif _who is &quot;bigsis&quot;&gt;&gt;
+	&lt;&lt;link `$namebigsis + " saw you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtBigsis&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+	&lt;&lt;link `$namelilsis + " saw you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtLilsis&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;else&gt;&gt;
+[[Done-&gt;Your room]]
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;</tw-passagedata>
+<tw-passagedata pid="100011" name="mcBjTrain" tags="" position="100,100" size="100,100">&lt;&lt;if $energy &lt; 20&gt;&gt;
+You are too tired to do that right now.
+[[Back-&gt;Your room]]
+&lt;&lt;else&gt;&gt;
+&lt;&lt;set $energy -= 20&gt;&gt;
+&lt;&lt;set $mcBlowjobSkill += 5&gt;&gt;
+&lt;&lt;if $mcBlowjobSkill &gt; 100&gt;&gt;&lt;&lt;set $mcBlowjobSkill = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $playerCorruption += 1&gt;&gt;
+
+You kneel in front of the mirror and practice with a toy, working your tongue and throat, trying to suppress your gag reflex.
+
+&lt;img src=&quot;img/player/ts/bj4.webp&quot; style=&quot;max-width:70%;&quot;&gt;
+
+&lt;&lt;if $mcBlowjobSkill &lt; 30&gt;&gt;
+&lt;em&gt;You gag and cough, but keep trying. Blowjob skill +5.&lt;/em&gt;
+&lt;&lt;elseif $mcBlowjobSkill &lt; 70&gt;&gt;
+&lt;em&gt;You find a rhythm, breathing through your nose, drool on your chin. Blowjob skill +5.&lt;/em&gt;
+&lt;&lt;else&gt;&gt;
+&lt;em&gt;You move like you've done this a hundred times. The thought makes you blush. Blowjob skill +5.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set _caught = false&gt;&gt;
+&lt;&lt;if random(1,100) &gt; 75 and $momLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;mom&quot;&gt;&gt;
+&lt;&lt;elseif random(1,100) &gt; 75 and $bigsisLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;bigsis&quot;&gt;&gt;
+&lt;&lt;elseif random(1,100) &gt; 75 and $lilsisLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;lilsis&quot;&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if _caught&gt;&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;em&gt;The door suddenly opens...&lt;/em&gt;
+&lt;&lt;if _who is &quot;mom&quot;&gt;&gt;
+	&lt;&lt;link `$namemom + " saw you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtMom&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;elseif _who is &quot;bigsis&quot;&gt;&gt;
+	&lt;&lt;link `$namebigsis + " saw you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtBigsis&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+	&lt;&lt;link `$namelilsis + " saw you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtLilsis&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;else&gt;&gt;
+[[Done-&gt;Your room]]
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;</tw-passagedata>
+<tw-passagedata pid="100012" name="mcDildoRoom" tags="" position="100,100" size="100,100">&lt;&lt;if $energy &lt; 25&gt;&gt;
+You are too tired for that.
+[[Back-&gt;Your room]]
+&lt;&lt;else&gt;&gt;
+&lt;&lt;set $energy -= 25&gt;&gt;
+&lt;&lt;set $playerCorruption += 2&gt;&gt;
+&lt;&lt;set $mcAssSkill += 3&gt;&gt;
+&lt;&lt;if $mcAssSkill &gt; 100&gt;&gt;&lt;&lt;set $mcAssSkill = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+
+You lock the door, strip down, and push the dildo in slowly. Your mind immediately goes somewhere dark.
+
+&lt;img src=&quot;img/player/ts/showerdildo.webp&quot; style=&quot;max-width:70%;&quot;&gt;
+
+&lt;&lt;if $playerCorruption &gt;= 80&gt;&gt;
+You picture $namemom on her knees for the gang... $namebigsis getting used... $namelilsis moaning... $namegf being passed around. The filthy NTR images make you push deeper, moaning like a slut.
+&lt;&lt;elseif $playerCorruption &gt;= 60&gt;&gt;
+You imagine the gang taking one of the girls while you watch helplessly. The thought makes you shiver and ride the dildo harder.
+&lt;&lt;else&gt;&gt;
+You try not to think about it, but the images keep coming — the gang, the girls, you on your knees. Your body responds anyway.
+&lt;&lt;/if&gt;&gt;
+
+&lt;em&gt;You fucked yourself with the dildo. Corruption increased.&lt;/em&gt;
+
+&lt;&lt;set _caught = false&gt;&gt;
+&lt;&lt;if random(1,100) &gt; 70 and $momLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;mom&quot;&gt;&gt;
+&lt;&lt;elseif random(1,100) &gt; 70 and $bigsisLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;bigsis&quot;&gt;&gt;
+&lt;&lt;elseif random(1,100) &gt; 70 and $lilsisLocation is &quot;hallway&quot; and $period isnot &quot;Night&quot;&gt;&gt;
+	&lt;&lt;set _caught = true&gt;&gt;&lt;&lt;set _who = &quot;lilsis&quot;&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if _caught&gt;&gt;
+&lt;br&gt;&lt;br&gt;
+&lt;em&gt;You were too lost in it to hear the door...&lt;/em&gt;
+&lt;&lt;if _who is &quot;mom&quot;&gt;&gt;
+	&lt;&lt;link `$namemom + " caught you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtMom&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;elseif _who is &quot;bigsis&quot;&gt;&gt;
+	&lt;&lt;link `$namebigsis + " caught you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtBigsis&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+	&lt;&lt;link `$namelilsis + " caught you!"`&gt;&gt;&lt;&lt;goto &quot;mcCaughtLilsis&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;else&gt;&gt;
+[[Collapse on the bed-&gt;Your room]]
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;</tw-passagedata>
+<tw-passagedata pid="100020" name="mcCaughtMom" tags="" position="100,100" size="100,100">$namemom opens the door and freezes.
+
+&lt;&lt;mom&gt;&gt; $player?! What are you... doing...? &lt;&lt;/mom&gt;&gt;
+
+&lt;&lt;if $momGangcorr &gt;= 75&gt;&gt;
+She stares for a moment, then her expression shifts into something dark and curious.
+&lt;&lt;mom&gt;&gt; Oh my god... are you training yourself? After everything you've seen... after what this place did to us... &lt;&lt;/mom&gt;&gt;
+&lt;&lt;mom&gt;&gt; Maybe... maybe that's not so crazy. The gang likes obedient boys too. Come here, let mommy see. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;set $momCorruption += 3&gt;&gt;&lt;&lt;set $playerCorruption += 2&gt;&gt;
+&lt;em&gt;$namemom corruption increased.&lt;/em&gt;
+&lt;&lt;elseif $momGangcorr &gt;= 40&gt;&gt;
+She blushes hard, but doesn't look away immediately.
+&lt;&lt;mom&gt;&gt; I... I shouldn't have seen that. This place is messing with all of us... just... lock the door next time. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;set $momCorruption += 1&gt;&gt;
+&lt;&lt;else&gt;&gt;
+She goes pale and slams the door.
+&lt;&lt;mom&gt;&gt; I didn't see that! I didn't see anything! &lt;&lt;/mom&gt;&gt;
+&lt;em&gt;You feel humiliated.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Face the shame-&gt;Your room]]</tw-passagedata>
+<tw-passagedata pid="100021" name="mcCaughtBigsis" tags="" position="100,100" size="100,100">The door swings open. $namebigsis stands there, eyes wide.
+
+&lt;&lt;bigsis&gt;&gt; What the FUCK, $player?! &lt;&lt;/bigsis&gt;&gt;
+
+&lt;&lt;if $bigsisGangcorr &gt;= 75&gt;&gt;
+A slow, nasty grin spreads across her face.
+&lt;&lt;bigsis&gt;&gt; Oh my god. You're actually training your ass like a little slut? That's... wow. The gang would love this. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Keep going. I wanna see how far you've fallen. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;set $bigsisCorruption += 3&gt;&gt;&lt;&lt;set $playerCorruption += 2&gt;&gt;
+&lt;em&gt;$namebigsis corruption increased.&lt;/em&gt;
+&lt;&lt;elseif $bigsisGangcorr &gt;= 40&gt;&gt;
+She scoffs, but her cheeks are red.
+&lt;&lt;bigsis&gt;&gt; That's disgusting. ...And kinda pathetic. Lock your damn door, perv. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;set $bigsisCorruption += 1&gt;&gt;
+&lt;&lt;else&gt;&gt;
+She slams the door shut.
+&lt;&lt;bigsis&gt;&gt; You're a freak! I'm never unseeing that! &lt;&lt;/bigsis&gt;&gt;
+&lt;em&gt;You feel humiliated.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Face the shame-&gt;Your room]]</tw-passagedata>
+<tw-passagedata pid="100022" name="mcCaughtLilsis" tags="" position="100,100" size="100,100">$namelilsis peeks in and gasps.
+
+&lt;&lt;lilsis&gt;&gt; $player?! W-what are you doing...? &lt;&lt;/lilsis&gt;&gt;
+
+&lt;&lt;if $lilsisGangcorr &gt;= 75&gt;&gt;
+She stares, blushing, but doesn't leave.
+&lt;&lt;lilsis&gt;&gt; You're... practicing? Like... for them? That's so wrong... but... why is it kind of hot? &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; Do you... want me to close the door? Or... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;set $lilsisCorruption += 3&gt;&gt;&lt;&lt;set $playerCorruption += 2&gt;&gt;
+&lt;em&gt;$namelilsis corruption increased.&lt;/em&gt;
+&lt;&lt;elseif $lilsisGangcorr &gt;= 40&gt;&gt;
+She covers her mouth, confused and red.
+&lt;&lt;lilsis&gt;&gt; I-I'm sorry! I didn't mean to look! Just... be careful, okay? This place makes everyone weird... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;set $lilsisCorruption += 1&gt;&gt;
+&lt;&lt;else&gt;&gt;
+She squeaks and runs away.
+&lt;&lt;lilsis&gt;&gt; S-sorry! Sorry sorry sorry! &lt;&lt;/lilsis&gt;&gt;
+&lt;em&gt;You feel humiliated.&lt;/em&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Face the shame-&gt;Your room]]</tw-passagedata>
+<tw-passagedata pid="100030" name="momSabotage" tags="" position="100,100" size="100,100">You think about $namemom... and how to push her a little further.
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;link &quot;Hide her panties (so she has to go without)&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageMom += 1&gt;&gt;
+	&lt;&lt;set $momGangcorr += 2&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You sneak into her laundry and pocket her panties. Later she'll have no choice but to go without.
+	&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+	You catch yourself hoping the gang notices.
+	&lt;&lt;/if&gt;&gt;
+	&lt;em&gt;$namemom gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 55&gt;&gt;
+&lt;&lt;link &quot;Leave porn playing on your phone for her to 'find'&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageMom += 1&gt;&gt;
+	&lt;&lt;set $momCorruption += 2&gt;&gt;
+	&lt;&lt;set $momGangcorr += 1&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You leave some hardcore gang porn open where $namemom will definitely see it.
+	&lt;em&gt;$namemom corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 70&gt;&gt;
+&lt;&lt;link &quot;Leave slutty clothes out for her to wear&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageMom += 1&gt;&gt;
+	&lt;&lt;set $momGangcorr += 3&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You lay out revealing clothes where she'd normally grab something normal. A little nudge.
+	&lt;em&gt;$namemom gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Back-&gt;momtalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100031" name="bigsisSabotage" tags="" position="100,100" size="100,100">You think about $namebigsis and how to mess with her self-control.
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;link &quot;Hide her panties&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageBigsis += 1&gt;&gt;
+	&lt;&lt;set $bigsisGangcorr += 2&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You steal $namebigsis's panties from the drawer. Let her walk around the house with nothing under.
+	&lt;em&gt;$namebigsis gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 55&gt;&gt;
+&lt;&lt;link &quot;Plant porn for her to find&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageBigsis += 1&gt;&gt;
+	&lt;&lt;set $bigsisCorruption += 2&gt;&gt;
+	&lt;&lt;set $bigsisGangcorr += 1&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You leave porn open on a screen she uses. Let's see what sticks in her head.
+	&lt;em&gt;$namebigsis corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 70&gt;&gt;
+&lt;&lt;link &quot;Mess up her clean clothes so only slutty stuff is left&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageBigsis += 1&gt;&gt;
+	&lt;&lt;set $bigsisGangcorr += 3&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You make sure the only clean options are the shortest, tightest ones.
+	&lt;em&gt;$namebigsis gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Back-&gt;bigsistalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100032" name="lilsisSabotage" tags="" position="100,100" size="100,100">You think about $namelilsis... and how easy it would be to nudge her.
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;link &quot;Hide her panties&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageLilsis += 1&gt;&gt;
+	&lt;&lt;set $lilsisGangcorr += 2&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You slip her panties out of her drawer. A small, dirty trick.
+	&lt;em&gt;$namelilsis gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 55&gt;&gt;
+&lt;&lt;link &quot;Leave porn where she'll see it&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageLilsis += 1&gt;&gt;
+	&lt;&lt;set $lilsisCorruption += 2&gt;&gt;
+	&lt;&lt;set $lilsisGangcorr += 1&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You leave porn playing on a screen she always checks.
+	&lt;em&gt;$namelilsis corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 70&gt;&gt;
+&lt;&lt;link &quot;Leave slutty clothes out for her&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageLilsis += 1&gt;&gt;
+	&lt;&lt;set $lilsisGangcorr += 3&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You &quot;accidentally&quot; make sure her sluttiest outfit is the only clean one.
+	&lt;em&gt;$namelilsis gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;hallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Back-&gt;lilsistalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100033" name="gfSabotage" tags="" position="100,100" size="100,100">You think about $namegf... and how to make her fit this world more.
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;link &quot;Hide her panties&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageGf += 1&gt;&gt;
+	&lt;&lt;set $gfGangcorr += 2&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You hide her panties while she's not looking. Let her feel exposed.
+	&lt;em&gt;$namegf gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;gnhallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 55&gt;&gt;
+&lt;&lt;link &quot;Leave gang porn open for her to find&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageGf += 1&gt;&gt;
+	&lt;&lt;set $gfCorruption += 2&gt;&gt;
+	&lt;&lt;set $gfGangcorr += 1&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You leave porn playing on a screen she uses. Maybe it'll plant the right ideas.
+	&lt;em&gt;$namegf corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;gnhallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 70&gt;&gt;
+&lt;&lt;link &quot;Push her to dress sluttier&quot;&gt;&gt;
+	&lt;&lt;set $mcSabotageGf += 1&gt;&gt;
+	&lt;&lt;set $gfGangcorr += 3&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You leave revealing clothes out and make a casual comment about how good she'd look.
+	&lt;em&gt;$namegf gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;gnhallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Back-&gt;gftalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100034" name="helenSabotage" tags="" position="100,100" size="100,100">You think about Helen... and how to nudge her deeper.
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;link &quot;Hide her panties&quot;&gt;&gt;
+	&lt;&lt;set $helenGangcorr += 2&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You slip Helen's panties away. A small dirty push.
+	&lt;em&gt;Helen gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;gnhallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 55&gt;&gt;
+&lt;&lt;link &quot;Leave porn where she'll find it&quot;&gt;&gt;
+	&lt;&lt;set $helenCorruption += 2&gt;&gt;
+	&lt;&lt;set $helenGangcorr += 1&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You leave porn open where Helen will definitely notice it.
+	&lt;em&gt;Helen corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;gnhallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 70&gt;&gt;
+&lt;&lt;link &quot;Suggest she dress sluttier for 'safety'&quot;&gt;&gt;
+	&lt;&lt;set $helenGangcorr += 3&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	You casually tell Helen the gang treats women better when they look sexy. She listens a little too carefully.
+	&lt;em&gt;Helen gang corruption increased. (sabotage)&lt;/em&gt;
+	[[Done-&gt;gnhallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Back-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100040" name="ghqAdvertise" tags="" position="100,100" size="100,100">You lean against the wall with a few gang members, feeling that dirty urge to prove yourself.
+
+&lt;&lt;gangmember&gt;&gt; What's up, whiteboy? You got that look again. &lt;&lt;/gangmember&gt;&gt;
+
+Who do you want to talk up to them?
+
+&lt;&lt;if true&gt;&gt;
+&lt;&lt;link &quot;Advertise $namemom&quot;&gt;&gt;
+	&lt;&lt;set $mcAdvertisedFamily += 1&gt;&gt;
+	&lt;&lt;set $momGangcorr += 5&gt;&gt;
+	&lt;&lt;set $playerCorruption += 2&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt; 100&gt;&gt;&lt;&lt;set $momGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+	You tell them how hot $namemom is, how big her tits are, how lonely she's been. The gang members laugh and listen with interest.
+	&lt;&lt;gangmember&gt;&gt; Damn. Maybe we should pay mama a visit more often. &lt;&lt;/gangmember&gt;&gt;
+	&lt;em&gt;$namemom gang corruption increased.&lt;/em&gt;
+	[[Done-&gt;ganghqhallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Advertise $namebigsis&quot;&gt;&gt;
+	&lt;&lt;set $mcAdvertisedFamily += 1&gt;&gt;
+	&lt;&lt;set $bigsisGangcorr += 5&gt;&gt;
+	&lt;&lt;set $playerCorruption += 2&gt;&gt;
+	&lt;&lt;if $bigsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $bigsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+	You brag about $namebigsis's body and attitude, telling them she's just acting tough.
+	&lt;&lt;gangmember&gt;&gt; Yeah? I like breaking brats like that. &lt;&lt;/gangmember&gt;&gt;
+	&lt;em&gt;$namebigsis gang corruption increased.&lt;/em&gt;
+	[[Done-&gt;ganghqhallway]]
+&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;link &quot;Advertise $namelilsis&quot;&gt;&gt;
+	&lt;&lt;set $mcAdvertisedFamily += 1&gt;&gt;
+	&lt;&lt;set $lilsisGangcorr += 5&gt;&gt;
+	&lt;&lt;set $playerCorruption += 2&gt;&gt;
+	&lt;&lt;if $lilsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $lilsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+	You talk up $namelilsis like she's a shy little tease who just needs the right push.
+	&lt;&lt;gangmember&gt;&gt; Cute. We'll keep that in mind. &lt;&lt;/gangmember&gt;&gt;
+	&lt;em&gt;$namelilsis gang corruption increased.&lt;/em&gt;
+	[[Done-&gt;ganghqhallway]]
+&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if $metgf or $gnUnlocked&gt;&gt;
+&lt;&lt;link &quot;Advertise $namegf&quot;&gt;&gt;
+	&lt;&lt;set $mcAdvertisedFamily += 1&gt;&gt;
+	&lt;&lt;set $gfGangcorr += 5&gt;&gt;
+	&lt;&lt;set $playerCorruption += 2&gt;&gt;
+	&lt;&lt;if $gfGangcorr &gt; 100&gt;&gt;&lt;&lt;set $gfGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+	You describe $namegf like she's your sexy little offering, telling them how good she'd be for them.
+	&lt;&lt;gangmember&gt;&gt; Your girl, huh? You're a sick bastard. I respect it. &lt;&lt;/gangmember&gt;&gt;
+	&lt;em&gt;$namegf gang corruption increased.&lt;/em&gt;
+	[[Done-&gt;ganghqhallway]]
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Back-&gt;ganghqhallway]]</tw-passagedata>
+<tw-passagedata pid="100041" name="momBrothelSend" tags="" position="100,100" size="100,100">You take a breath and say it.
+
+&lt;&lt;player&gt;&gt; Mom... we need money. And the brothel pays. With your looks... you'd make a lot. &lt;&lt;/player&gt;&gt;
+
+&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;mom&gt;&gt; The brothel...? I... I shouldn't even think about it. But if it helps us... and if the men there are like... &lt;&lt;/mom&gt;&gt;
+She blushes, already imagining it.
+&lt;&lt;mom&gt;&gt; Okay. I'll do it. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; $player... that's insane. I'm your mother. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;player&gt;&gt; I know. But we're drowning. And you're not as innocent as you pretend anymore. &lt;&lt;/player&gt;&gt;
+She looks away, trembling.
+&lt;&lt;mom&gt;&gt; ...If you really think this is the only way... then... fine. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $momBrothelWork = true&gt;&gt;
+&lt;&lt;set $sentMomBrothel = true&gt;&gt;
+&lt;&lt;set $momGangcorr += 10&gt;&gt;
+&lt;&lt;if $momGangcorr &gt; 100&gt;&gt;&lt;&lt;set $momGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $playerCorruption += 3&gt;&gt;
+
+&lt;em&gt;$namemom agreed to work at the brothel.&lt;/em&gt;
+&lt;em&gt;$namemom gang corruption increased.&lt;/em&gt;
+
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100042" name="helenBrothelSend" tags="" position="100,100" size="100,100">You pull Helen aside and lower your voice.
+
+&lt;&lt;player&gt;&gt; Helen... the brothel pays good money. A woman like you could make a fortune there. &lt;&lt;/player&gt;&gt;
+
+&lt;&lt;if $helenGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;helen&gt;&gt; The brothel, huh? ...I shouldn't be smiling at that. But part of me wants to know what it would be like. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;helen&gt;&gt; Fine. I'll try it. Just don't make it weird. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;helen&gt;&gt; Are you serious? ...God, this world really broke us. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;player&gt;&gt; You said yourself you feel more alive now. &lt;&lt;/player&gt;&gt;
+&lt;&lt;helen&gt;&gt; ...Damn you. Fine. I'll do it. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $helenBrothelWork = true&gt;&gt;
+&lt;&lt;set $sentHelenBrothel = true&gt;&gt;
+&lt;&lt;set $helenGangcorr += 10&gt;&gt;
+&lt;&lt;if $helenGangcorr &gt; 100&gt;&gt;&lt;&lt;set $helenGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $playerCorruption += 3&gt;&gt;
+
+&lt;em&gt;Helen agreed to work at the brothel.&lt;/em&gt;
+&lt;em&gt;Helen gang corruption increased.&lt;/em&gt;
+
+[[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100050" name="momBrothelShift" tags="" position="100,100" size="100,100">You peek into one of the brothel rooms.
+
+$namemom is there on the bed, dressed like a cheap whore, waiting for a client. When a gang member walks in, she doesn't even hesitate.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/ava/fuck1.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;mom&gt;&gt; Mmm... come here, baby. Mommy knows what you need. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; Just... don't be rough... okay? &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+The gang member laughs and pushes her down.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/ava/gang4.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Fluff the gang member for her (MC passive)&quot;&gt;&gt;
+	&lt;&lt;goto &quot;momBrothelFluff&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+[[Watch (NTR)-&gt;momBrothelWatch]]
+[[Leave-&gt;brothelinside]]</tw-passagedata>
+<tw-passagedata pid="100051" name="momBrothelWatch" tags="" position="100,100" size="100,100">You watch from the doorway as $namemom works the client.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/ava/blowjob.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+She takes him in her mouth like a trained whore while he grabs her hair.
+
+&lt;&lt;if $momGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;mom&gt;&gt; Mmmph... give me all of it... &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+$namemom catches your eye for a second and looks away in shame.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $momGangcorr += 2&gt;&gt;&lt;&lt;if $momGangcorr &gt; 100&gt;&gt;&lt;&lt;set $momGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $playerCorruption += 2&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
+&lt;em&gt;$namemom gang corruption increased.&lt;/em&gt;
+
+[[Leave-&gt;brothelinside]]</tw-passagedata>
+<tw-passagedata pid="100052" name="momBrothelFluff" tags="" position="100,100" size="100,100">You step in before you can stop yourself.
+
+&lt;&lt;player&gt;&gt; I'll... I'll get him ready for you, mom. &lt;&lt;/player&gt;&gt;
+
+$namemom stares in shock as you drop to your knees in front of the gang member.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/player/ts/tsbj3.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+You suck him hard and sloppy, getting him fully hard for $namemom. The gang member laughs.
+
+&lt;&lt;gangmember&gt;&gt; Damn, family service. Nice. &lt;&lt;/gangmember&gt;&gt;
+
+Then he pushes you aside and shoves his cock into $namemom.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/ava/gang4.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;mom&gt;&gt; Good boy... now watch mommy work. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; $player... what have we become...? &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $momGangcorr += 3&gt;&gt;&lt;&lt;if $momGangcorr &gt; 100&gt;&gt;&lt;&lt;set $momGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $playerCorruption += 4&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
+&lt;em&gt;$namemom gang corruption increased. Your corruption increased.&lt;/em&gt;
+
+[[Leave-&gt;brothelinside]]</tw-passagedata>
+<tw-passagedata pid="100053" name="helenBrothelShift" tags="" position="100,100" size="100,100">You find Helen in one of the brothel rooms, dressed in lingerie and looking strangely excited.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannaflash.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+A gang member walks in and grabs her hips.
+
+&lt;&lt;helen&gt;&gt; Well? You paid for a good time, didn't you? &lt;&lt;/helen&gt;&gt;
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannafuck.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $helenGangcorr &gt;= 70&gt;&gt;
+Helen moans loudly, clearly enjoying the work.
+&lt;&lt;else&gt;&gt;
+She puts on a confident smile, but you can see the nervousness under it.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Fluff the gang member for her (MC passive)&quot;&gt;&gt;
+	&lt;&lt;goto &quot;helenBrothelFluff&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+[[Watch (NTR)-&gt;helenBrothelWatch]]
+[[Leave-&gt;brothelinside]]</tw-passagedata>
+<tw-passagedata pid="100054" name="helenBrothelWatch" tags="" position="100,100" size="100,100">You watch Helen work the client.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannabj.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+She sucks him off like she's done it a thousand times, then bends over for him.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannafuck2.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;set $helenGangcorr += 2&gt;&gt;&lt;&lt;if $helenGangcorr &gt; 100&gt;&gt;&lt;&lt;set $helenGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $playerCorruption += 2&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
+&lt;em&gt;Helen gang corruption increased.&lt;/em&gt;
+
+[[Leave-&gt;brothelinside]]</tw-passagedata>
+<tw-passagedata pid="100055" name="helenBrothelFluff" tags="" position="100,100" size="100,100">You step in and drop to your knees.
+
+&lt;&lt;player&gt;&gt; Let me get him ready for you. &lt;&lt;/player&gt;&gt;
+
+Helen blinks in shock.
+
+&lt;&lt;helen&gt;&gt; $player... what the hell are you doing? &lt;&lt;/helen&gt;&gt;
+
+But the gang member just laughs and pushes his cock into your mouth.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/player/ts/tsbj3.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+You suck him until he's hard and throbbing, then he shoves you aside and takes Helen.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannafuck3.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;helen&gt;&gt; God... this family is insane... &lt;&lt;/helen&gt;&gt;
+
+&lt;&lt;set $helenGangcorr += 3&gt;&gt;&lt;&lt;if $helenGangcorr &gt; 100&gt;&gt;&lt;&lt;set $helenGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $playerCorruption += 4&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
+&lt;em&gt;Helen gang corruption increased. Your corruption increased.&lt;/em&gt;
+
+[[Leave-&gt;brothelinside]]</tw-passagedata>
 </tw-storydata>
 	<script id="script-sugarcube" type="text/javascript">
 	/*! SugarCube JS */
