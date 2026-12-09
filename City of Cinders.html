@@ -2080,6 +2080,7 @@ Go to [[hallway]]
 &lt;&lt;set $gfpeeking = false&gt;&gt;
 &lt;&lt;set $gfGangcorr = 0&gt;&gt;
 &lt;&lt;set $helenGangcorr = 0&gt;&gt;
+&lt;&lt;set $helenLove = 0&gt;&gt;
 &lt;&lt;set $gfdecayHappend = false&gt;&gt;
 &lt;&lt;set $gfqueststart = false&gt;&gt;
 &lt;&lt;set $gfquest1 = false&gt;&gt;
@@ -3523,7 +3524,26 @@ You don’t have enough energy for that right now (need at least 15).
  &lt;&lt;back&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
- </tw-passagedata><tw-passagedata pid="62" name="lilsisfuck1" tags="action" position="500,500" size="100,100">&lt;&lt;if $lilsisCorruption &lt;=90&gt;&gt;
+ </tw-passagedata><tw-passagedata pid="62" name="lilsisfuck1" tags="action" position="500,500" size="100,100">&lt;&lt;if $gangdom&gt;=60 and $lilsisGangcorr&gt;=60&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; I... I'm kind of used to the gang now. It feels wrong, but... I don't fight it like before. &lt;&lt;/lilsis&gt;&gt;
+	&lt;video autoplay muted loop style=&quot;max-width:70%;&quot;&gt;
+	  &lt;source src=&quot;img/daisy/barshow1.webm&quot; type=&quot;video/webm&quot;&gt;
+	&lt;/video&gt;
+
+	&lt;&lt;link &quot;Can I see your tits?&quot;&gt;&gt;
+	&lt;&lt;goto &quot;lilsisflashsub1&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+	&lt;&lt;link &quot;Can I get a blowjob?&quot;&gt;&gt;
+	&lt;&lt;goto &quot;lilsisbjsub1&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+	&lt;&lt;link &quot;Let me fuck you&quot;&gt;&gt;
+	&lt;&lt;goto &quot;lilsisfucksub1&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+	&lt;&lt;link &quot;I wanna watch you with a gang member...&quot;&gt;&gt;
+	&lt;&lt;goto &quot;lilsiswatchgang1&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $lilsisCorruption &lt;=90&gt;&gt;
 &lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:60%;&quot;&gt;
 &lt;&lt;lilsis&gt;&gt; What&#39;s up $player? &lt;&lt;/lilsis&gt;&gt;
 &lt;&lt;else&gt;&gt;
@@ -3571,6 +3591,7 @@ You can clearly tell she is horny. $namelilsis pulls her shirt down and exposes 
         (Not corrupted enough)
     &lt;&lt;/if&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 [[Go back -&gt;hallway]]</tw-passagedata><tw-passagedata pid="63" name="lilsiskiss" tags="" position="25,700" size="100,100">&lt;&lt;if $energy&gt;=10&gt;&gt;
 &lt;img src=&quot;img/daisy/kiss.gif&quot; style=&quot;max-width:80%;&quot;&gt;
@@ -7649,7 +7670,7 @@ You walk in and see Helen laying on top of Paul while being fucked by a gangmemb
         &lt;em&gt;Helen and Paul is asleep.&lt;/em&gt;
 &lt;&lt;else&gt;&gt;
     &lt;&lt;helenEncounter&gt;&gt;Oh hey. I didn’t hear you come in. Everything alright?&lt;&lt;/helenEncounter&gt;&gt;\
-        [[Talk-&gt;helentalk]] |\
+        [[Talk-&gt;helentalkmenu]] |\
         [[Grope-&gt;helengrope]] |\
         &lt;&lt;linkreplace &quot;Actions&quot;&gt;&gt; |\
             &lt;&lt;if $helenCorruption&gt;= 10&gt;&gt;
@@ -7735,7 +7756,25 @@ She quickly pulls away and looks at you with a mix of shock and disappointment.
 &lt;&lt;else&gt;&gt;
 You don’t have enough energy for that right now (need at least 15).
 &lt;&lt;back&gt;&gt;
-&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="231" name="gfaction" tags="action" position="2525,2750" size="100,100">&lt;&lt;if $gfCorruption&gt;80&gt;&gt;
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="231" name="gfaction" tags="action" position="2525,2750" size="100,100">&lt;&lt;if $gangdom&gt;=60 and $gfGangcorr&gt;=60&gt;&gt;
+	&lt;&lt;gf&gt;&gt; The gang's been around me so much... I don't even know what's normal anymore. &lt;&lt;/gf&gt;&gt;
+	&lt;video autoplay muted loop style=&quot;max-width:50%;&quot;&gt;
+	  &lt;source src=&quot;img/others/gn/ariahorny.webm&quot; type=&quot;video/webm&quot;&gt;
+	&lt;/video&gt;
+	&lt;&lt;link &quot;Can I see your body?&quot;&gt;&gt;
+	&lt;&lt;goto &quot;gfflashsub1&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+	&lt;&lt;link &quot;Can I get a blowjob?&quot;&gt;&gt;
+	&lt;&lt;goto &quot;gfbjsub1&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+	&lt;&lt;link &quot;Let me fuck you&quot;&gt;&gt;
+	&lt;&lt;goto &quot;gffucksub1&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+	&lt;&lt;link &quot;I wanna watch you with a gang member...&quot;&gt;&gt;
+	&lt;&lt;goto &quot;gfwatchgang1&quot;&gt;&gt;
+	&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $gfCorruption&gt;80&gt;&gt;
 &lt;video autoplay muted loop style=&quot;max-width:50%;&quot;&gt;
   &lt;source src=&quot;img/others/gn/ariahorny.webm&quot; type=&quot;video/webm&quot;&gt;
 &lt;/video&gt;
@@ -7784,6 +7823,7 @@ You don’t have enough energy for that right now (need at least 15).
         (Not corrupted enough)
     &lt;&lt;/if&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 &lt;&lt;back&gt;&gt;</tw-passagedata><tw-passagedata pid="232" name="gfkiss" tags="" position="2525,2950" size="100,100">&lt;&lt;if $energy &gt;= 10&gt;&gt;
 	&lt;&lt;set _kiss = either(1,2,3)&gt;&gt;
@@ -7958,9 +7998,7 @@ You don’t have enough energy for that right now (need at least 15).
 &lt;&lt;/widget&gt;&gt;
 </tw-passagedata><tw-passagedata pid="242" name="liam" tags="" position="3050,5100" size="100,100">&lt;&lt;liam&gt;&gt; Hey! &lt;&lt;/liam&gt;&gt;
 
-&lt;&lt;linkreplace "Talk seriously"&gt;&gt;
-&lt;&lt;goto "liamtalkreact"&gt;&gt;
-&lt;&lt;/linkreplace&gt;&gt;
+[[Talk-&gt;liamtalkmenu]]
 
 [[Go back-&gt;gnhallway]]
 
@@ -8478,7 +8516,7 @@ She smiles. You can tell she find this life exciting. The two of you chat for so
 &lt;&lt;set $helenCorruption += 3&gt;&gt;
 &lt;&lt;set $energy -= 10&gt;&gt;
 &lt;&lt;advanceHour&gt;&gt;&lt;&lt;/silently&gt;&gt; 
-[[Livingroom-&gt;gnhallway]]
+[[Back-&gt;helentalkmenu]]
 
 &lt;&lt;else&gt;&gt;
 You don’t have enough energy for that right now (need at least 10).
@@ -8498,7 +8536,23 @@ You can tell she liked it. She smirks at you.
 &lt;&lt;else&gt;&gt;
 You don’t have enough energy for that right now (need at least 15).
 &lt;&lt;back&gt;&gt;
-&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="256" name="helenaction" tags="action" position="1925,2850" size="100,100">&lt;&lt;if $helenCorruption&gt;70&gt;&gt;
+&lt;&lt;/if&gt;&gt;</tw-passagedata><tw-passagedata pid="256" name="helenaction" tags="action" position="1925,2850" size="100,100">&lt;&lt;if $gangdom&gt;=60 and $helenGangcorr&gt;=60&gt;&gt;
+&lt;video autoplay muted loop style=&quot;max-width:60%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannaflash.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+&lt;&lt;helen&gt;&gt; The gang's been around so much... I don't even pretend to be shy anymore. &lt;&lt;/helen&gt;&gt;
+
+&lt;&lt;link &quot;Can I get a blowjob?&quot;&gt;&gt;
+	&lt;&lt;goto &quot;helenbjsub1&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Let me fuck you&quot;&gt;&gt;
+	&lt;&lt;goto &quot;helenfucksub1&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;I wanna watch you with a gang member...&quot;&gt;&gt;
+	&lt;&lt;goto &quot;helenwatchgang1&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;if $helenCorruption&gt;70&gt;&gt;
 &lt;video autoplay muted loop style=&quot;max-width:60%;&quot;&gt;
   &lt;source src=&quot;img/others/gn/kiannaflash.webm&quot; type=&quot;video/webm&quot;&gt;
 &lt;/video&gt;
@@ -8541,6 +8595,7 @@ You don’t have enough energy for that right now (need at least 15).
         (Not corrupted enough)
     &lt;&lt;/if&gt;&gt;
 &lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 &lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
 &lt;&lt;linkreplace &quot;Sneaky actions...&quot;&gt;&gt;
@@ -27906,52 +27961,25 @@ He finishes deep inside you and slaps your ass.
 &lt;&lt;mom&gt;&gt; What is it, honey? You look like something's on your mind. &lt;&lt;/mom&gt;&gt;
 
 &lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
-&lt;&lt;mom&gt;&gt; I heard things... people in the neighborhood talk. They say you've been putting yourself in danger for us. Even letting those gang men... use you. &lt;&lt;/mom&gt;&gt;
-&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;mom&gt;&gt; I don't know whether to cry or be proud. This world is sick... but you're still trying to protect us in your own way. &lt;&lt;/mom&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;mom&gt;&gt; It breaks my heart. You're my son. You shouldn't have to humiliate yourself like that for anyone. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;link &quot;Talk about you offering yourself to the gang&quot;&gt;&gt;&lt;&lt;goto &quot;momtalk_offered&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
-&lt;&lt;mom&gt;&gt; Can I be honest? It hurts when you just stand there and watch. When those men touch us... I see your eyes. You freeze. &lt;&lt;/mom&gt;&gt;
-&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;mom&gt;&gt; Maybe part of me understands now. This place changes people. But don't lose yourself completely, okay? &lt;&lt;/mom&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;mom&gt;&gt; I need you to be strong for this family. Even when it's ugly. Especially then. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;link &quot;Talk about you watching and freezing&quot;&gt;&gt;&lt;&lt;goto &quot;momtalk_watched&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
-&lt;&lt;mom&gt;&gt; You've been different lately. Quieter. Ashamed. Like the gang has gotten into your head too. &lt;&lt;/mom&gt;&gt;
-&lt;&lt;mom&gt;&gt; If they're hurting you... you can tell me. I'm still your mother. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;if $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;link &quot;Talk about the gang getting to you too&quot;&gt;&gt;&lt;&lt;goto &quot;momtalk_passive&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-
-&lt;&lt;if $debtMomTaken&gt;&gt;
-&lt;&lt;mom&gt;&gt; And after they took me for that debt... I still think about it. I don't blame you for everything, but it changed me. &lt;&lt;/mom&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-&lt;&lt;if $debtBigsisTaken or $debtLilsisTaken&gt;&gt;
-&lt;&lt;mom&gt;&gt; When they dragged one of the girls away because of the debt... this house felt broken. I don't ever want to feel that helpless again. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;if $debtMomTaken or $debtBigsisTaken or $debtLilsisTaken&gt;&gt;
+&lt;&lt;link &quot;Talk about the debt and what it did to the family&quot;&gt;&gt;&lt;&lt;goto &quot;momtalk_debt&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;if $sentBigsisBarWork or $sentLilsisBarWork&gt;&gt;
-&lt;&lt;mom&gt;&gt; And sending the girls to work around those men... I know we needed money. I just hate what this place makes us do. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;link &quot;Talk about sending the girls to work&quot;&gt;&gt;&lt;&lt;goto &quot;momtalk_sentwork&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $momGangcorr &gt;= 70 or $momCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Talk about how this place is changing her&quot;&gt;&gt;&lt;&lt;goto &quot;momtalk_gangchange&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
-&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
-&lt;&lt;mom&gt;&gt; The truth is... the gang's influence is everywhere now. Even in my head. Sometimes I catch myself thinking things I shouldn't. &lt;&lt;/mom&gt;&gt;
-&lt;&lt;elseif $momCorruption &gt;= 60&gt;&gt;
-&lt;&lt;mom&gt;&gt; This city is messing with all of us. I feel it in myself too... I'm not as innocent as I used to be. &lt;&lt;/mom&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-
-&lt;&lt;linkreplace &quot;Promise her you'll protect the family&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; I'll do better. I'll protect you. No matter what it costs me. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;if $momLove &lt; 100&gt;&gt;&lt;&lt;set $momLove += 2&gt;&gt;&lt;&lt;/if&gt;&gt;
-	&lt;&lt;mom&gt;&gt; That's my boy... just don't destroy yourself. &lt;&lt;/mom&gt;&gt;
-	&lt;em&gt;$namemom love increased.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
-&lt;&lt;linkreplace &quot;Admit you're struggling&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; I'm not as strong as you think. This place is breaking me too. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;if $momCorruption &lt; 100&gt;&gt;&lt;&lt;set $momCorruption += 1&gt;&gt;&lt;&lt;/if&gt;&gt;
-	&lt;&lt;mom&gt;&gt; Then we break together... and survive together. Come here. &lt;&lt;/mom&gt;&gt;
-	&lt;em&gt;$namemom corruption increased slightly.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;link &quot;Just talk for a bit&quot;&gt;&gt;&lt;&lt;goto &quot;momtalk_general&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 
 [[Leave-&gt;hallway]]</tw-passagedata>
 <tw-passagedata pid="99952" name="bigsistalkreact" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
@@ -27965,56 +27993,25 @@ He finishes deep inside you and slaps your ass.
 &lt;&lt;bigsis&gt;&gt; What? Why are you looking at me like that? &lt;&lt;/bigsis&gt;&gt;
 
 &lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; I've heard what you've been doing. Taking shit for us. Letting those assholes use you. &lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; It's fucked up... but also kinda hot in a messed-up way. Guess we're both getting ruined by this place. &lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; Don't play hero like that. You're stupid... but... I didn't hate it. Nobody ever did that for me before. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;link &quot;Talk about you offering yourself to the gang&quot;&gt;&gt;&lt;&lt;goto &quot;bigsistalk_offered&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; You know what pisses me off? When you just watch. Like back there. Eyes all over me while they... whatever. &lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; At least admit you liked it, perv. I can see it on your face. &lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; If you're gonna stand there, at least don't look so damn helpless. It makes me feel even worse. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;link &quot;Talk about you watching&quot;&gt;&gt;&lt;&lt;goto &quot;bigsistalk_watched&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; You're acting weird lately. Softer. Like the gang got their hooks in you too. &lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; What, they got you bending over for them now? Tch... this city really eats people alive. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;if $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;link &quot;Talk about the gang getting to you&quot;&gt;&gt;&lt;&lt;goto &quot;bigsistalk_passive&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-
-&lt;&lt;if $debtBigsisTaken&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; And don't think I forgot you let them take me for the debt. I still remember that feeling. Being dragged away like I was nothing. &lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-&lt;&lt;if $debtMomTaken or $debtLilsisTaken&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; Watching them take family for debt... it messes with your head. Makes you realize nobody's safe. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;if $debtBigsisTaken or $debtMomTaken or $debtLilsisTaken&gt;&gt;
+&lt;&lt;link &quot;Talk about the debt&quot;&gt;&gt;&lt;&lt;goto &quot;bigsistalk_debt&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;if $sentBigsisBarWork&gt;&gt;
-&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; You sent me back to that bar. Honestly? The attention, the tips, the hands on me... I stopped pretending I hate all of it. &lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; And yeah, thanks for sending me to work at that bar. Real classy. I know we needed money, but still. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;link &quot;Talk about her working at the bar&quot;&gt;&gt;&lt;&lt;goto &quot;bigsistalk_sentwork&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-
-&lt;&lt;if $bigsisGangcorr &gt;= 70&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; The gang's in my head, okay? I hear myself talking and sometimes I don't even recognize me anymore. &lt;&lt;/bigsis&gt;&gt;
-&lt;&lt;elseif $bigsisCorruption &gt;= 60&gt;&gt;
-&lt;&lt;bigsis&gt;&gt; I'm not the same girl I was before this all started. Not even close. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;if $bigsisGangcorr &gt;= 70 or $bigsisCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Talk about how she's changing&quot;&gt;&gt;&lt;&lt;goto &quot;bigsistalk_gangchange&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
-&lt;&lt;linkreplace &quot;Apologize&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; You're right. I messed up. I'm sorry. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;if $bigsisLove &lt; 100&gt;&gt;&lt;&lt;set $bigsisLove += 2&gt;&gt;&lt;&lt;/if&gt;&gt;
-	&lt;&lt;bigsis&gt;&gt; ...Whatever. Just don't make it a habit. &lt;&lt;/bigsis&gt;&gt;
-	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
-&lt;&lt;linkreplace &quot;Tease her back&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; Sounds like you think about me a lot. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;if $bigsisCorruption &lt; 100&gt;&gt;&lt;&lt;set $bigsisCorruption += 1&gt;&gt;&lt;&lt;/if&gt;&gt;
-	&lt;&lt;bigsis&gt;&gt; Shut up before I punch you. &lt;&lt;/bigsis&gt;&gt;
-	&lt;em&gt;$namebigsis corruption increased slightly.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;link &quot;Just talk for a bit&quot;&gt;&gt;&lt;&lt;goto &quot;bigsistalk_general&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 
 [[Leave-&gt;hallway]]</tw-passagedata>
 <tw-passagedata pid="99953" name="lilsistalkreact" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
@@ -28028,108 +28025,50 @@ He finishes deep inside you and slaps your ass.
 &lt;&lt;lilsis&gt;&gt; Hey... can we talk for a sec? &lt;&lt;/lilsis&gt;&gt;
 
 &lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; I saw what you did... when you took it for me. Or for someone else. You didn't have to do that. &lt;&lt;/lilsis&gt;&gt;
-&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; It was messed up... but also kind of... I don't know. It made me feel weird. Like we both belong to this messed-up place now. &lt;&lt;/lilsis&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; You're my big brother. Seeing you humiliate yourself like that made me cry later. But... thank you. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;link &quot;Talk about you offering yourself to the gang&quot;&gt;&gt;&lt;&lt;goto &quot;lilsistalk_offered&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; Sometimes I notice you watching... when bad stuff happens to me. Or to us. &lt;&lt;/lilsis&gt;&gt;
-&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; I guess I don't even hate it anymore. Is that bad? Everything feels so confusing now. &lt;&lt;/lilsis&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; It makes me feel small. Like I'm just something to look at. Please don't do that again... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;link &quot;Talk about you watching&quot;&gt;&gt;&lt;&lt;goto &quot;lilsistalk_watched&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; People say the gang's been messing with you too. That you're... letting them. &lt;&lt;/lilsis&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; I hate this city. It turns everyone into something they're not. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;if $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;link &quot;Talk about the gang getting to you&quot;&gt;&gt;&lt;&lt;goto &quot;lilsistalk_passive&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-
-&lt;&lt;if $debtLilsisTaken&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; When they took me because of the debt... I was so scared. I kept thinking you were coming. Then I started thinking maybe nobody was coming. &lt;&lt;/lilsis&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-&lt;&lt;if $debtMomTaken or $debtBigsisTaken&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; When they took someone from our family for the debt... I couldn't sleep. I kept thinking I could be next. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;if $debtLilsisTaken or $debtMomTaken or $debtBigsisTaken&gt;&gt;
+&lt;&lt;link &quot;Talk about the debt&quot;&gt;&gt;&lt;&lt;goto &quot;lilsistalk_debt&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;if $sentLilsisBarWork&gt;&gt;
-&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; You sent me to work at the bar... and honestly, the guys there can be gross, but sometimes I like the attention. Is that wrong? &lt;&lt;/lilsis&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; I know you made me work at the bar because we needed money... but some of those guys scare me. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;link &quot;Talk about her working at the bar&quot;&gt;&gt;&lt;&lt;goto &quot;lilsistalk_sentwork&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-
-&lt;&lt;if $lilsisGangcorr &gt;= 70&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; I feel like the gang changed me inside. I catch myself thinking bad things... and not hating it. &lt;&lt;/lilsis&gt;&gt;
-&lt;&lt;elseif $lilsisCorruption &gt;= 60&gt;&gt;
-&lt;&lt;lilsis&gt;&gt; I think this place is changing me too. I'm not as innocent as before. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;if $lilsisGangcorr &gt;= 70 or $lilsisCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Talk about how she's changing&quot;&gt;&gt;&lt;&lt;goto &quot;lilsistalk_gangchange&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
-&lt;&lt;linkreplace &quot;Hug her and promise to protect her&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; I'm here. I won't let this place take you. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;if $lilsisLove &lt; 100&gt;&gt;&lt;&lt;set $lilsisLove += 2&gt;&gt;&lt;&lt;/if&gt;&gt;
-	&lt;&lt;lilsis&gt;&gt; You promise? ...Okay. I'll believe you. &lt;&lt;/lilsis&gt;&gt;
-	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
-&lt;&lt;linkreplace &quot;Tell her it's okay to feel confused&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; This world is messed up. Whatever you feel... it doesn't make you bad. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;if $lilsisCorruption &lt; 100&gt;&gt;&lt;&lt;set $lilsisCorruption += 1&gt;&gt;&lt;&lt;/if&gt;&gt;
-	&lt;&lt;lilsis&gt;&gt; Thanks... that actually makes me feel a little better. &lt;&lt;/lilsis&gt;&gt;
-	&lt;em&gt;$namelilsis corruption increased slightly.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;link &quot;Just talk for a bit&quot;&gt;&gt;&lt;&lt;goto &quot;lilsistalk_general&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 
 [[Leave-&gt;hallway]]</tw-passagedata>
-<tw-passagedata pid="99954" name="liamtalkreact" tags="" position="100,100" size="100,100">&lt;&lt;liam&gt;&gt; Yeah? What's up. &lt;&lt;/liam&gt;&gt;
+<tw-passagedata pid="99954" name="liamtalkreact" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:40%;&quot;&gt;
+
+&lt;&lt;liam&gt;&gt; Yeah? What's up. &lt;&lt;/liam&gt;&gt;
 
 &lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
-&lt;&lt;liam&gt;&gt; People talk, you know. They say you’ve been taking it for others. Letting gang guys use you so someone else gets spared. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
-&lt;&lt;liam&gt;&gt; I won't lie... that messes with my head. Makes me look at you different. Makes me want to take control when you're around. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;liam&gt;&gt; That's... heavy. Brave, maybe. Stupid, maybe. I don't even know what to call it in this place. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;link &quot;Talk about you offering yourself to the gang&quot;&gt;&gt;&lt;&lt;goto &quot;liamtalk_offered&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
-&lt;&lt;liam&gt;&gt; You've seen a lot of ugly shit lately. I can tell. The way you look when gang stuff comes up... like you watched too much and didn't know what to do. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;if $liamdom &gt;= 50&gt;&gt;
-&lt;&lt;liam&gt;&gt; In this city, watching changes you. Makes you weaker. Or makes you honest about what you are. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;liam&gt;&gt; Don't let it rot you. Next time, move. Do something. Even if it's messy. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;link &quot;Talk about watching and freezing&quot;&gt;&gt;&lt;&lt;goto &quot;liamtalk_watched&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
-&lt;&lt;liam&gt;&gt; You look different. Not just tired. Like the gang's been putting hands on you in more ways than one. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
-&lt;&lt;liam&gt;&gt; If you need someone to tell you what to do... I can do that. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;liam&gt;&gt; If you need backup, say it. Don't just take it alone. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;if $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;link &quot;Talk about the gang getting to you&quot;&gt;&gt;&lt;&lt;goto &quot;liamtalk_passive&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-
 &lt;&lt;if $sentGfGangWork&gt;&gt;
-&lt;&lt;liam&gt;&gt; And about $namegf... sending her to work for Tray was rough. I get why we did it, but that kind of choice leaves marks. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;link &quot;Talk about $namegf working for Tray&quot;&gt;&gt;&lt;&lt;goto &quot;liamtalk_gfwork&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $liamdom &gt;= 70 or $liamsub &gt;= 70&gt;&gt;
+&lt;&lt;link &quot;Talk about where you two stand&quot;&gt;&gt;&lt;&lt;goto &quot;liamtalk_dynamic&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
-&lt;&lt;if $liamdom &gt;= 70&gt;&gt;
-&lt;&lt;liam&gt;&gt; Around me, you don't have to pretend to be the tough one all the time. I see through it. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;elseif $liamsub &gt;= 70&gt;&gt;
-&lt;&lt;liam&gt;&gt; I know I act weak sometimes... but I notice more than people think. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;/if&gt;&gt;
+&lt;&lt;link &quot;Just talk for a bit&quot;&gt;&gt;&lt;&lt;goto &quot;liamtalk_general&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 
-&lt;&lt;linkreplace &quot;Tell him it was necessary&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; I do what I have to. This city doesn't give clean choices. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;liam&gt;&gt; Yeah. I know. Just don't disappear in it. &lt;&lt;/liam&gt;&gt;
-&lt;&lt;/linkreplace&gt;&gt;
-&lt;&lt;if not $ts&gt;&gt;
-&lt;&lt;linkreplace &quot;Admit you don't mind his control&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; Maybe I don't hate it when you take control. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;set $liamdom += 2&gt;&gt;
-	&lt;&lt;set $playerCorruption += 1&gt;&gt;
-	&lt;&lt;liam&gt;&gt; ...Good. Then stop fighting it so much. &lt;&lt;/liam&gt;&gt;
-	&lt;em&gt;Liam dom increased.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-
-[[Back-&gt;liam]]</tw-passagedata>
+[[Back-&gt;liamtalkmenu]]</tw-passagedata>
 <tw-passagedata pid="99955" name="gftalkreact" tags="" position="100,100" size="100,100">&lt;&lt;if $gfGangcorr &lt; 40&gt;&gt;
 &lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
 &lt;&lt;elseif $gfGangcorr &lt; 70&gt;&gt;
@@ -28141,52 +28080,22 @@ He finishes deep inside you and slaps your ass.
 &lt;&lt;gf&gt;&gt; Hey... we should talk. For real. &lt;&lt;/gf&gt;&gt;
 
 &lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
-&lt;&lt;gf&gt;&gt; I heard what you've been doing around the gang. Offering yourself. Letting them use you. Why would you do that? &lt;&lt;/gf&gt;&gt;
-&lt;&lt;if $gfGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;gf&gt;&gt; It's twisted... but this place is twisted. Maybe we're both getting dragged into the same dirt. &lt;&lt;/gf&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;gf&gt;&gt; You're my boyfriend. I don't want to imagine you on your knees for those animals. It makes me sick and scared. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;link &quot;Talk about you offering yourself to the gang&quot;&gt;&gt;&lt;&lt;goto &quot;gftalk_offered&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
-&lt;&lt;gf&gt;&gt; I've seen that look on you. Like you've watched too much. Like you freeze when the gang takes what it wants. &lt;&lt;/gf&gt;&gt;
-&lt;&lt;if $gfGangcorr &gt;= 60&gt;&gt;
-&lt;&lt;gf&gt;&gt; I used to hate that. Now... I don't even know what normal feels like anymore. &lt;&lt;/gf&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;gf&gt;&gt; It hurts. I need to know you're still with me, not just watching me slip away. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;link &quot;Talk about you watching&quot;&gt;&gt;&lt;&lt;goto &quot;gftalk_watched&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
-&lt;&lt;gf&gt;&gt; You seem... changed. Like the gang broke something in you too. &lt;&lt;/gf&gt;&gt;
-&lt;&lt;gf&gt;&gt; If they're making you do things... tell me. Don't carry it alone. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;if $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;link &quot;Talk about the gang getting to you&quot;&gt;&gt;&lt;&lt;goto &quot;gftalk_passive&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
-
 &lt;&lt;if $sentGfGangWork&gt;&gt;
-&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
-&lt;&lt;gf&gt;&gt; And when you sent me to work for Tray... I hated you for it at first. Now I'm not sure what scares me more: that you did it, or that I got used to it. &lt;&lt;/gf&gt;&gt;
-&lt;&lt;elseif $gfGangcorr &gt;= 40&gt;&gt;
-&lt;&lt;gf&gt;&gt; Sending me to work for Tray changed things between us. I still think about it every time I walk in there. &lt;&lt;/gf&gt;&gt;
-&lt;&lt;else&gt;&gt;
-&lt;&lt;gf&gt;&gt; I still remember when you sent me to work for Tray. I did it for us... but it hurt. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;link &quot;Talk about her working for Tray&quot;&gt;&gt;&lt;&lt;goto &quot;gftalk_sentwork&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
+&lt;&lt;if $gfGangcorr &gt;= 70 or $gfCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Talk about how she's changing&quot;&gt;&gt;&lt;&lt;goto &quot;gftalk_gangchange&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 &lt;&lt;/if&gt;&gt;
 
-&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
-&lt;&lt;gf&gt;&gt; The gang's influence is all over me now. The way I dress, the way I think, the things I let happen... &lt;&lt;/gf&gt;&gt;
-&lt;&lt;elseif $gfCorruption &gt;= 60&gt;&gt;
-&lt;&lt;gf&gt;&gt; I'm not the same girl you met. This place changed me too. &lt;&lt;/gf&gt;&gt;
-&lt;&lt;/if&gt;&gt;
-
-&lt;&lt;linkreplace &quot;Hold her and apologize&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; I'm sorry. I'm trying to survive and I keep making ugly choices. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;if $gfLove &lt; 100&gt;&gt;&lt;&lt;set $gfLove += 2&gt;&gt;&lt;&lt;/if&gt;&gt;
-	&lt;&lt;gf&gt;&gt; Just... don't give up on us. &lt;&lt;/gf&gt;&gt;
-	&lt;em&gt;$namegf love increased.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
-&lt;&lt;linkreplace &quot;Say you both changed&quot;&gt;&gt;
-	&lt;&lt;player&gt;&gt; We both changed. Maybe that's the only way to survive here. &lt;&lt;/player&gt;&gt;
-	&lt;&lt;if $gfCorruption &lt; 100&gt;&gt;&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;/if&gt;&gt;
-	&lt;&lt;gf&gt;&gt; Yeah... maybe. That's what scares me. &lt;&lt;/gf&gt;&gt;
-	&lt;em&gt;$namegf corruption increased slightly.&lt;/em&gt;
-&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;link &quot;Just talk for a bit&quot;&gt;&gt;&lt;&lt;goto &quot;gftalk_general&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
 
 [[Leave-&gt;gnhallway]]</tw-passagedata>
 <tw-passagedata pid="100001" name="momroomGangTalk" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/ava/grope2.webp&quot; style=&quot;max-width:80%;&quot;&gt;
@@ -29254,6 +29163,2565 @@ She looks at you with wide eyes, but she doesn't run away.
 &lt;em&gt;$namelilsis gang corruption increased. Your corruption increased.&lt;/em&gt;
 
 [[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100100" name="momtalk_offered" tags="" position="100,100" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $momGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/avamidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/avahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;mom&gt;&gt; I heard things... people in the neighborhood talk. They say you've been putting yourself in danger for us. Even letting those gang men... use you. &lt;&lt;/mom&gt;&gt;
+
+&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;mom&gt;&gt; I don't know whether to cry or be proud. This world is sick... but you're still trying to protect us in your own way. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; It breaks my heart. You're my child. You shouldn't have to humiliate yourself like that for anyone. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;momtalk_step&quot;&gt;
+&lt;&lt;if not $ts&gt;&gt;
+&lt;&lt;link &quot;Say you did it to protect her&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I did it for you. For the family. If they take it out on me, they leave you alone. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;mom&gt;&gt; That's... so wrong, but... thank you. I hate that I understand it. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; My brave, stupid boy... come here. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momLove += 2&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Just promise me one thing — don't let them break who you are. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;if $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Admit you liked parts of it&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; ...I don't know if I can promise that. Some of it... messed with my head. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; Oh, $player... this place really is poisoning us. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+			&lt;em&gt;$namemom corruption increased.&lt;/em&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise her&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I promise. I'm still me. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; Good. Hold on to that. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say it felt confusing&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I didn't plan it... it just happened. And with this body, everything feels confusing. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Oh sweetie... I can only imagine. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;mom&gt;&gt; But I see the way they look at you now. And... maybe part of you sees it too. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; You don't have to explain yourself to me. You're still my child. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momLove += 1&gt;&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Just tell me... did they hurt you? &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say it wasn't all bad&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Not always. That's what scares me. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; ...Then we need to be careful. This city twists feelings. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momCorruption += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say you hated it&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I hated it. I just didn't know how to stop it. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; Then we'll find a way. Together. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit you didn't hate it (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Honestly... it was humiliating. But part of me didn't hate it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;mom&gt;&gt; ...You're serious? God... what is this place doing to us? &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I shouldn't say this... but I understand more than I want to. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; $player... that's not something a mother wants to hear. But I'm glad you're honest with me. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momCorruption += 2&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namemom corruption increased.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Just... don't let them take everything from you. Even if you give them your body, keep something for yourself. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod quietly&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Yeah... I'll try. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; That's all I can ask. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;momtalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100101" name="momtalk_watched" tags="" position="100,100" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $momGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/avamidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/avahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;mom&gt;&gt; Can I be honest? It hurts when you just stand there and watch. When those men touch us... I see your eyes. You freeze. &lt;&lt;/mom&gt;&gt;
+
+&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;mom&gt;&gt; Maybe part of me understands now. This place changes people. But don't lose yourself completely, okay? &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; I need you to be strong for this family. Even when it's ugly. Especially then. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;momtalk_step&quot;&gt;
+&lt;&lt;link &quot;Apologize&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm sorry, mom. I froze. I hated myself for it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I know... fear does that. I just needed to say it out loud. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 2&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Ask how she feels about it now&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; How I feel? Confused. Angry. Sometimes... ashamed of things I shouldn't be ashamed of. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say you couldn't look away&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I froze... but part of me also couldn't look away. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; $player... that's... I don't know what to do with that. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise to act next time&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Next time I'll do something. Anything. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; That's all I want. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit it turned you on (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I know it's wrong... but seeing it did something to me. I couldn't help it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;mom&gt;&gt; ...You're not the only one this city twisted, you know. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;mom&gt;&gt; That scares me. But at least you're honest. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; $player! ...God. I don't even know what to say to that. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momCorruption += 2&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namemom corruption increased.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; We can't let this place turn us into monsters... can we? &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say maybe it's too late&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Maybe it already did. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; ...Maybe. But we're still talking. That means something. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you felt powerless&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I wanted to do something... but in this body, I just felt small and powerless. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Oh honey... I know that feeling too well. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 2&gt;&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Maybe that's why this place is so cruel. It makes all of us feel small. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Yeah... but we still have each other. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; We do. And I'm not letting go. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;momtalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100102" name="momtalk_passive" tags="" position="100,100" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $momGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/avamidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/avahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;mom&gt;&gt; You've been different lately. Quieter. Ashamed. Like the gang has gotten into your head too. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;mom&gt;&gt; If they're hurting you... you can tell me. I'm still your mother. &lt;&lt;/mom&gt;&gt;
+
+&lt;div id=&quot;momtalk_step&quot;&gt;
+&lt;&lt;link &quot;Say you're handling it&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm handling it. Don't worry about me. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; That's exactly what someone who's not handling it would say. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 1&gt;&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; You don't have to be tough in front of me. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;if $ts&gt;&gt;
+		&lt;&lt;linkreplace &quot;Admit it's harder in this body&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; It's harder than I let on. This body... it changes how they treat me. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; Then we learn how to survive it. Together. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;linkreplace &quot;Sigh and nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; ...Yeah. Maybe you're right. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; I usually am. Come here. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit the gang broke something in you (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; They didn't just hurt me. They... changed something in me. Sometimes I still think about it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;mom&gt;&gt; ...I know that feeling. When shame and something else get tangled up. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Oh, $player... I'm so sorry. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namemom corruption increased.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Does it make you hate yourself? &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say you don't know anymore&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I don't even know anymore. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; Then let me hate it for you, until you figure it out. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Tell her they treat you like a girl&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; They don't even see me as a man anymore. They treat me like... like a girl. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; That must be so confusing... and scary. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 1&gt;&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; But listen to me — whatever they call you, you're mine. And I love you. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Thank her&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Thanks, mom. I needed to hear that. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;set $momLove += 1&gt;&gt;
+			&lt;em&gt;$namemom love increased.&lt;/em&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;momtalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100103" name="momtalk_debt" tags="" position="100,100" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $momGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/avamidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/avahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $debtMomTaken&gt;&gt;
+&lt;&lt;mom&gt;&gt; After they took me for that debt... I still think about it. I don't blame you for everything, but it changed me. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $debtBigsisTaken or $debtLilsisTaken&gt;&gt;
+&lt;&lt;mom&gt;&gt; When they dragged one of the girls away because of the debt... this house felt broken. I don't ever want to feel that helpless again. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;momtalk_step&quot;&gt;
+&lt;&lt;link &quot;Apologize for not paying in time&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I should've found the money. I'm sorry. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Money... like it grows on trees in this place. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I just don't want it to happen again. To any of us. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 2&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Next time the debt comes up... we decide together. No more surprises. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say maybe the gang can be useful&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Maybe... we can also use the gang instead of only fearing them. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+			&lt;&lt;mom&gt;&gt; ...I hate that I know what you mean. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;else&gt;&gt;
+			&lt;&lt;mom&gt;&gt; That scares me, $player. Don't think like them. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;/if&gt;&gt;
+			&lt;&lt;set $momCorruption += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+		&lt;&lt;linkreplace &quot;Agree with her&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Together. No more surprises. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; Good. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say it was the only option (cold)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I did what I had to. The debt had to be paid somehow. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $debtMomTaken&gt;&gt;
+	&lt;&lt;mom&gt;&gt; &quot;Somehow&quot;? $player... it was me they took. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Easy to say when it wasn't you being dragged away. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Just look me in the eyes and tell me you'll try harder next time. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Tell her you will&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I will. I mean it. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; ...Okay. That's enough for now. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you felt helpless too&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I felt helpless too. I'm trying to hold this family together and it keeps falling apart. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I know, sweetie. This place is cruel to all of us. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 2&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;momtalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100104" name="momtalk_sentwork" tags="" position="100,100" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $momGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/avamidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/avahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;mom&gt;&gt; Sending the girls to work around those men... I know we needed money. I just hate what this place makes us do. &lt;&lt;/mom&gt;&gt;
+
+&lt;div id=&quot;momtalk_step&quot;&gt;
+&lt;&lt;link &quot;Say it was for survival&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; We were drowning. I didn't like it either, but we needed food and rent money. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I know. I know. I just hate seeing them come back with that look in their eyes. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 1&gt;&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;if $sentLilsisBarWork&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Especially $namelilsis... she's too young for that place. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;mom&gt;&gt; $namebigsis acts tough, but I can tell it gets to her. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise to find another way&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I'll find another way. I promise. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; Please do. &lt;&lt;/mom&gt;&gt;
+			&lt;&lt;set $momLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say they can handle it (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; They can handle it. Honestly... maybe it's good they learn how this place works. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;mom&gt;&gt; That's a horrible thing to say... and maybe that's why it sounds true. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; $player... listen to yourself. That place is changing you. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momCorruption += 2&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namemom corruption increased.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Just don't turn into one of those men who thinks girls are only useful for one thing. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Smirk and stay quiet&quot;&gt;&gt;
+			You don't answer. $namemom looks at you for a long moment, then sighs.
+			&lt;&lt;mom&gt;&gt; ...That's what I was afraid of. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you know what it's like now&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I know what it's like to be looked at in that place. It's not easy. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Oh sweetie... I forget sometimes how much this city has put on you too. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 2&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;momtalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100105" name="momtalk_gangchange" tags="" position="100,100" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $momGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/avamidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/avahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;mom&gt;&gt; The truth is... the gang's influence is everywhere now. Even in my head. Sometimes I catch myself thinking things I shouldn't. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;elseif $momCorruption &gt;= 60&gt;&gt;
+&lt;&lt;mom&gt;&gt; This city is messing with all of us. I feel it in myself too... I'm not as innocent as I used to be. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; I feel like the world around us is getting darker. And it's pulling us with it. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;momtalk_step&quot;&gt;
+&lt;&lt;link &quot;Tell her she's still herself&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You're still you, mom. Don't let this place convince you otherwise. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; You always know what to say... even when I'm not sure I believe it. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 2&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Maybe if we keep reminding each other who we were... we won't lose it completely. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Hold her hand&quot;&gt;&gt;
+			You take her hand. She squeezes back.
+			&lt;&lt;mom&gt;&gt; Thank you, sweetie. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Tell her it's okay to change (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe changing isn't bad. Maybe it's just... surviving. You can let go a little. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Let go... sometimes that sounds so tempting. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;mom&gt;&gt; When they look at me, when they talk to me like that... part of me likes it. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momGangcorr += 2&gt;&gt;&lt;&lt;if $momGangcorr &gt; 100&gt;&gt;&lt;&lt;set $momGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I don't know... maybe you're right. Fighting it every day is exhausting. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momCorruption += 1&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;em&gt;$namemom became more corrupt.&lt;/em&gt;
+	&lt;div id=&quot;momtalk_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;mom&gt;&gt; Just don't push me somewhere I can't come back from, okay? &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say you'll be there with her&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I'll be there. Whatever happens. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;mom&gt;&gt; ...That's what scares me and comforts me at the same time. &lt;&lt;/mom&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you've changed too&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I've changed too. Look at me. Sometimes I don't recognize myself either. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Oh, $player... &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Then maybe we just need to learn who we are now. Together. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 1&gt;&gt;&lt;&lt;set $momCorruption += 1&gt;&gt;
+	&lt;em&gt;You both feel closer.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;momtalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100106" name="momtalk_general" tags="" position="100,100" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $momGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/avamidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/avahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;mom&gt;&gt; It's nice to just talk for a moment. No gang, no debt, no screaming. Just us. &lt;&lt;/mom&gt;&gt;
+
+&lt;div id=&quot;momtalk_step&quot;&gt;
+&lt;&lt;link &quot;Ask if she's okay&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Are you really okay, mom? &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I don't know anymore. Some days I feel fine. Some days I feel like I'm not myself. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I'm holding on. For you. For this family. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $momLove += 1&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 50&gt;&gt;
+&lt;&lt;link &quot;Flirt with her a little (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You know... you're still really beautiful, mom. Even in all this mess. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momCorruption &gt;= 50 or $momGangcorr &gt;= 50&gt;&gt;
+	&lt;&lt;mom&gt;&gt; $player... you shouldn't say that. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;mom&gt;&gt; ...But thank you. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momCorruption += 1&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Sweetie... that's a strange thing to say. But... thank you, I guess. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;em&gt;$namemom corruption increased slightly.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Talk about your body changes&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#momtalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; It's weird... living in this body. People look at me differently. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;mom&gt;&gt; I noticed. Just remember, no matter what body you're in, you're my child. &lt;&lt;/mom&gt;&gt;
+	&lt;&lt;set $momLove += 1&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;momtalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100200" name="helentalkmenu" tags="" position="100,100" size="100,100">&lt;&lt;if $helenGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;elseif $helenGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/others/gn/kiannaflash.webm&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;video autoplay muted loop style=&quot;max-width:60%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannaflash.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;Love&quot;&gt;\
+    &lt;span class=&quot;bar-label&quot;&gt;&lt;b&gt;Helen Love&lt;/b&gt;&lt;/span&gt;&lt;br&gt;\
+    &lt;&lt;print '&lt;progress class=&quot;custom-gauge-love&quot; value=&quot;' + $helenLove + '&quot; max=&quot;100&quot;&gt;&lt;/progress&gt;'&gt;&gt;
+&lt;/div&gt;\
+&lt;div id=&quot;Corruption&quot;&gt;\
+    &lt;span class=&quot;bar-label&quot;&gt;&lt;b&gt;Helen Corruption&lt;/b&gt;&lt;/span&gt;&lt;br&gt;\
+    &lt;&lt;print '&lt;progress class=&quot;custom-gauge-corruption&quot; value=&quot;' + $helenCorruption + '&quot; max=&quot;100&quot;&gt;&lt;/progress&gt;'&gt;&gt;
+&lt;/div&gt;\
+&lt;&lt;if $gnUnlocked&gt;&gt;\
+&lt;div id=&quot;gangCorr&quot;&gt;\
+    &lt;span class=&quot;bar-label&quot;&gt;&lt;b&gt;Helen Gang Corruption&lt;/b&gt;&lt;/span&gt;&lt;br&gt;\
+    &lt;&lt;print '&lt;progress class=&quot;custom-gauge-gangCorr&quot; value=&quot;' + $helenGangcorr + '&quot; max=&quot;100&quot;&gt;&lt;/progress&gt;'&gt;&gt;
+&lt;/div&gt;\
+&lt;&lt;/if&gt;&gt;\
+
+&lt;&lt;linkreplace &quot;Casual talk&quot;&gt;&gt;
+&lt;&lt;if $energy &gt;=10&gt;&gt;\
+&lt;&lt;goto &quot;helentalk&quot;&gt;&gt;\
+&lt;&lt;else&gt;&gt;\
+You are too tired (need at least 10 energy).
+&lt;&lt;/if&gt;&gt;\
+&lt;&lt;/linkreplace&gt;&gt;\
+
+&lt;&lt;if $badNeighborhoodUnlocked&gt;&gt;\
+&lt;&lt;linkreplace &quot;Talk about the gang&quot;&gt;&gt;\
+&lt;&lt;if $helenGangcorr &lt;= 0&gt;&gt;\
+        Helen doesn't seem interested in talking about the gang anymore.
+        &lt;em&gt;Helen's gang corruption is already at 0.&lt;/em&gt;
+		&lt;&lt;elseif $energy &gt;=20&gt;&gt;\
+&lt;&lt;goto &quot;helendeeptalk&quot;&gt;&gt;\
+		&lt;&lt;else&gt;&gt;\
+		You are too tired (need at least 20 energy).
+		&lt;&lt;/if&gt;&gt;\
+&lt;&lt;/linkreplace&gt;&gt;\
+&lt;&lt;/if&gt;&gt;\
+
+&lt;&lt;linkreplace &quot;Talk seriously&quot;&gt;&gt;
+&lt;&lt;goto &quot;helentalkreact&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+&lt;&lt;if not $ts and $playerCorruption &gt;= 40&gt;&gt;
+&lt;&lt;linkreplace &quot;Sneaky actions...&quot;&gt;&gt;
+&lt;&lt;goto &quot;helenSabotage&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 70 and $helenCorruption &gt;= 60 and not $helenBrothelWork&gt;&gt;
+&lt;&lt;linkreplace &quot;Convince her to work at the brothel&quot;&gt;&gt;
+&lt;&lt;goto &quot;helenBrothelSend&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Actions-&gt;helenaction]]
+[[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100210" name="helendeeptalk" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+
+&lt;&lt;helen&gt;&gt; The gang... yeah. Hard not to think about them when they're everywhere. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;helen&gt;&gt; At first I was scared of them. Now... I don't know. Fear does weird things to you. &lt;&lt;/helen&gt;&gt;
+
+&lt;&lt;if $helenGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;helen&gt;&gt; Sometimes I catch myself watching them. The confidence. The way they just take what they want. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;helen&gt;&gt; That should disgust me. It doesn't always. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;helen&gt;&gt; I just want my family to stay safe. But in this place, &quot;safe&quot; feels like a joke. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;helendeeptalk_step&quot;&gt;
+&lt;&lt;link &quot;Tell her to stay careful&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#helendeeptalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Just don't let them get in your head, Helen. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Easy to say. Harder to do when they smile at you like that. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;em&gt;Helen trust increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say maybe they aren't all bad (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#helendeeptalk_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe they're not all bad. Some of them know how to make a woman feel alive. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $helenGangcorr &gt;= 50&gt;&gt;
+	&lt;&lt;helen&gt;&gt; ...You sound like a bad influence, $player. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Maybe that's why I don't mind talking to you. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;helen&gt;&gt; That's a dangerous way to think. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $helenGangcorr += 2&gt;&gt;&lt;&lt;if $helenGangcorr &gt; 100&gt;&gt;&lt;&lt;set $helenGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;em&gt;Helen gang corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100211" name="helentalkreact" tags="" position="100,100" size="100,100">&lt;&lt;if $helenGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
+&lt;&lt;elseif $helenGangcorr &lt; 70&gt;&gt;
+&lt;video autoplay muted loop style=&quot;max-width:50%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannaflash.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+&lt;&lt;else&gt;&gt;
+&lt;video autoplay muted loop style=&quot;max-width:60%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannaflash.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;helen&gt;&gt; You look like you want to say something serious. So say it. &lt;&lt;/helen&gt;&gt;
+
+&lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;link &quot;Talk about you offering yourself to the gang&quot;&gt;&gt;&lt;&lt;goto &quot;helentalk_offered&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;link &quot;Talk about watching and freezing&quot;&gt;&gt;&lt;&lt;goto &quot;helentalk_watched&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;link &quot;Talk about the gang using you&quot;&gt;&gt;&lt;&lt;goto &quot;helentalk_passive&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $sentHelenBrothel or $helenBrothelWork&gt;&gt;
+&lt;&lt;link &quot;Talk about her working at the brothel&quot;&gt;&gt;&lt;&lt;goto &quot;helentalk_brothel&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $sentGfGangWork&gt;&gt;
+&lt;&lt;link &quot;Talk about $namegf working for the gang&quot;&gt;&gt;&lt;&lt;goto &quot;helentalk_gfwork&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $helenGangcorr &gt;= 70 or $helenCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Talk about how she's changing&quot;&gt;&gt;&lt;&lt;goto &quot;helentalk_gangchange&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Just talk for a bit&quot;&gt;&gt;&lt;&lt;goto &quot;helentalk_general&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+[[Leave-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100212" name="helentalk_offered" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+
+&lt;&lt;helen&gt;&gt; I've heard rumors. That you let the gang use you. That you offered yourself. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;helen&gt;&gt; I don't know if I should call you brave or broken. &lt;&lt;/helen&gt;&gt;
+
+&lt;div id=&quot;ht_step&quot;&gt;
+&lt;&lt;if not $ts&gt;&gt;
+&lt;&lt;link &quot;Say you did what you had to do&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I did what I had to. In this place, clean choices don't exist. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; ...Yeah. I know that better than most. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;div id=&quot;ht_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;helen&gt;&gt; But don't make a habit of destroying yourself for everyone else. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;if $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Admit part of you liked it&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; That's the problem. Part of me didn't hate it. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;helen&gt;&gt; ...Welcome to the club. This place messes with your head like that. &lt;&lt;/helen&gt;&gt;
+			&lt;&lt;set $helenCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say you hated it&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I hated every second. But I'd do it again if I had to. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;helen&gt;&gt; That scares me more than if you liked it. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say it was confusing&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; In this body... everything is confusing. I didn't know how to handle it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; I can imagine. People see what they want to see. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;div id=&quot;ht_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;helen&gt;&gt; Just don't let them decide who you are. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I'm trying. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;helen&gt;&gt; Trying is enough. For now. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Smirk and say it wasn't so bad (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Honestly? It wasn't so bad. Humbling, but... not bad. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Hah. You're getting comfortable in the dirt. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;if $helenGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Can't say I don't understand. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $helenCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Helen corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;helentalkreact]]
+[[Leave-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100213" name="helentalk_watched" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+
+&lt;&lt;helen&gt;&gt; I've noticed the way you look when the gang does... what it does. Like you freeze. Like you watch. &lt;&lt;/helen&gt;&gt;
+
+&lt;div id=&quot;ht_step&quot;&gt;
+&lt;&lt;link &quot;Apologize&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm sorry. I should've acted. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Maybe. But this place freezes everyone sometimes. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;div id=&quot;ht_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;helen&gt;&gt; Just don't turn into the kind of person who only watches. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I won't. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;helen&gt;&gt; Good. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit it was hard to look away (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I froze... and yeah, part of me couldn't look away. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; That's honest. Twisted, but honest. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Helen corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you felt powerless&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I felt powerless. Like I couldn't do anything. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; I know that feeling. Too well. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;em&gt;Helen trust increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;helentalkreact]]
+[[Leave-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100214" name="helentalk_passive" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+
+&lt;&lt;helen&gt;&gt; You look different lately. Like the gang got under your skin too. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;helen&gt;&gt; Did they make you do things? &lt;&lt;/helen&gt;&gt;
+
+&lt;div id=&quot;ht_step&quot;&gt;
+&lt;&lt;link &quot;Admit it happened&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Yeah. They did. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; ...Damn. I'm sorry. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;div id=&quot;ht_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;helen&gt;&gt; This place takes bites out of everyone. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say it changed you&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; It changed me. I can't pretend it didn't. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;helen&gt;&gt; Then don't pretend. Just decide what you do with it. &lt;&lt;/helen&gt;&gt;
+			&lt;&lt;set $helenCorruption += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say you're trying to move on&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I'm trying to move on. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;helen&gt;&gt; That's all anyone can do here. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say they treat you like a girl now&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; They don't treat me like a man anymore. Not after... everything. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; That must mess with your head. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;helen&gt;&gt; For what it's worth... I still see you. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 2&gt;&gt;
+	&lt;em&gt;Helen trust increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;helentalkreact]]
+[[Leave-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100215" name="helentalk_brothel" tags="" position="100,100" size="100,100">&lt;video autoplay muted loop style=&quot;max-width:60%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannaflash.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $helenBrothelWork&gt;&gt;
+&lt;&lt;helen&gt;&gt; So... the brothel thing. You really pushed me into that. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;helen&gt;&gt; About that brothel talk... it stuck in my head. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;ht_step&quot;&gt;
+&lt;&lt;link &quot;Ask how she feels about it&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;if $helenGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Honestly? Part of me hates it. Part of me feels... wanted. Alive. Like people finally see me. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;helen&gt;&gt; It's humiliating. But money is money, and this place doesn't give us many options. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;div id=&quot;ht_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;helen&gt;&gt; Just don't look at me like I'm trash for it. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say you don't&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I don't. I swear. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;helen&gt;&gt; ...Okay. Good. &lt;&lt;/helen&gt;&gt;
+			&lt;&lt;set $helenLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say she was made for it (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You looked natural there. Like you were made to be wanted. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $helenGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;helen&gt;&gt; ...That's a filthy thing to say. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Why did it make me smile? &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenGangcorr += 2&gt;&gt;&lt;&lt;if $helenGangcorr &gt; 100&gt;&gt;&lt;&lt;set $helenGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;helen&gt;&gt; $player... don't talk to me like that. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $helenCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Helen corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you understand the humiliation&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I know what it's like to be used for someone else's pleasure. It's not nothing. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Yeah... you really do know. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;em&gt;Helen trust increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;helentalkreact]]
+[[Leave-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100216" name="helentalk_gfwork" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+
+&lt;&lt;helen&gt;&gt; $namegf working for those gang guys... I still don't know how to feel about that. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;helen&gt;&gt; I'm her mother. I should've stopped it. &lt;&lt;/helen&gt;&gt;
+
+&lt;div id=&quot;ht_step&quot;&gt;
+&lt;&lt;link &quot;Say you had no choice&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; We didn't have a choice. It was that or worse. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; That's what everyone says in this place. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Doesn't make it easier to swallow. &lt;&lt;/helen&gt;&gt;
+	&lt;div id=&quot;ht_step2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;helen&gt;&gt; Just... don't let her become nothing but a thing to them. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise to watch out for her&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I'll watch out for her. I promise. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;set $helenLove += 1&gt;&gt;
+			&lt;&lt;helen&gt;&gt; You better. &lt;&lt;/helen&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say she seems to handle it (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; She handles it better than you think. Maybe even likes parts of it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Don't say that about my daughter. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;if $helenGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;helen&gt;&gt; ...Even if part of me is afraid it's true. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $helenCorruption += 1&gt;&gt;
+	&lt;em&gt;Helen corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;helentalkreact]]
+[[Leave-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100217" name="helentalk_gangchange" tags="" position="100,100" size="100,100">&lt;video autoplay muted loop style=&quot;max-width:60%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannaflash.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $helenGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;helen&gt;&gt; I can feel myself changing. The way I look, the way I think, what I want... it's not the old me. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;helen&gt;&gt; This place is changing me. I catch myself thinking things the old me would never think. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;ht_step&quot;&gt;
+&lt;&lt;link &quot;Tell her she's still in control&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You're still in control. You can decide who you become. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; That's sweet. Maybe even true. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;em&gt;Helen trust increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say the new her is exciting (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe the new you is more honest. More alive. I like it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; You're dangerous when you talk like that. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;if $helenGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;helen&gt;&gt; ...And I kind of like dangerous now. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $helenCorruption += 1&gt;&gt;&lt;&lt;set $helenGangcorr += 1&gt;&gt;
+	&lt;em&gt;Helen corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you understand change&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Believe me... I know what it feels like to change into someone you didn't expect. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Yeah. You really do. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;em&gt;Helen trust increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;helentalkreact]]
+[[Leave-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100218" name="helentalk_general" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/kiannatalk.jpg&quot; style=&quot;max-width:60%;&quot;&gt;
+
+&lt;&lt;helen&gt;&gt; It's weird... but talking to you makes this place feel almost normal. &lt;&lt;/helen&gt;&gt;
+
+&lt;div id=&quot;ht_step&quot;&gt;
+&lt;&lt;link &quot;Ask how she's holding up&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; How are you really holding up, Helen? &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $helenGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Some days I feel scared. Some days I feel... excited. That scares me more. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;helen&gt;&gt; I'm surviving. That's the best word for it. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $helenLove += 1&gt;&gt;
+	&lt;em&gt;Helen trust increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 50&gt;&gt;
+&lt;&lt;link &quot;Flirt a little (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#ht_step&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You know, Helen... you're making &quot;surviving&quot; look really good. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $helenCorruption &gt;= 50&gt;&gt;
+	&lt;&lt;helen&gt;&gt; ...You're trouble. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;helen&gt;&gt; But I don't mind trouble as much as I used to. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;set $helenCorruption += 1&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;helen&gt;&gt; Haha... careful, $player. &lt;&lt;/helen&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;em&gt;Helen corruption increased slightly.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;helentalkreact]]
+[[Leave-&gt;helentalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100300" name="lilsisflashsub1" tags="" position="100,100" size="100,100">$namelilsis blushes but lifts her top for you anyway.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/daisy/barshow2.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $lilsisGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; Like this? The gang guys like when I show off fast... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; D-don't stare too much... this is embarrassing. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $lilsisGangcorr += 1&gt;&gt;&lt;&lt;if $lilsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $lilsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;em&gt;$namelilsis gang corruption increased.&lt;/em&gt;
+
+[[Back-&gt;lilsisfuck1]]</tw-passagedata>
+<tw-passagedata pid="100301" name="lilsisbjsub1" tags="" position="100,100" size="100,100">$namelilsis gets on her knees in front of you without much resistance.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/daisy/blowjob1.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $lilsisGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; Mmm... I'm getting used to this... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; J-just don't tell anyone, okay? &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $lilsisCorruption += 1&gt;&gt;&lt;&lt;if $lilsisCorruption &gt; 100&gt;&gt;&lt;&lt;set $lilsisCorruption = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;em&gt;$namelilsis corruption increased.&lt;/em&gt;
+
+[[Back-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100302" name="lilsisfucksub1" tags="" position="100,100" size="100,100">$namelilsis lies back and lets you take her.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/daisy/fuck1.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $lilsisGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; Ahh... I don't even know who's supposed to have me anymore... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; Be gentle... okay? &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $lilsisCorruption += 1&gt;&gt;&lt;&lt;if $lilsisCorruption &gt; 100&gt;&gt;&lt;&lt;set $lilsisCorruption = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;em&gt;$namelilsis corruption increased.&lt;/em&gt;
+
+[[Back-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100303" name="lilsiswatchgang1" tags="" position="100,100" size="100,100">You tell $namelilsis to stay put when a gang member walks in.
+
+&lt;&lt;player&gt;&gt; Go on. Show him you're a good girl now. &lt;&lt;/player&gt;&gt;
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/daisy/gang1.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+$namelilsis looks at you, confused and flushed, then obeys. The gang member laughs and takes what he wants while you watch.
+
+&lt;&lt;if $lilsisGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; S-see...? I can be good... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; $player... why are you making me do this...? &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $lilsisGangcorr += 3&gt;&gt;&lt;&lt;if $lilsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $lilsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
+&lt;em&gt;$namelilsis gang corruption increased.&lt;/em&gt;
+
+[[Back-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100310" name="gfflashsub1" tags="" position="100,100" size="100,100">$namegf gives you a weak smile and shows off her body for you.
+
+&lt;video autoplay muted loop style=&quot;max-width:70%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/ariachange.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $gfGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;gf&gt;&gt; They make me show off all the time now... I guess I'm getting good at it. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; This feels so weird... but I don't even know why I listened. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $gfGangcorr += 1&gt;&gt;&lt;&lt;if $gfGangcorr &gt; 100&gt;&gt;&lt;&lt;set $gfGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;em&gt;$namegf gang corruption increased.&lt;/em&gt;
+
+[[Back-&gt;gfaction]]</tw-passagedata>
+<tw-passagedata pid="100311" name="gfbjsub1" tags="" position="100,100" size="100,100">$namegf kneels down in front of you, obedient and quiet.
+
+&lt;video autoplay muted loop style=&quot;max-width:70%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/ariablowjob2.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $gfGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;gf&gt;&gt; Mmm... at least it's you this time... &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; I can't believe I'm doing this so easily now... &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;if $gfCorruption &gt; 100&gt;&gt;&lt;&lt;set $gfCorruption = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;em&gt;$namegf corruption increased.&lt;/em&gt;
+
+[[Back-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100312" name="gffucksub1" tags="" position="100,100" size="100,100">$namegf pulls you close and lets you take her.
+
+&lt;video autoplay muted loop style=&quot;max-width:70%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/ariafuck1.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $gfGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;gf&gt;&gt; God... my body just gives in now... &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; Just... be here with me, okay? &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;if $gfCorruption &gt; 100&gt;&gt;&lt;&lt;set $gfCorruption = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;em&gt;$namegf corruption increased.&lt;/em&gt;
+
+[[Back-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100313" name="gfwatchgang1" tags="" position="100,100" size="100,100">You tell $namegf to be a &quot;good girl&quot; for the gang when a black gang member steps up.
+
+&lt;&lt;player&gt;&gt; Go on. Give him what he wants. I'll be right here. &lt;&lt;/player&gt;&gt;
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/ariagang1.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+$namegf hesitates, then obeys as he grabs her. You watch the whole thing, your stomach twisting with jealousy and arousal.
+
+&lt;&lt;if $gfGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;gf&gt;&gt; Don't look at me like that... you told me to... &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; $player... why are you just watching...? &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $gfGangcorr += 3&gt;&gt;&lt;&lt;if $gfGangcorr &gt; 100&gt;&gt;&lt;&lt;set $gfGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
+&lt;em&gt;$namegf gang corruption increased.&lt;/em&gt;
+
+[[Back-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100320" name="helenbjsub1" tags="" position="100,100" size="100,100">Helen smirks and drops to her knees.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannabj.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $helenGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;helen&gt;&gt; Mmm... you like that? I've had plenty of practice lately. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;helen&gt;&gt; God... I can't believe how easy this feels now. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $helenCorruption += 1&gt;&gt;&lt;&lt;if $helenCorruption &gt; 100&gt;&gt;&lt;&lt;set $helenCorruption = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;em&gt;Helen corruption increased.&lt;/em&gt;
+
+[[Back-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100321" name="helenfucksub1" tags="" position="100,100" size="100,100">Helen pulls you close and gives in without hesitation.
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannafuck.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+&lt;&lt;if $helenGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;helen&gt;&gt; Fuck... just don't pretend this is innocent anymore. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;helen&gt;&gt; We really shouldn't... but I want it. &lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $helenCorruption += 1&gt;&gt;&lt;&lt;if $helenCorruption &gt; 100&gt;&gt;&lt;&lt;set $helenCorruption = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;em&gt;Helen corruption increased.&lt;/em&gt;
+
+[[Back-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100322" name="helenwatchgang1" tags="" position="100,100" size="100,100">You nod toward the black gang member in the room.
+
+&lt;&lt;player&gt;&gt; Give him what he wants, Helen. I'll watch. &lt;&lt;/player&gt;&gt;
+
+&lt;video autoplay muted loop style=&quot;max-width:80%;&quot;&gt;
+  &lt;source src=&quot;img/others/gn/kiannagang.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;/video&gt;
+
+Helen hesitates only a second before the gang member pulls her in. You stay there, watching her get used right in front of you.
+
+&lt;&lt;if $helenGangcorr &gt;= 80&gt;&gt;
+&lt;&lt;helen&gt;&gt; Mmm... you like watching me like this, don't you? &lt;&lt;/helen&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;helen&gt;&gt; $player... this is so messed up... &lt;&lt;/helen&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;set $helenGangcorr += 3&gt;&gt;&lt;&lt;if $helenGangcorr &gt; 100&gt;&gt;&lt;&lt;set $helenGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
+&lt;em&gt;Helen gang corruption increased.&lt;/em&gt;
+
+[[Back-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100400" name="liamtalkmenu" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:40%;&quot;&gt;
+
+&lt;div id=&quot;Dom&quot;&gt;\
+    &lt;span class=&quot;bar-label&quot;&gt;&lt;b&gt;Liam Dom&lt;/b&gt;&lt;/span&gt;&lt;br&gt;\
+    &lt;&lt;print '&lt;progress class=&quot;custom-gauge-corruption&quot; value=&quot;' + $liamdom + '&quot; max=&quot;100&quot;&gt;&lt;/progress&gt;'&gt;&gt;
+&lt;/div&gt;\
+&lt;div id=&quot;Sub&quot;&gt;\
+    &lt;span class=&quot;bar-label&quot;&gt;&lt;b&gt;Liam Sub&lt;/b&gt;&lt;/span&gt;&lt;br&gt;\
+    &lt;&lt;print '&lt;progress class=&quot;custom-gauge-love&quot; value=&quot;' + $liamsub + '&quot; max=&quot;100&quot;&gt;&lt;/progress&gt;'&gt;&gt;
+&lt;/div&gt;\
+
+&lt;&lt;liam&gt;&gt; Yeah? What's on your mind? &lt;&lt;/liam&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Casual talk&quot;&gt;&gt;
+&lt;&lt;if $energy &gt;=10&gt;&gt;\
+&lt;&lt;goto &quot;liamtalk1&quot;&gt;&gt;\
+&lt;&lt;else&gt;&gt;\
+You are too tired (need at least 10 energy).
+&lt;&lt;/if&gt;&gt;\
+&lt;&lt;/linkreplace&gt;&gt;\
+
+&lt;&lt;linkreplace &quot;Talk seriously&quot;&gt;&gt;
+&lt;&lt;goto &quot;liamtalkreact&quot;&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+[[Back-&gt;liam]]</tw-passagedata>
+<tw-passagedata pid="100500" name="bigsistalk_offered" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $bigsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/kendramidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/kendrahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;bigsis&gt;&gt; I've heard what you've been doing. Taking shit for us. Letting those assholes use you. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; It's fucked up... but also kinda hot in a messed-up way. Guess we're both getting ruined by this place. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Don't play hero like that. You're stupid... but... I didn't hate it. Nobody ever did that for me before. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;bstep&quot;&gt;
+&lt;&lt;if not $ts&gt;&gt;
+&lt;&lt;link &quot;Say you'd do it again&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'd do it again. You're my sister. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...Idiot. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 2&gt;&gt;
+	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
+	&lt;div id=&quot;bstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;bigsis&gt;&gt; Just don't make me owe you something I can't repay. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;if $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say maybe you liked it&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Maybe I didn't hate it as much as I should've. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;bigsis&gt;&gt; ...Hah. You're even more messed up than me. &lt;&lt;/bigsis&gt;&gt;
+			&lt;&lt;set $bigsisCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;linkreplace &quot;Tell her family comes first&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Family comes first. Always. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;bigsis&gt;&gt; ...Yeah. Okay. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say it was humiliating&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; It was humiliating. But I didn't know what else to do. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Yeah... I know that feeling. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;div id=&quot;bstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;bigsis&gt;&gt; This place makes everyone swallow their pride. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Yeah. It really does. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;bigsis&gt;&gt; ...At least you're still here. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Grin and say it wasn't that bad (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Wasn't that bad. Maybe I'm tougher than you think. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Tougher? Or just getting used to being their bitch? &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namebigsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;bigsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100501" name="bigsistalk_watched" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $bigsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/kendramidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/kendrahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;bigsis&gt;&gt; You know what pisses me off? When you just watch. Like back there. Eyes all over me while they... whatever. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; At least admit you liked it, perv. I can see it on your face. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; If you're gonna stand there, at least don't look so damn helpless. It makes me feel even worse. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;bstep&quot;&gt;
+&lt;&lt;link &quot;Apologize&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You're right. I should've done something. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Damn right you should've. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;div id=&quot;bstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;bigsis&gt;&gt; Next time, don't just stand there with that stupid look. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Next time I won't. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;bigsis&gt;&gt; Good. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit you liked watching (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Yeah. I watched. And I couldn't look away. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $bigsisGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; You're a sick bastard. ...But at least you're honest. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; You're disgusting. ...Don't say that shit to me. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $bigsisCorruption += 2&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namebigsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you were scared&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I was scared, okay? I didn't know what to do. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...Yeah. Fear makes you stupid. I get it. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;bigsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100502" name="bigsistalk_passive" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $bigsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/kendramidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/kendrahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;bigsis&gt;&gt; You're acting weird lately. Softer. Like the gang got their hooks in you too. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; What, they got you bending over for them now? Tch... this city really eats people alive. &lt;&lt;/bigsis&gt;&gt;
+
+&lt;div id=&quot;bstep&quot;&gt;
+&lt;&lt;link &quot;Tell her to back off&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Just drop it. I'm fine. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Fine, my ass. But whatever. &lt;&lt;/bigsis&gt;&gt;
+	&lt;div id=&quot;bstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;bigsis&gt;&gt; If they mess with you again... tell me. I mean it. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; ...Okay. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;set $bigsisLove += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit they broke something in you (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe they did. Maybe I stopped caring. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...Shit. That's not funny. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namebigsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say this body makes it worse&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; In this body... they don't even see me as a threat. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Yeah. I know exactly how that feels. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;bigsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100503" name="bigsistalk_debt" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $bigsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/kendramidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/kendrahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $debtBigsisTaken&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; And don't think I forgot you let them take me for the debt. I still remember that feeling. Being dragged away like I was nothing. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $debtMomTaken or $debtLilsisTaken&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Watching them take family for debt... it messes with your head. Makes you realize nobody's safe. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;bstep&quot;&gt;
+&lt;&lt;link &quot;Apologize&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm sorry. I should've found another way. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Yeah. You should've. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;div id=&quot;bstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;bigsis&gt;&gt; Just don't let it happen again. Next time, you come up with a plan first. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I will. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;bigsis&gt;&gt; You better. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say it was the only choice (cold)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; We needed money. It was the only move. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Cold as hell. But... yeah. That's this city. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisCorruption += 1&gt;&gt;
+	&lt;em&gt;$namebigsis corruption increased slightly.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say it broke you too&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; It broke me too. I keep replaying it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...Then don't let it happen again. To any of us. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;bigsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100504" name="bigsistalk_sentwork" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $bigsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/kendramidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/kendrahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; You sent me back to that bar. Honestly? The attention, the tips, the hands on me... I stopped pretending I hate all of it. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; And yeah, thanks for sending me to work at that bar. Real classy. I know we needed money, but still. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;bstep&quot;&gt;
+&lt;&lt;link &quot;Say you needed the money&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; We needed the money. I didn't have better options. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; You never do. &lt;&lt;/bigsis&gt;&gt;
+	&lt;div id=&quot;bstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;bigsis&gt;&gt; Just don't make that place my whole life. &lt;&lt;/bigsis&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I won't. &lt;&lt;/player&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say she looked good there (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You looked good there. Like you belonged on that stage. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...Shut up. You don't get to say that and be right. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; You're a pig. ...But I knew you were watching. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $bigsisCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namebigsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;bigsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100505" name="bigsistalk_gangchange" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $bigsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/kendramidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/kendrahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $bigsisGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; The gang's in my head, okay? I hear myself talking and sometimes I don't even recognize me anymore. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; I'm not the same girl I was before this all started. Not even close. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;bstep&quot;&gt;
+&lt;&lt;link &quot;Say she's still strong&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You're still strong. That hasn't changed. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...Don't get soft on me. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say maybe she likes the new her (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe the new you isn't worse. Maybe she just stopped lying to herself. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $bigsisGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...That's dangerous talk. I kind of like it. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisGangcorr += 1&gt;&gt;&lt;&lt;if $bigsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $bigsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Don't psychoanalyze me, asshole. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $bigsisCorruption += 1&gt;&gt;
+	&lt;em&gt;$namebigsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you know what change feels like&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Trust me. I know what it means to change when you didn't ask for it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...Yeah. You do. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;bigsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100506" name="bigsistalk_general" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $bigsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/kendramidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/kendrahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;bigsis&gt;&gt; What do you want? If you're here to annoy me, at least be entertaining. &lt;&lt;/bigsis&gt;&gt;
+
+&lt;div id=&quot;bstep&quot;&gt;
+&lt;&lt;link &quot;Ask how she is&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Just checking on you. How are you? &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Alive. Annoyed. Same as usual. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 50&gt;&gt;
+&lt;&lt;link &quot;Tease her (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You act tough, but I think you like having me around. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Keep dreaming, perv. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisCorruption += 1&gt;&gt;
+	&lt;em&gt;$namebigsis corruption increased slightly.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Complain about this body&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#bstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm still getting used to... all this. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Yeah, well. You look ridiculous. But you'll survive. &lt;&lt;/bigsis&gt;&gt;
+	&lt;&lt;set $bigsisLove += 1&gt;&gt;
+	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;bigsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100600" name="lilsistalk_offered" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $lilsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/lilymidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/lilyhighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;lilsis&gt;&gt; I saw what you did... when you took it for me. Or for someone else. You didn't have to do that. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; It was messed up... but also kind of... I don't know. It made me feel weird. Like we both belong to this messed-up place now. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; You're my big brother. Seeing you humiliate yourself like that made me cry later. But... thank you. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;if not $ts&gt;&gt;
+&lt;&lt;link &quot;Say you'd protect her no matter what&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'd do it again. I don't care what happens to me. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Don't say that... you're important too. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 2&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;div id=&quot;lstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;lilsis&gt;&gt; Just... don't disappear on me, okay? &lt;&lt;/lilsis&gt;&gt;
+		&lt;&lt;if $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Admit it changed you&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I can't promise I'm the same person anymore. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;lilsis&gt;&gt; ...Me neither. &lt;&lt;/lilsis&gt;&gt;
+			&lt;&lt;set $lilsisCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise her&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I won't disappear. Promise. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;lilsis&gt;&gt; Okay... &lt;&lt;/lilsis&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you felt confused and scared&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I was scared. And confused. Everything feels wrong in this body. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Come here... you don't have to be tough with me. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 2&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say you didn't hate it (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Honestly... it wasn't all bad. That's what scares me. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; ...You too? I thought it was just me having weird thoughts. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisCorruption += 2&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namelilsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;lilsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100601" name="lilsistalk_watched" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $lilsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/lilymidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/lilyhighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;lilsis&gt;&gt; Sometimes I notice you watching... when bad stuff happens to me. Or to us. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I guess I don't even hate it anymore. Is that bad? Everything feels so confusing now. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; It makes me feel small. Like I'm just something to look at. Please don't do that again... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Apologize&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm sorry. I didn't mean to make you feel like that. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; ...Okay. Just don't do it again. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 2&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit you couldn't look away (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I know it's wrong. I just... couldn't look away. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $lilsisGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; That's... messed up. But I kind of understand. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; $player... that's creepy. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $lilsisCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namelilsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you froze up&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I froze. I hate that I froze. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Me too... I freeze sometimes too. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 1&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;lilsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100602" name="lilsistalk_passive" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $lilsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/lilymidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/lilyhighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;lilsis&gt;&gt; People say the gang's been messing with you too. That you're... letting them. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I hate this city. It turns everyone into something they're not. &lt;&lt;/lilsis&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Tell her you're okay&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm okay. Really. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; You always say that... &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 1&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit it happened (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Yeah. It happened. I don't really know what to feel about it anymore. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; ...That's scary. But I get it. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namelilsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say they treat you differently now&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; They treat me differently now. Like I'm not... me. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; You're still you to me. Always. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 2&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;lilsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100603" name="lilsistalk_debt" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $lilsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/lilymidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/lilyhighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $debtLilsisTaken&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; When they took me because of the debt... I was so scared. I kept thinking you were coming. Then I started thinking maybe nobody was coming. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $debtMomTaken or $debtBigsisTaken&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; When they took someone from our family for the debt... I couldn't sleep. I kept thinking I could be next. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Apologize&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm so sorry. I never wanted that to happen. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; I know... I just don't want to feel that scared again. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 2&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say you did what you had to (cold)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I had to make a call. The debt was real. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; ...That doesn't make it hurt less. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisCorruption += 1&gt;&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;lilsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100604" name="lilsistalk_sentwork" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $lilsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/lilymidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/lilyhighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; You sent me to work at the bar... and honestly, the guys there can be gross, but sometimes I like the attention. Is that wrong? &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I know you made me work at the bar because we needed money... but some of those guys scare me. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Say you'll protect her&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'll keep an eye on you. If it gets bad, you stop. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Okay... that makes me feel better. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 1&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say the attention suits her (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You're cute. Of course they look. Maybe you should use that. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; You really think so...? Maybe I am getting used to it. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; That's... weird to hear from you. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $lilsisCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namelilsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;lilsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100605" name="lilsistalk_gangchange" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $lilsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/lilymidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/lilyhighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $lilsisGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I feel like the gang changed me inside. I catch myself thinking bad things... and not hating it. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I think this place is changing me too. I'm not as innocent as before. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Tell her she's still herself&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You're still you, $namelilsis. No matter what. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; ...Thanks. I needed that. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 1&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say change isn't always bad (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe it's not all bad. Maybe you're just learning to survive. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $lilsisGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Yeah... surviving. That's what it is. Right? &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Maybe... I don't know. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $lilsisCorruption += 1&gt;&gt;
+	&lt;em&gt;$namelilsis corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you've changed too&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I've changed too. A lot. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Then... maybe we can figure out the new us together. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 1&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;lilsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100606" name="lilsistalk_general" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $lilsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/lilymidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/lilyhighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;lilsis&gt;&gt; It's nice when we just talk like normal. &lt;&lt;/lilsis&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Ask what she wants to do later&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; When this is over... what do you want to do? &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Something boring. Something safe. With everyone still here. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 1&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Ask if you look weird to her&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Do I look weird to you now? &lt;&lt;/player&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; A little... but you're still my $player. &lt;&lt;/lilsis&gt;&gt;
+	&lt;&lt;set $lilsisLove += 1&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;lilsistalkreact]]
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="100700" name="gftalk_offered" tags="" position="100,100" size="100,100">&lt;&lt;if $gfGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $gfGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/ariamidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/ariahighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;gf&gt;&gt; I heard what you've been doing around the gang. Offering yourself. Letting them use you. Why would you do that? &lt;&lt;/gf&gt;&gt;
+&lt;&lt;if $gfGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;gf&gt;&gt; It's twisted... but this place is twisted. Maybe we're both getting dragged into the same dirt. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; You're my boyfriend. I don't want to imagine you on your knees for those animals. It makes me sick and scared. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;gstep&quot;&gt;
+&lt;&lt;if not $ts&gt;&gt;
+&lt;&lt;link &quot;Say you did it for her&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I did it because I didn't want them hurting you. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; That's not how love is supposed to work... but I get it. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 2&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+	&lt;div id=&quot;gstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;gf&gt;&gt; Just don't think you have to destroy yourself to keep me. &lt;&lt;/gf&gt;&gt;
+		&lt;&lt;if $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Admit it messed with your head&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Too late for that. It already messed with my head. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;gf&gt;&gt; ...Yeah. This place does that. &lt;&lt;/gf&gt;&gt;
+			&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise her&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I'll try to be smarter about it. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;gf&gt;&gt; Please do. &lt;&lt;/gf&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say it was confusing in this body&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; In this body, everything is different. I panicked. I didn't know what to do. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; I can imagine... that must be awful. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 1&gt;&gt;
+	&lt;div id=&quot;gstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;gf&gt;&gt; Just don't let them decide who you are now. &lt;&lt;/gf&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I'm trying. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;gf&gt;&gt; That's enough. &lt;&lt;/gf&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say you didn't mind (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe part of me didn't mind. Is that fucked up? &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;gf&gt;&gt; ...Everything here is fucked up. Including us. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Yeah. It is. But at least you're honest. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namegf corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;gftalkreact]]
+[[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100701" name="gftalk_watched" tags="" position="100,100" size="100,100">&lt;&lt;if $gfGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $gfGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/ariamidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/ariahighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;gf&gt;&gt; I've seen that look on you. Like you've watched too much. Like you freeze when the gang takes what it wants. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;if $gfGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;gf&gt;&gt; I used to hate that. Now... I don't even know what normal feels like anymore. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; It hurts. I need to know you're still with me, not just watching me slip away. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;gstep&quot;&gt;
+&lt;&lt;link &quot;Promise to do better&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'll do better. I'm not going to just watch anymore. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Please. I need that. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 2&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit you couldn't look away (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I froze. And part of me couldn't look away. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;gf&gt;&gt; ...I hate that I understand that. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;gf&gt;&gt; That's not what I wanted to hear. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namegf corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you felt powerless&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I felt powerless. This body makes me feel like prey sometimes. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Then we look out for each other. No more freezing alone. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 1&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;gftalkreact]]
+[[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100702" name="gftalk_passive" tags="" position="100,100" size="100,100">&lt;&lt;if $gfGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $gfGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/ariamidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/ariahighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;gf&gt;&gt; You seem... changed. Like the gang broke something in you too. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;gf&gt;&gt; If they're making you do things... tell me. Don't carry it alone. &lt;&lt;/gf&gt;&gt;
+
+&lt;div id=&quot;gstep&quot;&gt;
+&lt;&lt;link &quot;Tell her you'll be okay&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'll be okay. I just need time. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Okay. But I'm here. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 1&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit it changed you (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; It did change me. I don't react the way I used to. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; ...Then we figure out who we are now. Together. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namegf corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say it's worse in this body&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; It's worse in this body. They look at me like I'm... theirs. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; You're not theirs. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 1&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;gftalkreact]]
+[[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100703" name="gftalk_sentwork" tags="" position="100,100" size="100,100">&lt;&lt;if $gfGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $gfGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/ariamidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/ariahighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;gf&gt;&gt; And when you sent me to work for Tray... I hated you for it at first. Now I'm not sure what scares me more: that you did it, or that I got used to it. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;elseif $gfGangcorr &gt;= 40&gt;&gt;
+&lt;&lt;gf&gt;&gt; Sending me to work for Tray changed things between us. I still think about it every time I walk in there. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; I still remember when you sent me to work for Tray. I did it for us... but it hurt. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;gstep&quot;&gt;
+&lt;&lt;link &quot;Apologize&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm sorry. I hated asking you to do that. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; I know. But it still happened. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 1&gt;&gt;
+	&lt;div id=&quot;gstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;gf&gt;&gt; Just don't forget what it cost me. &lt;&lt;/gf&gt;&gt;
+		&lt;&lt;linkreplace &quot;Promise you won't&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I won't forget. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;gf&gt;&gt; Good. &lt;&lt;/gf&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say it was necessary (corrupt/cold)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; It was necessary. And you survived it. Maybe even learned from it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $gfGangcorr &gt;= 60&gt;&gt;
+	&lt;&lt;gf&gt;&gt; That's such a cold way to say it... but maybe you're right. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Don't talk about me like I'm one of your problems to solve. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namegf corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;gftalkreact]]
+[[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100704" name="gftalk_gangchange" tags="" position="100,100" size="100,100">&lt;&lt;if $gfGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $gfGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/ariamidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/ariahighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;gf&gt;&gt; The gang's influence is all over me now. The way I dress, the way I think, the things I let happen... &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; I'm not the same girl you met. This place changed me too. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;gstep&quot;&gt;
+&lt;&lt;link &quot;Say you still love her&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I still love you. Changed or not. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; ...I needed to hear that. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 2&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say the new her is hotter (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Honestly? The new you drives me crazy. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
+	&lt;&lt;gf&gt;&gt; That's messed up... but I like when you look at me like that. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;gf&gt;&gt; $player... don't make this weirder than it already is. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;$namegf corruption increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you're changing too&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm changing too. We both are. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Then let's not lose each other while it happens. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 1&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;gftalkreact]]
+[[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100705" name="gftalk_general" tags="" position="100,100" size="100,100">&lt;&lt;if $gfGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $gfGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/ariamidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/ariahighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;gf&gt;&gt; It's nice when we just... talk. Like normal people. &lt;&lt;/gf&gt;&gt;
+
+&lt;div id=&quot;gstep&quot;&gt;
+&lt;&lt;link &quot;Ask about her day&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; How was your day? Really. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Weird. Tense. But better now that you're here. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfLove += 1&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 50&gt;&gt;
+&lt;&lt;link &quot;Flirt with her (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#gstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You know, even in this mess, you're still the hottest girl around. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $gfCorruption &gt;= 50&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Mmm... keep talking like that. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;set $gfCorruption += 1&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Heh... you're stupid. But cute. &lt;&lt;/gf&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;em&gt;$namegf corruption increased slightly.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;gftalkreact]]
+[[Leave-&gt;gnhallway]]</tw-passagedata>
+<tw-passagedata pid="100800" name="liamtalk_offered" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:40%;&quot;&gt;
+
+&lt;&lt;liam&gt;&gt; People talk, you know. They say you've been taking it for others. Letting gang guys use you so someone else gets spared. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
+&lt;&lt;liam&gt;&gt; I won't lie... that messes with my head. Makes me look at you different. Makes me want to take control when you're around. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;liam&gt;&gt; That's... heavy. Brave, maybe. Stupid, maybe. I don't even know what to call it in this place. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;if not $ts&gt;&gt;
+&lt;&lt;link &quot;Say it was necessary&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I do what I have to. This city doesn't give clean choices. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Yeah. I know. Just don't disappear in it. &lt;&lt;/liam&gt;&gt;
+	&lt;div id=&quot;lstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;liam&gt;&gt; You still got a line, right? Something you won't cross? &lt;&lt;/liam&gt;&gt;
+		&lt;&lt;if $playerCorruption &gt;= 60&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say the line is gone&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Honestly? I don't know where that line is anymore. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;liam&gt;&gt; ...Then be careful. People with no line get used up fast. &lt;&lt;/liam&gt;&gt;
+			&lt;&lt;set $liamdom += 1&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;else&gt;&gt;
+		&lt;&lt;linkreplace &quot;Say you still have one&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Yeah. I still have one. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;liam&gt;&gt; Good. Hold it. &lt;&lt;/liam&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+		&lt;&lt;/if&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say it was confusing&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; This body makes everything confusing. I didn't know how to deal with it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Yeah... I can see how that'd mess with you. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $liamsub += 1&gt;&gt;
+	&lt;div id=&quot;lstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;liam&gt;&gt; For what it's worth, you're still you. &lt;&lt;/liam&gt;&gt;
+		&lt;&lt;linkreplace &quot;Thank him&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Thanks, Liam. &lt;&lt;/player&gt;&gt;
+			&lt;&lt;liam&gt;&gt; Don't mention it. &lt;&lt;/liam&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit you didn't mind (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Honestly? Part of me didn't mind it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
+	&lt;&lt;liam&gt;&gt; ...That makes something click in my head. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Maybe you need someone to take control before the gang does. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $liamdom += 2&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Damn. This place really gets into people. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Liam reacts to your confession.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;liamtalkreact]]
+[[Leave-&gt;liamtalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100801" name="liamtalk_watched" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:40%;&quot;&gt;
+
+&lt;&lt;liam&gt;&gt; You've seen a lot of ugly shit lately. I can tell. The way you look when gang stuff comes up... like you watched too much and didn't know what to do. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;if $liamdom &gt;= 50&gt;&gt;
+&lt;&lt;liam&gt;&gt; In this city, watching changes you. Makes you weaker. Or makes you honest about what you are. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;liam&gt;&gt; Don't let it rot you. Next time, move. Do something. Even if it's messy. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Say you froze&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I froze. I know. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Happens. Just don't make freezing your thing. &lt;&lt;/liam&gt;&gt;
+	&lt;div id=&quot;lstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;liam&gt;&gt; Next time, you move. Even if it's stupid. &lt;&lt;/liam&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Yeah. &lt;&lt;/player&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit it got to you (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I didn't just freeze. Part of me wanted to keep watching. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
+	&lt;&lt;liam&gt;&gt; That's honest. Dark, but honest. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $liamdom += 1&gt;&gt;
+	&lt;&lt;else&gt;&gt;
+	&lt;&lt;liam&gt;&gt; ...That's messed up, man. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Your corruption shows.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say you felt helpless&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I felt helpless. Like I couldn't do anything right. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Then we work on that. Helpless gets you killed here. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $liamsub += 1&gt;&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;liamtalkreact]]
+[[Leave-&gt;liamtalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100802" name="liamtalk_passive" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:40%;&quot;&gt;
+
+&lt;&lt;liam&gt;&gt; You look different. Not just tired. Like the gang's been putting hands on you in more ways than one. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
+&lt;&lt;liam&gt;&gt; If you need someone to tell you what to do... I can do that. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;liam&gt;&gt; If you need backup, say it. Don't just take it alone. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Say you can handle it&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I can handle it. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Sure. Just don't handle it alone until it breaks you. &lt;&lt;/liam&gt;&gt;
+	&lt;div id=&quot;lstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;liam&gt;&gt; You know where to find me. &lt;&lt;/liam&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; I know. &lt;&lt;/player&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Admit you don't mind his control (corrupt/submissive)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe I don't hate it when you take control. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; ...Good. Then stop fighting it so much. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $liamdom += 2&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Liam dom increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say this body changed things&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; This body changed how people treat me. Including them. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Yeah. I've noticed. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Just don't let it erase you. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $liamsub += 1&gt;&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;liamtalkreact]]
+[[Leave-&gt;liamtalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100803" name="liamtalk_gfwork" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:40%;&quot;&gt;
+
+&lt;&lt;liam&gt;&gt; And about $namegf... sending her to work for Tray was rough. I get why we did it, but that kind of choice leaves marks. &lt;&lt;/liam&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Say it was the only option&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; It was the only option we had. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Maybe. Still sucks. &lt;&lt;/liam&gt;&gt;
+	&lt;div id=&quot;lstep2&quot;&gt;
+	&lt;&lt;linkreplace &quot;Keep talking&quot;&gt;&gt;
+		&lt;&lt;liam&gt;&gt; Just make sure it doesn't become the easy answer every time. &lt;&lt;/liam&gt;&gt;
+		&lt;&lt;linkreplace &quot;Nod&quot;&gt;&gt;
+			&lt;&lt;player&gt;&gt; Yeah. &lt;&lt;/player&gt;&gt;
+		&lt;&lt;/linkreplace&gt;&gt;
+	&lt;&lt;/linkreplace&gt;&gt;
+	&lt;/div&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Say she can handle it (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; She can handle it. Maybe better than you think. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; That's cold, man. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
+	&lt;&lt;liam&gt;&gt; But this place makes cold people survive. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;/if&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Your corruption shows.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;liamtalkreact]]
+[[Leave-&gt;liamtalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100804" name="liamtalk_dynamic" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:40%;&quot;&gt;
+
+&lt;&lt;if $liamdom &gt;= 70&gt;&gt;
+&lt;&lt;liam&gt;&gt; Around me, you don't have to pretend to be the tough one all the time. I see through it. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;elseif $liamsub &gt;= 70&gt;&gt;
+&lt;&lt;liam&gt;&gt; I know I act weak sometimes... but I notice more than people think. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;liam&gt;&gt; We've been through enough weird shit that I can't read us anymore. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;if not $ts and $liamdom &gt;= 60&gt;&gt;
+&lt;&lt;link &quot;Let him take the lead&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe I don't want to be the tough one around you. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Good. Then don't. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $liamdom += 1&gt;&gt;&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Liam dom increased.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $ts&gt;&gt;
+&lt;&lt;link &quot;Say things are complicated now&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Everything's complicated now. Even this. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Complicated doesn't mean bad. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $liamsub += 1&gt;&gt;
+	&lt;em&gt;You and Liam understand each other a bit more.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;link &quot;Just nod&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Yeah. I hear you. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Good. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;liamtalkreact]]
+[[Leave-&gt;liamtalkmenu]]</tw-passagedata>
+<tw-passagedata pid="100805" name="liamtalk_general" tags="" position="100,100" size="100,100">&lt;img src=&quot;img/others/gn/liam.png&quot; style=&quot;max-width:40%;&quot;&gt;
+
+&lt;&lt;liam&gt;&gt; Sometimes normal talk is the only thing that keeps me sane. &lt;&lt;/liam&gt;&gt;
+
+&lt;div id=&quot;lstep&quot;&gt;
+&lt;&lt;link &quot;Ask what he misses most&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; What do you miss most? &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Quiet. Boring quiet. No gang, no debts, no fear. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;if not $ts and $playerCorruption &gt;= 50&gt;&gt;
+&lt;&lt;link &quot;Joke darkly (corrupt)&quot;&gt;&gt;
+	&lt;&lt;replace &quot;#lstep&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; At this point, &quot;normal&quot; would freak me out more than the gang. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Heh. That's how you know you're adapting. &lt;&lt;/liam&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;em&gt;Your corruption increased slightly.&lt;/em&gt;
+	&lt;&lt;/replace&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;/div&gt;
+
+[[Back to topics-&gt;liamtalkreact]]
+[[Leave-&gt;liamtalkmenu]]</tw-passagedata>
 </tw-storydata>
 	<script id="script-sugarcube" type="text/javascript">
 	/*! SugarCube JS */
