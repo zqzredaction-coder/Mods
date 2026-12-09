@@ -1818,6 +1818,15 @@ Go to [[hallway]]
 &lt;&lt;set $forcedfem = true&gt;&gt;
 &lt;&lt;set $fightTsPlayerTaken = false&gt;&gt;
 &lt;&lt;set $fightMalePlayerTaken = false&gt;&gt;
+&lt;&lt;set $mcWatchedNtr = 0&gt;&gt;
+&lt;&lt;set $mcOfferedSelf = 0&gt;&gt;
+&lt;&lt;set $mcPassiveGang = 0&gt;&gt;
+&lt;&lt;set $sentBigsisBarWork to false&gt;&gt;
+&lt;&lt;set $sentLilsisBarWork to false&gt;&gt;
+&lt;&lt;set $sentGfGangWork to false&gt;&gt;
+&lt;&lt;set $debtMomTaken to false&gt;&gt;
+&lt;&lt;set $debtBigsisTaken to false&gt;&gt;
+&lt;&lt;set $debtLilsisTaken to false&gt;&gt;
 &lt;&lt;set $fightLostSleep = false&gt;&gt;
 &lt;&lt;set $showeredToday = false&gt;&gt;
 
@@ -5020,24 +5029,41 @@ You walk out of you room and see Tray standing there with some of his gangmember
 
 &lt;&lt;player&gt;&gt; $namebigsis.. &lt;&lt;/player&gt;&gt;
 
+&lt;&lt;if $bigsisGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Seriously? Again? ...Fine. Whatever. Just don't take too long, okay? &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;tray&gt;&gt; Look at that. She's not even fighting anymore. &lt;&lt;/tray&gt;&gt;
+&lt;&lt;elseif $bigsisGangcorr &gt;= 40&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; You fucking idiot, $player... why does this keep happening? &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
 &lt;&lt;bigsis&gt;&gt; What! You are a fucking bitch, $player! &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 Tray and his boys takes $namebigsis and drags her out of the house. [[You are left standing there watching it all happen.-&gt;hallway]]
  &lt;&lt;silently&gt;&gt;
 &lt;&lt;set $bigsiskidnapped to true&gt;&gt;
+&lt;&lt;set $debtBigsisTaken to true&gt;&gt;
 &lt;&lt;updatePeriod&gt;&gt;&lt;&lt;updateLocations&gt;&gt;
 &lt;&lt;set $rentFail = false&gt;&gt;
     &lt;&lt;set $rentpaid to false&gt;&gt;
     &lt;&lt;/silently&gt;&gt;
-</tw-passagedata><tw-passagedata pid="137" name="rentfailedlilsis" tags="" position="4500,1200" size="100,100">&lt;&lt;lilsis&gt;&gt; What? No! $player, don&#39;t let them take me! &lt;&lt;/lilsis&gt;&gt;
+</tw-passagedata><tw-passagedata pid="137" name="rentfailedlilsis" tags="" position="4500,1200" size="100,100">&lt;&lt;if $lilsisGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; Again? ...Fine. I'll go. Just don't forget me, okay $player? &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;tray&gt;&gt; She's learning. Good girl. &lt;&lt;/tray&gt;&gt;
+&lt;&lt;elseif $lilsisGangcorr &gt;= 40&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; $player... why does this keep happening? Please come get me soon... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;tray&gt;&gt; She will work for us untill you get me my money. &lt;&lt;/tray&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; What? No! $player, don&#39;t let them take me! &lt;&lt;/lilsis&gt;&gt;
 
 Tray and his crew take $namelilsis with them to Eastside. 
 
 &lt;&lt;tray&gt;&gt; She will work for us untill you get me my money. &lt;&lt;/tray&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 [[You watch as Tray and his crew drag your sister with them out the door-&gt;hallway]]
  &lt;&lt;silently&gt;&gt;
 &lt;&lt;set $lilsiskidnapped to true&gt;&gt;
+&lt;&lt;set $debtLilsisTaken to true&gt;&gt;
 &lt;&lt;updatePeriod&gt;&gt;&lt;&lt;updateLocations&gt;&gt;
 &lt;&lt;set $rentFail = false&gt;&gt;
 &lt;&lt;set $rentpaid to false&gt;&gt;
@@ -6838,10 +6864,20 @@ You don&#39;t have enough energy (need 30). &lt;&lt;/if&gt;&gt;
 
 Tray and his boys go towards $namemom. She tried to push one of them away, but they quickly overpower her and drag her out of the door with them.
 
+&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;mom&gt;&gt; $player... it's okay... I know how to deal with them now. Just... come get me later. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;tray&gt;&gt; Hear that? She's already trained. &lt;&lt;/tray&gt;&gt;
+&lt;&lt;elseif $momGangcorr &gt;= 40&gt;&gt;
+&lt;&lt;mom&gt;&gt; $player... please don't let this happen again... I can't keep doing this... &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; $player! Do something! Please! &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
 You just stand there doing nothing, watching it all happen. You have to get her back somehow!
 &lt;&lt;silently&gt;&gt;&lt;&lt;updatePeriod&gt;&gt;&lt;&lt;updateLocations&gt;&gt;
 &lt;&lt;set $rentFail = false&gt;&gt;
-&lt;&lt;set $momkidnapped to true&gt;&gt; 
+&lt;&lt;set $momkidnapped to true&gt;&gt;
+&lt;&lt;set $debtMomTaken to true&gt;&gt; 
 &lt;&lt;updatePeriod&gt;&gt;&lt;&lt;updateLocations&gt;&gt;
     &lt;&lt;set $rentpaid to false&gt;&gt;
     &lt;&lt;/silently&gt;&gt;
@@ -7069,7 +7105,8 @@ You just watch everything go down. You know there are armed guards outside. This
 [[Kneel down and submit to Tray too-&gt;momkidnappedgang2Sub]]
 &lt;&lt;/if&gt;&gt;
 [[Leave-&gt;ganghqhallway]]
-&lt;&lt;advanceHour&gt;&gt;</tw-passagedata><tw-passagedata pid="218" name="momkidnappedcuck" tags="" position="3950,1300" size="100,100">Tray gets on the bed and start taking $namemom panties off. He insert his dick inside her pussy and start to fuck her from behind.
+&lt;&lt;advanceHour&gt;&gt;</tw-passagedata><tw-passagedata pid="218" name="momkidnappedcuck" tags="" position="3950,1300" size="100,100">&lt;&lt;silently&gt;&gt;&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;&lt;&lt;/silently&gt;&gt;
+Tray gets on the bed and start taking $namemom panties off. He insert his dick inside her pussy and start to fuck her from behind.
 
 &lt;video src=&quot;img/ava/gang7.webm&quot; autoplay muted loop style=&quot;max-width:80%;&quot;&gt;&lt;/video&gt;
 
@@ -7819,6 +7856,10 @@ You don’t have enough energy for that right now (need at least 15).
 	&lt;&lt;/if&gt;&gt;
 &lt;&lt;/widget&gt;&gt;
 </tw-passagedata><tw-passagedata pid="242" name="liam" tags="" position="3050,5100" size="100,100">&lt;&lt;liam&gt;&gt; Hey! &lt;&lt;/liam&gt;&gt;
+
+&lt;&lt;linkreplace "Talk seriously"&gt;&gt;
+&lt;&lt;goto "liamtalkreact"&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
 
 [[Go back-&gt;gnhallway]]
 
@@ -9208,6 +9249,7 @@ Not enough money!
 </tw-passagedata><tw-passagedata pid="309" name="gfworkconvince" tags="" position="400,2550" size="100,100">You and Liam convinced $namegf to start working for Tray again!
 &lt;&lt;silently&gt;&gt;
 &lt;&lt;set $gfwork to true&gt;&gt;\
+&lt;&lt;set $sentGfGangWork to true&gt;&gt;\
 &lt;&lt;updateNeighborLocations&gt;&gt;\
 &lt;&lt;/silently&gt;&gt;
 
@@ -16316,6 +16358,10 @@ You are too tired (need at least 10 energy).
 [[Give chocolate-&gt;lilsischocolate]]
 &lt;&lt;/if&gt;&gt;
 
+&lt;&lt;linkreplace "Talk seriously"&gt;&gt;
+&lt;&lt;goto "lilsistalkreact"&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="576" name="lilsistalk1" tags="" position="375,300" size="100,100">&lt;&lt;set _talk to random(1,3)&gt;&gt;
 		&lt;&lt;if _talk is 1&gt;&gt;
 &lt;&lt;player&gt;&gt;Hey Lily, how has your day been?&lt;&lt;/player&gt;&gt;
@@ -16405,6 +16451,10 @@ You are too tired (need at least 10 energy).
 &lt;&lt;if $chocolate &gt;=1&gt;&gt;\
 [[Give chocolate-&gt;bigsischocolate]]
 &lt;&lt;/if&gt;&gt;\
+&lt;&lt;linkreplace "Talk seriously"&gt;&gt;
+&lt;&lt;goto "bigsistalkreact"&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="578" name="momtalkmenu" tags="action" position="1675,1075" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;\
    &lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:50%;&quot;&gt;
 &lt;&lt;elseif $momGangcorr &gt;= 40 and $momGangcorr &lt; 70&gt;&gt;
@@ -16451,6 +16501,10 @@ You are too tired (need at least 10 energy).
 &lt;&lt;if $chocolate &gt;=1&gt;&gt;\
 [[Give chocolate-&gt;momchocolate]]
 &lt;&lt;/if&gt;&gt;\
+
+&lt;&lt;linkreplace "Talk seriously"&gt;&gt;
+&lt;&lt;goto "momtalkreact"&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
 
 [[Leave-&gt;hallway]]</tw-passagedata><tw-passagedata pid="579" name="lilsisanal" tags="" position="225,800" size="100,100">&lt;&lt;if $energy &gt;= 25&gt;&gt;
 &lt;&lt;set _anal to random(1,3)&gt;&gt;
@@ -16785,6 +16839,10 @@ You are too tired (need at least 10 energy).
         &lt;&lt;/if&gt;&gt;\
        &lt;&lt;/linkreplace&gt;&gt;\
 &lt;&lt;/if&gt;&gt;
+
+&lt;&lt;linkreplace "Talk seriously"&gt;&gt;
+&lt;&lt;goto "gftalkreact"&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
 
 [[Leave-&gt;gnhallway]]</tw-passagedata><tw-passagedata pid="589" name="gfchocolate" tags="" position="2600,3175" size="100,100">You pull out the small box of chocolate and offer it to Aria.
 &lt;&lt;player&gt;&gt;I thought you might like this.&lt;&lt;/player&gt;&gt;
@@ -18881,8 +18939,14 @@ He stays buried inside you for a moment before pulling out, leaving you bent ove
 &lt;&lt;player&gt;&gt; Hey, are you up for working at the bar again? &lt;&lt;/player&gt;&gt;
 &lt;&lt;bigsis&gt;&gt; Of course! I&#39;ve missed it actually. I&#39;ll do it with pleasure. &lt;&lt;/bigsis&gt;&gt;
 &lt;&lt;player&gt;&gt; Ehm.. Alright great! &lt;&lt;/player&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Just try not to creepily watch this time, okay? &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;elseif $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; And don't do that stupid hero crap again, offering yourself to them. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 &lt;&lt;set $bigsiswork to true&gt;&gt;
+&lt;&lt;set $sentBigsisBarWork to true&gt;&gt;
 
 &lt;em&gt;$namebigsis is now working at the bar in the evenings..&lt;/em&gt;
 
@@ -18893,8 +18957,14 @@ She sighs and rolls her eyes slightly.
 &lt;&lt;bigsis&gt;&gt;Really? Again? &lt;&lt;/bigsis&gt;&gt;
 &lt;&lt;bigsis&gt;&gt; Whatever... I can do it. Not like I have anything better to do. &lt;&lt;/bigsis&gt;&gt;
 &lt;&lt;player&gt;&gt; Good, thank you!&lt;&lt;/player&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; And if something happens there... don't just stand around watching like before. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;elseif $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; And don't pull that self-sacrificing crap again. It's weird. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 &lt;&lt;set $bigsiswork to true&gt;&gt;
+&lt;&lt;set $sentBigsisBarWork to true&gt;&gt;
 
 &lt;em&gt;$namebigsis is now working at the bar in the evenings..&lt;/em&gt;
 &lt;&lt;/if&gt;&gt;
@@ -18903,8 +18973,14 @@ She sighs and rolls her eyes slightly.
 &lt;&lt;player&gt;&gt; Hey, are you up for working at the bar again? &lt;&lt;/player&gt;&gt;
 &lt;&lt;lilsis&gt;&gt; Of course! I’d love to. I’ve really missed it! &lt;&lt;/lilsis&gt;&gt;
 &lt;&lt;player&gt;&gt; Ehm.. Alright, great! &lt;&lt;/player&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; And if you come by... don't just stare like last time, okay? &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;elseif $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; You're sweet for trying to protect me before... even in that weird way. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 
 &lt;&lt;set $lilsiswork to true&gt;&gt;
+&lt;&lt;set $sentLilsisBarWork to true&gt;&gt;
 &lt;em&gt;$namelilsis is now working at the bar in the evenings.&lt;/em&gt;
 
 &lt;&lt;else&gt;&gt;
@@ -18913,7 +18989,13 @@ She sighs and rolls her eyes slightly.
 She looks at you with warm, loving eyes.
 &lt;&lt;lilsis&gt;&gt; If it helps our family, then of course I&#39;ll do it. I want to help you support this family! &lt;&lt;/lilsis&gt;&gt;
 &lt;&lt;player&gt;&gt; Good, thank you! &lt;&lt;/player&gt;&gt;
+&lt;&lt;if $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; Just... if something weird happens, don't just watch, okay? That really scared me. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;elseif $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; And please don't do that thing again where you offer yourself instead of me... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
 &lt;&lt;set $lilsiswork to true&gt;&gt;
+&lt;&lt;set $sentLilsisBarWork to true&gt;&gt;
 &lt;em&gt;$namelilsis is now working at the bar in the evenings.&lt;/em&gt;
 &lt;&lt;/if&gt;&gt;
 
@@ -25447,7 +25529,8 @@ You try to talk to $namelilsis, but she is holding a cock near her mouth while g
 		She glances at you, then opens her mouth around the cock again.
 &lt;&lt;/switch&gt;&gt;
 
-[[Leave-&gt;brothellilsis]]</tw-passagedata><tw-passagedata pid="1002" name="lilsistrayCuck" tags="Event" position="7050,275" size="100,100">You stay and watch as Tray keeps fucking $namelilsis.
+[[Leave-&gt;brothellilsis]]</tw-passagedata><tw-passagedata pid="1002" name="lilsistrayCuck" tags="Event" position="7050,275" size="100,100">&lt;&lt;silently&gt;&gt;&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;&lt;&lt;/silently&gt;&gt;
+You stay and watch as Tray keeps fucking $namelilsis.
 She doesn&#39;t tell you to leave. He dosen&#39;t care you are watching.
 &lt;video src=&quot;img/daisy/traylilsis.webm&quot; autoplay muted loop style=&quot;max-width:80%;&quot;&gt;&lt;/video&gt;
 
@@ -26093,6 +26176,7 @@ She pulls back and wipes her mouth with the back of her hand.
 	[[Get up and go to sleep-&gt;sleep]]
 &lt;&lt;else&gt;&gt;
 	&lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 	&lt;&lt;skipPeriod&gt;&gt;
 	&lt;&lt;/silently&gt;&gt;
 	&lt;&lt;if $playerhome&gt;&gt;
@@ -26231,7 +26315,8 @@ Liam leans over your back, holding you down until he cums deep inside you.
 &lt;em&gt;Your corruption increased.&lt;/em&gt;
 
 [[Back-&gt;liam]]</tw-passagedata>
-<tw-passagedata pid="99101" name="brothelMaleWork" tags="" position="5600,5000" size="100,100">&lt;&lt;if not $ts&gt;&gt;
+<tw-passagedata pid="99101" name="brothelMaleWork" tags="" position="5600,5000" size="100,100">&lt;&lt;silently&gt;&gt;&lt;&lt;set $mcPassiveGang += 1&gt;&gt;&lt;&lt;/silently&gt;&gt;
+&lt;&lt;if not $ts&gt;&gt;
 Mara smirks and points you to a back room.
 
 &lt;&lt;mara&gt;&gt; Fine. On your knees, pretty boy. Let's see if you're worth the money. &lt;&lt;/mara&gt;&gt;
@@ -26284,7 +26369,8 @@ He fucks your throat for a while, then pulls you up by the arm.
 	[[Leave-&gt;brothelinside]]
 &lt;&lt;/linkreplace&gt;&gt;
 &lt;&lt;/if&gt;&gt;</tw-passagedata>
-<tw-passagedata pid="99102" name="brothelMaleWork2" tags="" position="5600,5100" size="100,100">&lt;&lt;if not $ts&gt;&gt;
+<tw-passagedata pid="99102" name="brothelMaleWork2" tags="" position="5600,5100" size="100,100">&lt;&lt;silently&gt;&gt;&lt;&lt;set $mcPassiveGang += 1&gt;&gt;&lt;&lt;/silently&gt;&gt;
+&lt;&lt;if not $ts&gt;&gt;
 You bend over the bed, face burning with shame. The gang member doesn't waste time — he spits, lines up, and pushes into your ass.
 
 &lt;img src=&quot;img/others/gn/liaminsert.webp&quot; style=&quot;max-width:80%;&quot;&gt;
@@ -26359,6 +26445,7 @@ He holds your head still and fucks your throat until your eyes water. The humili
 [[Make him finish and get out of there-&gt;eastsideMaleSubmitEnd]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $energy -= 10&gt;&gt;
 &lt;&lt;/silently&gt;&gt;</tw-passagedata>
@@ -26379,6 +26466,7 @@ He finishes inside you, gives your ass a slap, and walks off laughing.
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 5&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 20&gt;&gt;
@@ -26396,6 +26484,7 @@ He tucks himself away and smirks down at you.
 You wipe your mouth and hurry out of the alley, burning with shame.
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 2&gt;&gt;
 &lt;&lt;set $gangdom += 3&gt;&gt;
 &lt;&lt;set $energy -= 10&gt;&gt;
@@ -26448,6 +26537,7 @@ The humiliation burns through you... but your body reacts anyway.
 [[Leave in shame-&gt;ganghqhallway]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 2&gt;&gt;
 &lt;&lt;set $gfGangcorr += 5&gt;&gt;
 &lt;&lt;if $gfGangcorr &gt; 100&gt;&gt;&lt;&lt;set $gfGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26514,6 +26604,7 @@ You feel sick and aroused at the same time. Your cock hardens in your pants as y
 [[Leave quietly-&gt;Kitchen]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $bigsisGangcorr += 5&gt;&gt;
 &lt;&lt;if $bigsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $bigsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26558,6 +26649,7 @@ The humiliation makes your face burn. You should intervene... but you stay there
 [[Leave quietly-&gt;Kitchen]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $momGangcorr += 5&gt;&gt;
 &lt;&lt;if $momGangcorr &gt; 100&gt;&gt;&lt;&lt;set $momGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26599,6 +26691,7 @@ A dark thought creeps in: you could stay... or even do what they tell you.
 [[Leave quietly-&gt;Livingroom]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $bigsisGangcorr += 5&gt;&gt;
 &lt;&lt;if $bigsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $bigsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26637,6 +26730,7 @@ The gang member's hands roam over her wet body while she whimpers helplessly.
 [[Leave quietly-&gt;Bathroom]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $lilsisGangcorr += 5&gt;&gt;
 &lt;&lt;if $lilsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $lilsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26675,6 +26769,7 @@ You stand there watching, your pulse racing.
 [[Leave quietly-&gt;Bathroom]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $bigsisGangcorr += 5&gt;&gt;
 &lt;&lt;if $bigsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $bigsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26709,6 +26804,7 @@ She whimpers as he gropes and uses her, water running down their bodies. You sho
 [[Leave quietly-&gt;Bathroom]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $momGangcorr += 5&gt;&gt;
 &lt;&lt;if $momGangcorr &gt; 100&gt;&gt;&lt;&lt;set $momGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26744,6 +26840,7 @@ $namelilsis catches your eye for a moment, her face red with shame. You should d
 The humiliation of just standing there makes your stomach knot.
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 2&gt;&gt;
 &lt;&lt;set $lilsisGangcorr += 3&gt;&gt;
 &lt;&lt;if $lilsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $lilsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26767,6 +26864,7 @@ The gang member glances back and smirks at you.
 [[Leave quietly-&gt;Kitchen]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $lilsisGangcorr += 5&gt;&gt;
 &lt;&lt;if $lilsisGangcorr &gt; 100&gt;&gt;&lt;&lt;set $lilsisGangcorr = 100&gt;&gt;&lt;&lt;/if&gt;&gt;
@@ -26795,6 +26893,8 @@ After he finishes on your face, he leaves laughing. $namelilsis runs off, unable
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
+&lt;&lt;set $mcOfferedSelf += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 6&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 15&gt;&gt;
@@ -26826,6 +26926,7 @@ The room laughs. Your face burns with humiliation.
 [[Leave in shame-&gt;ganghqhallway]]
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 4&gt;&gt;
 &lt;&lt;set $bigsisGangcorr += 3&gt;&gt;
 &lt;&lt;set $lilsisGangcorr += 3&gt;&gt;
@@ -26851,6 +26952,8 @@ He uses your mouth for a while, then pulls out and finishes across your face whi
 You stumble out, humiliated beyond words.
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
+&lt;&lt;set $mcOfferedSelf += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 8&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 20&gt;&gt;
@@ -26886,6 +26989,7 @@ He finishes in your mouth and makes you swallow before pushing you away.
 &lt;img src=&quot;img/others/gn/liamcum2.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $gangdom += 3&gt;&gt;
 &lt;&lt;set $energy -= 10&gt;&gt;
@@ -26911,6 +27015,7 @@ He finishes deep inside you and slaps your ass.
 &lt;&lt;gangmember&gt;&gt; Good boy. Now get out of here. &lt;&lt;/gangmember&gt;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 5&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 20&gt;&gt;
@@ -26951,6 +27056,7 @@ He groans and cums across your tongue.
 &lt;&lt;gangmember&gt;&gt; Swallow it. Good. Now get lost. &lt;&lt;/gangmember&gt;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 4&gt;&gt;
 &lt;&lt;set $gangdom += 3&gt;&gt;
 &lt;&lt;set $energy -= 10&gt;&gt;
@@ -27023,6 +27129,7 @@ They finish on your back and face, laughing as they leave you trembling in the s
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 8&gt;&gt;
 &lt;&lt;set $gangdom += 8&gt;&gt;
 &lt;&lt;set $energy -= 25&gt;&gt;
@@ -27200,6 +27307,7 @@ He finishes inside you and leaves you on the mattress, shaking.
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 6&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 20&gt;&gt;
@@ -27251,6 +27359,8 @@ He finishes in your mouth and shoves you back.
 &lt;img src=&quot;img/others/gn/liamcum2.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
+&lt;&lt;set $mcOfferedSelf += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 6&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 15&gt;&gt;
@@ -27275,6 +27385,7 @@ Tray notices you watching and laughs.
 &lt;&lt;tray&gt;&gt; Family reunion. Cute. &lt;&lt;/tray&gt;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 2&gt;&gt;
 &lt;&lt;set $momGangcorr += 2&gt;&gt;
 &lt;&lt;/silently&gt;&gt;
@@ -27305,6 +27416,8 @@ He finishes on your face while $namemom watches in stunned silence.
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
+&lt;&lt;set $mcOfferedSelf += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 7&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 15&gt;&gt;
@@ -27329,6 +27442,7 @@ $namebigsis sobs and struggles weakly.
 A gang member turns his head slightly and you duck back just in time.
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $bigsisGangcorr += 3&gt;&gt;
 &lt;&lt;/silently&gt;&gt;
@@ -27367,6 +27481,8 @@ They finish on both of you and laugh as they leave.
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
+&lt;&lt;set $mcOfferedSelf += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 8&gt;&gt;
 &lt;&lt;set $gangdom += 8&gt;&gt;
 &lt;&lt;set $bigsisGangcorr += 3&gt;&gt;
@@ -27393,6 +27509,7 @@ Her protests melt into unwilling moans.
 Your hands shake as you force yourself to step away.
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcWatchedNtr += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 3&gt;&gt;
 &lt;&lt;set $bigsisGangcorr += 2&gt;&gt;
 &lt;&lt;/silently&gt;&gt;
@@ -27417,6 +27534,7 @@ When he finishes, he wipes himself on your cheek and leaves you there.
 &lt;img src=&quot;img/others/gn/liamcum2.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 5&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 15&gt;&gt;
@@ -27446,6 +27564,7 @@ He cums in your mouth and walks out laughing.
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 5&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 10&gt;&gt;
@@ -27475,6 +27594,7 @@ You choke and struggle weakly, but you're too beaten to fight back. He uses your
 He spits on the floor and leaves.
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 5&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 15&gt;&gt;
@@ -27502,6 +27622,7 @@ After he finishes inside you, he throws you back toward the exit.
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 7&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 20&gt;&gt;
@@ -27541,6 +27662,8 @@ He fucks your throat a few times, then pushes you aside and finishes on $namelil
 &lt;&lt;/if&gt;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
+&lt;&lt;set $mcOfferedSelf += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 6&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $lilsisGangcorr += 3&gt;&gt;
@@ -27586,12 +27709,307 @@ He finishes deep inside you and slaps your ass.
 &lt;img src=&quot;img/others/gn/liamcum.webp&quot; style=&quot;max-width:80%;&quot;&gt;
 
 &lt;&lt;silently&gt;&gt;
+&lt;&lt;set $mcPassiveGang += 1&gt;&gt;
 &lt;&lt;set $playerCorruption += 7&gt;&gt;
 &lt;&lt;set $gangdom += 5&gt;&gt;
 &lt;&lt;set $energy -= 20&gt;&gt;
 &lt;&lt;/silently&gt;&gt;
 
 [[Pull yourself together-&gt;trayroom]]</tw-passagedata>
+<tw-passagedata pid="99951" name="momtalkreact" tags="" position="100,100" size="100,100">&lt;&lt;if $momGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/ava/talk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $momGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/avamidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/avahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;mom&gt;&gt; What is it, honey? You look like something's on your mind. &lt;&lt;/mom&gt;&gt;
+
+&lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;mom&gt;&gt; I heard things... people in the neighborhood talk. They say you've been putting yourself in danger for us. Even letting those gang men... use you. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;mom&gt;&gt; I don't know whether to cry or be proud. This world is sick... but you're still trying to protect us in your own way. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; It breaks my heart. You're my son. You shouldn't have to humiliate yourself like that for anyone. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;mom&gt;&gt; Can I be honest? It hurts when you just stand there and watch. When those men touch us... I see your eyes. You freeze. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;if $momGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;mom&gt;&gt; Maybe part of me understands now. This place changes people. But don't lose yourself completely, okay? &lt;&lt;/mom&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;mom&gt;&gt; I need you to be strong for this family. Even when it's ugly. Especially then. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;mom&gt;&gt; You've been different lately. Quieter. Ashamed. Like the gang has gotten into your head too. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;mom&gt;&gt; If they're hurting you... you can tell me. I'm still your mother. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $debtMomTaken&gt;&gt;
+&lt;&lt;mom&gt;&gt; And after they took me for that debt... I still think about it. I don't blame you for everything, but it changed me. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $debtBigsisTaken or $debtLilsisTaken&gt;&gt;
+&lt;&lt;mom&gt;&gt; When they dragged one of the girls away because of the debt... this house felt broken. I don't ever want to feel that helpless again. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $sentBigsisBarWork or $sentLilsisBarWork&gt;&gt;
+&lt;&lt;mom&gt;&gt; And sending the girls to work around those men... I know we needed money. I just hate what this place makes us do. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $momGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;mom&gt;&gt; The truth is... the gang's influence is everywhere now. Even in my head. Sometimes I catch myself thinking things I shouldn't. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;elseif $momCorruption &gt;= 60&gt;&gt;
+&lt;&lt;mom&gt;&gt; This city is messing with all of us. I feel it in myself too... I'm not as innocent as I used to be. &lt;&lt;/mom&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Promise her you'll protect the family&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'll do better. I'll protect you. No matter what it costs me. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momLove &lt; 100&gt;&gt;&lt;&lt;set $momLove += 2&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;mom&gt;&gt; That's my boy... just don't destroy yourself. &lt;&lt;/mom&gt;&gt;
+	&lt;em&gt;$namemom love increased.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;linkreplace &quot;Admit you're struggling&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm not as strong as you think. This place is breaking me too. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $momCorruption &lt; 100&gt;&gt;&lt;&lt;set $momCorruption += 1&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;mom&gt;&gt; Then we break together... and survive together. Come here. &lt;&lt;/mom&gt;&gt;
+	&lt;em&gt;$namemom corruption increased slightly.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="99952" name="bigsistalkreact" tags="" position="100,100" size="100,100">&lt;&lt;if $bigsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/angel/angeltalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $bigsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/kendramidcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/kendrahighcorr.jpg&quot; style=&quot;max-width:35%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;bigsis&gt;&gt; What? Why are you looking at me like that? &lt;&lt;/bigsis&gt;&gt;
+
+&lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; I've heard what you've been doing. Taking shit for us. Letting those assholes use you. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; It's fucked up... but also kinda hot in a messed-up way. Guess we're both getting ruined by this place. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Don't play hero like that. You're stupid... but... I didn't hate it. Nobody ever did that for me before. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; You know what pisses me off? When you just watch. Like back there. Eyes all over me while they... whatever. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; At least admit you liked it, perv. I can see it on your face. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; If you're gonna stand there, at least don't look so damn helpless. It makes me feel even worse. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; You're acting weird lately. Softer. Like the gang got their hooks in you too. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; What, they got you bending over for them now? Tch... this city really eats people alive. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $debtBigsisTaken&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; And don't think I forgot you let them take me for the debt. I still remember that feeling. Being dragged away like I was nothing. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $debtMomTaken or $debtLilsisTaken&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; Watching them take family for debt... it messes with your head. Makes you realize nobody's safe. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $sentBigsisBarWork&gt;&gt;
+&lt;&lt;if $bigsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; You sent me back to that bar. Honestly? The attention, the tips, the hands on me... I stopped pretending I hate all of it. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; And yeah, thanks for sending me to work at that bar. Real classy. I know we needed money, but still. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $bigsisGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; The gang's in my head, okay? I hear myself talking and sometimes I don't even recognize me anymore. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;elseif $bigsisCorruption &gt;= 60&gt;&gt;
+&lt;&lt;bigsis&gt;&gt; I'm not the same girl I was before this all started. Not even close. &lt;&lt;/bigsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Apologize&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; You're right. I messed up. I'm sorry. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $bigsisLove &lt; 100&gt;&gt;&lt;&lt;set $bigsisLove += 2&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; ...Whatever. Just don't make it a habit. &lt;&lt;/bigsis&gt;&gt;
+	&lt;em&gt;$namebigsis love increased.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;linkreplace &quot;Tease her back&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Sounds like you think about me a lot. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $bigsisCorruption &lt; 100&gt;&gt;&lt;&lt;set $bigsisCorruption += 1&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;bigsis&gt;&gt; Shut up before I punch you. &lt;&lt;/bigsis&gt;&gt;
+	&lt;em&gt;$namebigsis corruption increased slightly.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="99953" name="lilsistalkreact" tags="" position="100,100" size="100,100">&lt;&lt;if $lilsisGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/daisy/talk.png&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $lilsisGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/lilymidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/lilyhighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;lilsis&gt;&gt; Hey... can we talk for a sec? &lt;&lt;/lilsis&gt;&gt;
+
+&lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I saw what you did... when you took it for me. Or for someone else. You didn't have to do that. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; It was messed up... but also kind of... I don't know. It made me feel weird. Like we both belong to this messed-up place now. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; You're my big brother. Seeing you humiliate yourself like that made me cry later. But... thank you. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; Sometimes I notice you watching... when bad stuff happens to me. Or to us. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I guess I don't even hate it anymore. Is that bad? Everything feels so confusing now. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; It makes me feel small. Like I'm just something to look at. Please don't do that again... &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; People say the gang's been messing with you too. That you're... letting them. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I hate this city. It turns everyone into something they're not. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $debtLilsisTaken&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; When they took me because of the debt... I was so scared. I kept thinking you were coming. Then I started thinking maybe nobody was coming. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $debtMomTaken or $debtBigsisTaken&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; When they took someone from our family for the debt... I couldn't sleep. I kept thinking I could be next. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;if $sentLilsisBarWork&gt;&gt;
+&lt;&lt;if $lilsisGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; You sent me to work at the bar... and honestly, the guys there can be gross, but sometimes I like the attention. Is that wrong? &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I know you made me work at the bar because we needed money... but some of those guys scare me. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $lilsisGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I feel like the gang changed me inside. I catch myself thinking bad things... and not hating it. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;elseif $lilsisCorruption &gt;= 60&gt;&gt;
+&lt;&lt;lilsis&gt;&gt; I think this place is changing me too. I'm not as innocent as before. &lt;&lt;/lilsis&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Hug her and promise to protect her&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm here. I won't let this place take you. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $lilsisLove &lt; 100&gt;&gt;&lt;&lt;set $lilsisLove += 2&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; You promise? ...Okay. I'll believe you. &lt;&lt;/lilsis&gt;&gt;
+	&lt;em&gt;$namelilsis love increased.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;linkreplace &quot;Tell her it's okay to feel confused&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; This world is messed up. Whatever you feel... it doesn't make you bad. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $lilsisCorruption &lt; 100&gt;&gt;&lt;&lt;set $lilsisCorruption += 1&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;lilsis&gt;&gt; Thanks... that actually makes me feel a little better. &lt;&lt;/lilsis&gt;&gt;
+	&lt;em&gt;$namelilsis corruption increased slightly.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+[[Leave-&gt;hallway]]</tw-passagedata>
+<tw-passagedata pid="99954" name="liamtalkreact" tags="" position="100,100" size="100,100">&lt;&lt;liam&gt;&gt; Yeah? What's up. &lt;&lt;/liam&gt;&gt;
+
+&lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;liam&gt;&gt; People talk, you know. They say you’ve been taking it for others. Letting gang guys use you so someone else gets spared. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
+&lt;&lt;liam&gt;&gt; I won't lie... that messes with my head. Makes me look at you different. Makes me want to take control when you're around. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;liam&gt;&gt; That's... heavy. Brave, maybe. Stupid, maybe. I don't even know what to call it in this place. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;liam&gt;&gt; You've seen a lot of ugly shit lately. I can tell. The way you look when gang stuff comes up... like you watched too much and didn't know what to do. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;if $liamdom &gt;= 50&gt;&gt;
+&lt;&lt;liam&gt;&gt; In this city, watching changes you. Makes you weaker. Or makes you honest about what you are. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;liam&gt;&gt; Don't let it rot you. Next time, move. Do something. Even if it's messy. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;liam&gt;&gt; You look different. Not just tired. Like the gang's been putting hands on you in more ways than one. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;if $liamdom &gt;= 60&gt;&gt;
+&lt;&lt;liam&gt;&gt; If you need someone to tell you what to do... I can do that. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;liam&gt;&gt; If you need backup, say it. Don't just take it alone. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $sentGfGangWork&gt;&gt;
+&lt;&lt;liam&gt;&gt; And about $namegf... sending her to work for Tray was rough. I get why we did it, but that kind of choice leaves marks. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $liamdom &gt;= 70&gt;&gt;
+&lt;&lt;liam&gt;&gt; Around me, you don't have to pretend to be the tough one all the time. I see through it. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;elseif $liamsub &gt;= 70&gt;&gt;
+&lt;&lt;liam&gt;&gt; I know I act weak sometimes... but I notice more than people think. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Tell him it was necessary&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I do what I have to. This city doesn't give clean choices. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;liam&gt;&gt; Yeah. I know. Just don't disappear in it. &lt;&lt;/liam&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;if not $ts&gt;&gt;
+&lt;&lt;linkreplace &quot;Admit you don't mind his control&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; Maybe I don't hate it when you take control. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;set $liamdom += 2&gt;&gt;
+	&lt;&lt;set $playerCorruption += 1&gt;&gt;
+	&lt;&lt;liam&gt;&gt; ...Good. Then stop fighting it so much. &lt;&lt;/liam&gt;&gt;
+	&lt;em&gt;Liam dom increased.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+[[Back-&gt;liam]]</tw-passagedata>
+<tw-passagedata pid="99955" name="gftalkreact" tags="" position="100,100" size="100,100">&lt;&lt;if $gfGangcorr &lt; 40&gt;&gt;
+&lt;img src=&quot;img/others/gn/ariatalk.jpg&quot; style=&quot;max-width:45%;&quot;&gt;
+&lt;&lt;elseif $gfGangcorr &lt; 70&gt;&gt;
+&lt;img src=&quot;img/portrait/ariamidcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;img src=&quot;img/portrait/ariahighcorr.jpg&quot; style=&quot;max-width:40%;&quot;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;gf&gt;&gt; Hey... we should talk. For real. &lt;&lt;/gf&gt;&gt;
+
+&lt;&lt;if $mcOfferedSelf &gt;= 2&gt;&gt;
+&lt;&lt;gf&gt;&gt; I heard what you've been doing around the gang. Offering yourself. Letting them use you. Why would you do that? &lt;&lt;/gf&gt;&gt;
+&lt;&lt;if $gfGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;gf&gt;&gt; It's twisted... but this place is twisted. Maybe we're both getting dragged into the same dirt. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; You're my boyfriend. I don't want to imagine you on your knees for those animals. It makes me sick and scared. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcWatchedNtr &gt;= 3&gt;&gt;
+&lt;&lt;gf&gt;&gt; I've seen that look on you. Like you've watched too much. Like you freeze when the gang takes what it wants. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;if $gfGangcorr &gt;= 60&gt;&gt;
+&lt;&lt;gf&gt;&gt; I used to hate that. Now... I don't even know what normal feels like anymore. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; It hurts. I need to know you're still with me, not just watching me slip away. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;elseif $mcPassiveGang &gt;= 4&gt;&gt;
+&lt;&lt;gf&gt;&gt; You seem... changed. Like the gang broke something in you too. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;gf&gt;&gt; If they're making you do things... tell me. Don't carry it alone. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $sentGfGangWork&gt;&gt;
+&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;gf&gt;&gt; And when you sent me to work for Tray... I hated you for it at first. Now I'm not sure what scares me more: that you did it, or that I got used to it. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;elseif $gfGangcorr &gt;= 40&gt;&gt;
+&lt;&lt;gf&gt;&gt; Sending me to work for Tray changed things between us. I still think about it every time I walk in there. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;else&gt;&gt;
+&lt;&lt;gf&gt;&gt; I still remember when you sent me to work for Tray. I did it for us... but it hurt. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $gfGangcorr &gt;= 70&gt;&gt;
+&lt;&lt;gf&gt;&gt; The gang's influence is all over me now. The way I dress, the way I think, the things I let happen... &lt;&lt;/gf&gt;&gt;
+&lt;&lt;elseif $gfCorruption &gt;= 60&gt;&gt;
+&lt;&lt;gf&gt;&gt; I'm not the same girl you met. This place changed me too. &lt;&lt;/gf&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Hold her and apologize&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; I'm sorry. I'm trying to survive and I keep making ugly choices. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $gfLove &lt; 100&gt;&gt;&lt;&lt;set $gfLove += 2&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Just... don't give up on us. &lt;&lt;/gf&gt;&gt;
+	&lt;em&gt;$namegf love increased.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;linkreplace &quot;Say you both changed&quot;&gt;&gt;
+	&lt;&lt;player&gt;&gt; We both changed. Maybe that's the only way to survive here. &lt;&lt;/player&gt;&gt;
+	&lt;&lt;if $gfCorruption &lt; 100&gt;&gt;&lt;&lt;set $gfCorruption += 1&gt;&gt;&lt;&lt;/if&gt;&gt;
+	&lt;&lt;gf&gt;&gt; Yeah... maybe. That's what scares me. &lt;&lt;/gf&gt;&gt;
+	&lt;em&gt;$namegf corruption increased slightly.&lt;/em&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+
+[[Leave-&gt;gnhallway]]</tw-passagedata>
 </tw-storydata>
 	<script id="script-sugarcube" type="text/javascript">
 	/*! SugarCube JS */
